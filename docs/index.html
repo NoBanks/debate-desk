@@ -38,12 +38,12 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>2805</b><span>receipts on chain</span></div>
+  <div class="stat"><b>2806</b><span>receipts on chain</span></div>
   <div class="stat"><b>263</b><span>debates</span></div>
   <div class="stat"><b>195</b><span>entries</span></div>
-  <div class="stat"><b>194</b><span>rule exits</span></div>
+  <div class="stat"><b>195</b><span>rule exits</span></div>
   <div class="stat"><b>35</b><span>rulings blocked by rules</span></div>
-  <div class="stat"><b>+1492</b><span>bps on closed trades (market price)</span></div>
+  <div class="stat"><b>+1430</b><span>bps on closed trades (market price)</span></div>
 </div>
 <div class="how">
   <b>How to check every word on this page</b>
@@ -57,6 +57,28 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r2805">
+  <header>
+    <span class="badge sell">SELL</span>
+    <span class="kind">EXIT</span>
+    <span class="seq">receipt #2805</span>
+    <time>2026-11-30T09:40:42Z</time>
+    <span class="px">SOL $71.43</span>
+  </header>
+  <p class="reason">HORIZON: close LONG from #2793 at -62 bps</p>
+  <details ><summary>Evidence (11) - pack <code>e0d17f9a...</code></summary><ul class="ev"><li id="ev-PYTH-2805"><b>PYTH</b> <a>$71.4331</a> - EMA $71.5064, -10 bps from EMA, 12s old <code title="c8747ebe6995ffcfe576362676fd7202a39b8cf7e477483ae17fe70c197f61ea">c8747ebe...</code></li><li id="ev-CB-2805"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$71.41</a> - 24h 266 bps <code title="00f78ed247f5ddcf825cb925a1d81fa7bd9964025532438fcfe33f4b7c81d135">00f78ed2...</code></li><li id="ev-KR-2805"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$71.42</a> - 16 bps vs 24h VWAP <code title="3b3a8cf8dbbefcb3005fdc5976c02d183cb256577674ad39fc5e04fdd0e94953">3b3a8cf8...</code></li><li id="ev-CG-2805"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$71.43</a> - 1h -13 bps, 24h 259 bps, 7d -53 bps <code title="4d91ce903c0520ec87556fabd001339e694cfedad15517ef2830614f4933bb33">4d91ce90...</code></li><li id="ev-NEWS-1-2805"><b>NEWS-1</b> <a href="https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Bitcoin ETFs near $6B in outflows before November's final session</a> <code title="e9d16ed2e7800984ff3cfe28d853dcd30caa3f2ecbffaced0506336b4f8c6062">e9d16ed2...</code></li><li id="ev-NEWS-2-2805"><b>NEWS-2</b> <a href="https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Here's what happened in crypto today</a> <code title="05bf6055a399acb2b772f836a3af2454f4b09b663e3c9cebcb883bbb9325348c">05bf6055...</code></li><li id="ev-NEWS-3-2805"><b>NEWS-3</b> <a href="https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger" target="_blank" rel="noopener">Ripple's lending system wins enough votes to bring interest payments to XRP Ledger</a> <code title="aed97861e08cfca860436cce1bedb01b394c67cb4367dcc8f5ca6e433cc45acd">aed97861...</code></li><li id="ev-NEWS-4-2805"><b>NEWS-4</b> <a href="https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Buda says hacker accessed 190K customers' data by guessing a password</a> <code title="1ea3faed4c3698b1631193fb5838c415550fa0eb735444161d70c467b5d6346e">1ea3faed...</code></li><li id="ev-NEWS-5-2805"><b>NEWS-5</b> <a href="https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks" target="_blank" rel="noopener">Bitcoin drops to $59,000 as AI rebound lifts Asian stocks</a> <code title="e97a1417dedb28f3b866c4471302c28c22811d2ba70d4367aa1ec78c8b39fe3b">e97a1417...</code></li><li id="ev-NEWS-6-2805"><b>NEWS-6</b> <a href="https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">SpaceX, Tesla merger could come as early as year-end: WSJ</a> <code title="294e341fdcc9d73fbedf5f9ba633c2fdb3e6a33a217b543f45b3b5ab500f22a5">294e341f...</code></li><li id="ev-KOL-2805"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">13 signals from 9 public voices; convergence: 4 voices BEAR on BTC; SOL 0 bull / 0 bear</a> <code title="4fdf966311e158bda5b9771401442d6a4fd2297d09ebc2f0144844eae82dedd1">4fdf9663...</code></li></ul></details>
+  
+  <div class="judge"><h4>NO DEBATE</h4><p>A position was open, so the exit rules ran alone. No model was asked.</p></div>
+  <details><summary>Rules (3/3 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>exit.pyth_fresh</code> Pyth age 12s, limit 900s</li><li class="pass"><span>PASS</span> <code>exit.trigger</code> LONG from #2793: market moved -62 bps (position -62 bps), stop -180, target +250, horizon passed</li><li class="pass"><span>PASS</span> <code>exit.funded</code> exit wants 30520914, available 1464126223, minimum 5000000</li></ul></details>
+  <footer>
+    <span>swap in 30520914 -> est out 690212 (min 683309)</span>
+    <span>closed #2793 on HORIZON at -62 bps</span>
+    
+    <a href="record.html?seq=2805"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/41HyfwQ6pK31BT4NdymRf9ppY3LveYZwLBbBfQtDKwkC5Ks7o6fmDHvpA5Ua8AjdbjGtAUmAX1GSERC6PNbd6ScG?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="03530c6694e82e8c1f71e43a2a2219202588e610b726280b079a9bd2842cfa4f">receipt 03530c6694e8...</code>
+  </footer>
+</article>
 <article class="card" id="r2804">
   <header>
     <span class="badge hold">HOLD</span>
