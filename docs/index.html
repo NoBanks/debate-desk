@@ -38,12 +38,12 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>2880</b><span>receipts on chain</span></div>
+  <div class="stat"><b>2881</b><span>receipts on chain</span></div>
   <div class="stat"><b>270</b><span>debates</span></div>
   <div class="stat"><b>202</b><span>entries</span></div>
-  <div class="stat"><b>201</b><span>rule exits</span></div>
+  <div class="stat"><b>202</b><span>rule exits</span></div>
   <div class="stat"><b>35</b><span>rulings blocked by rules</span></div>
-  <div class="stat"><b>+1187</b><span>bps on closed trades (market price)</span></div>
+  <div class="stat"><b>+1382</b><span>bps on closed trades (market price)</span></div>
 </div>
 <div class="how">
   <b>How to check every word on this page</b>
@@ -57,6 +57,28 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r2880">
+  <header>
+    <span class="badge sell">SELL</span>
+    <span class="kind">EXIT</span>
+    <span class="seq">receipt #2880</span>
+    <time>2026-12-01T04:57:22Z</time>
+    <span class="px">SOL $73.45</span>
+  </header>
+  <p class="reason">HORIZON: close LONG from #2868 at 195 bps</p>
+  <details ><summary>Evidence (11) - pack <code>b0c0452b...</code></summary><ul class="ev"><li id="ev-PYTH-2880"><b>PYTH</b> <a>$73.4489</a> - EMA $73.5302, -11 bps from EMA, 35s old <code title="a0b94f251e7fa5ece39998c0a2541a9e92e307905c0b754722842752a43c5611">a0b94f25...</code></li><li id="ev-CB-2880"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$73.45</a> - 24h 218 bps <code title="8e0bc6fcf979d3b70a000623e82059ce9a279a0e800c80a9ede326da9d73a614">8e0bc6fc...</code></li><li id="ev-KR-2880"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$73.43</a> - 230 bps vs 24h VWAP <code title="ad46ee914952cf238acff652fab36bd3712e748ab1ec6923d608cc5369b30ee5">ad46ee91...</code></li><li id="ev-CG-2880"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$73.47</a> - 1h 42 bps, 24h 223 bps, 7d 408 bps <code title="f8d2b242812960d6c4d1919f866a6ba99fac18471b14297bc2c2ae7dd514363b">f8d2b242...</code></li><li id="ev-NEWS-1-2880"><b>NEWS-1</b> <a href="https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant</a> <code title="417640ab98a96667e28f95604363b53db8fbf0144ab7230c707fa11ea52f6a17">417640ab...</code></li><li id="ev-NEWS-2-2880"><b>NEWS-2</b> <a href="https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc" target="_blank" rel="noopener">Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC</a> <code title="2e73ac29cae56c0154a8a7735ffdc2da0aece9408fabf8e098da62e49949a239">2e73ac29...</code></li><li id="ev-NEWS-3-2880"><b>NEWS-3</b> <a href="https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Anthropic tests 14-day 'speed limit' on AI models building successors</a> <code title="7cac72914214f24bf8c2a10117faf3048a7dfedac0f49ac73b54a92f1c046ac5">7cac7291...</code></li><li id="ev-NEWS-4-2880"><b>NEWS-4</b> <a href="https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Cosmos Hub to restart after pausing 12 hours to patch vulnerability</a> <code title="7afb53d27dca85bd2f0e00a9c52e322894706cea34396927bcd128412a7a80c0">7afb53d2...</code></li><li id="ev-NEWS-5-2880"><b>NEWS-5</b> <a href="https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences" target="_blank" rel="noopener">Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences</a> <code title="0e7f2f1b061926b3a21761408e4c153f75cc0d53215e62e94c8e986a305bee6a">0e7f2f1b...</code></li><li id="ev-NEWS-6-2880"><b>NEWS-6</b> <a href="https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures" target="_blank" rel="noopener">Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features</a> <code title="96831458406c3cc368a85512df2b03b41f0cc8151210585dd2bc2cb134c68de8">96831458...</code></li><li id="ev-KOL-2880"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">23 signals from 9 public voices; convergence: 3 voices BEAR on BTC; 2 voices BEAR on SOL; SOL 0 bull / 2 bear</a> <code title="046f099eb486add1f8a706f9fbcbff1c9355eceabb73b451bafd3c4583c0c1cd">046f099e...</code></li></ul></details>
+  
+  <div class="judge"><h4>NO DEBATE</h4><p>A position was open, so the exit rules ran alone. No model was asked.</p></div>
+  <details><summary>Rules (3/3 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>exit.pyth_fresh</code> Pyth age 35s, limit 900s</li><li class="pass"><span>PASS</span> <code>exit.trigger</code> LONG from #2868: market moved 195 bps (position 195 bps), stop -150, target +300, horizon passed</li><li class="pass"><span>PASS</span> <code>exit.funded</code> exit wants 24525247, available 1455860009, minimum 5000000</li></ul></details>
+  <footer>
+    <span>swap in 24525247 -> est out 554624 (min 549077)</span>
+    <span>closed #2868 on HORIZON at 195 bps</span>
+    
+    <a href="record.html?seq=2880"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/3WLjKqX6dnrNmznmDqHSAWrp462i32DEz2kBT8iS4rexWreRkdxXghJ9Q3qxU2c9RTifio8iJbMVgjs9dZ7YC8jc?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="23f163af1aadcedcc93dff42eb52c4278c1cbb37be9f9040412a95f34db0312e">receipt 23f163af1aad...</code>
+  </footer>
+</article>
 <article class="card" id="r2879">
   <header>
     <span class="badge hold">HOLD</span>
