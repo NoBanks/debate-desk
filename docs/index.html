@@ -38,8 +38,8 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>3151</b><span>receipts on chain</span></div>
-  <div class="stat"><b>468</b><span>debates</span></div>
+  <div class="stat"><b>3152</b><span>receipts on chain</span></div>
+  <div class="stat"><b>469</b><span>debates</span></div>
   <div class="stat"><b>208</b><span>entries</span></div>
   <div class="stat"><b>208</b><span>rule exits</span></div>
   <div class="stat"><b>37</b><span>rulings blocked by rules</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r3151">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #3151</span>
+    <time>2026-12-04T08:08:02Z</time>
+    <span class="px">SOL $66.76</span>
+  </header>
+  <p class="reason">judge ruled HOLD (conviction 45)</p>
+  <details ><summary>Evidence (11) - pack <code>79f6cdff...</code></summary><ul class="ev"><li id="ev-PYTH-3151"><b>PYTH</b> <a>$66.7557</a> - EMA $67.2686, -76 bps from EMA, 8s old <code title="4da7c0be7b680459e6faf3288882adc19657c93d39c4af5b1cfd2db76fba2ffc">4da7c0be...</code></li><li id="ev-CB-3151"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$66.67</a> - 24h -24 bps <code title="64e90a23b701d7048df43fb78308d9cceb0bf5e973e64681bd682f728052185a">64e90a23...</code></li><li id="ev-KR-3151"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$66.74</a> - 43 bps vs 24h VWAP <code title="9d2e78b0da26e18c4a6b6ebe43b1d1527adf4084d3b18be20cedb6945ad59e0e">9d2e78b0...</code></li><li id="ev-CG-3151"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$66.68</a> - 1h -82 bps, 24h -27 bps, 7d -835 bps <code title="5d7c6425c3c65f2b79d26bf1292a706d94de2ae0c7a6aa0960273043fd0e2c68">5d7c6425...</code></li><li id="ev-NEWS-1-3151"><b>NEWS-1</b> <a href="https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings</a> <code title="45d1a2f996e744f997400e36b0fcb39f465361263dc747e898ee60b253e1d15a">45d1a2f9...</code></li><li id="ev-NEWS-2-3151"><b>NEWS-2</b> <a href="https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Ethereum's next post-quantum test puts 65,536 validators on the clock</a> <code title="7a29d48cf9fe77af3bee6b8f81343c29c88a20bbadb7a90af67187decb505b70">7a29d48c...</code></li><li id="ev-NEWS-3-3151"><b>NEWS-3</b> <a href="https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold" target="_blank" rel="noopener">Quantum scare makes bitcoin nearly 3 times more risky than gold</a> <code title="e3756e637746edaebc8af465c8ee87efce16cdf0e4e7a5bd7a22b406fc89bc07">e3756e63...</code></li><li id="ev-NEWS-4-3151"><b>NEWS-4</b> <a href="https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning" target="_blank" rel="noopener">Nearly 7 million bitcoin face a quantum threat. Here's what a cryptography break could mean</a> <code title="16051163a57d3dcc3f2ff4f40f2a82bac619e9b586265533f5f2107093f2d9ab">16051163...</code></li><li id="ev-NEWS-5-3151"><b>NEWS-5</b> <a href="https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Here's what happened in crypto today</a> <code title="d4c4bdcb521c751be524afe6dca62b3edbbe547f4737c71bc14a1ae08443b1e6">d4c4bdcb...</code></li><li id="ev-NEWS-6-3151"><b>NEWS-6</b> <a href="https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning" target="_blank" rel="noopener">Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning</a> <code title="d0c7745c82793352d4b7dfabb0dc6a6f87b4770b493a74fbcf2d1d2abcb5e5cb">d0c7745c...</code></li><li id="ev-KOL-3151"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">34 signals from 9 public voices; convergence: 6 voices BEAR on BTC; SOL 0 bull / 0 bear</a> <code title="9fdcf46acd05ad93e2058589564be2dbe4fcddc7279c66708130845a49e9999c">9fdcf46a...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 65</span></h4>
+    <p class="thesis">The evidence shows stable spot pricing across Pyth, Coinbase, and Kraken within tight tolerances, presenting an opportunity for a modest long entry despite slight 24h negative momentum.</p>
+    <ol><li>Price sources agree closely across Pyth, Coinbase, and Kraken. <a class="cite" href="#ev-PYTH-3151">PYTH</a> <a class="cite" href="#ev-CB-3151">CB</a> <a class="cite" href="#ev-KR-3151">KR</a><div class="ce">Pyth price is 66.7557, Coinbase is 66.67, and Kraken is 66.74, showing tight convergence within a few basis points and satisfying the price source agreement rule, causing reliable execution levels.</div></li><li>Kraken reports positive price versus VWAP. <a class="cite" href="#ev-KR-3151">KR</a><div class="ce">Price is 43 bps above VWAP on Kraken, indicating underlying short-term buying strength relative to the average execution price, causing upward continuation potential.</div></li></ol>
+    <p class="muted">Would change my mind: A breakdown in price consistency across feeds or a sudden surge in negative KOL consensus against SOL.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 40</span></h4>
+    <p class="thesis">The evidence shows sustained downward momentum for SOL, with negative price changes across multiple timeframes and consistent downward pressure from exchanges.</p>
+    <ol><li>SOL is experiencing short and medium-term negative returns <a class="cite" href="#ev-CG-3151">CG</a> <a class="cite" href="#ev-KR-3151">KR</a> <a class="cite" href="#ev-CB-3151">CB</a><div class="ce">CoinGecko shows a 1-hour change of -82 bps and a 7-day change of -835 bps, while Kraken and Coinbase record negative daily changes (-282 bps and -24 bps respectively), causing expectations of continued downward drift.</div></li><li>Price data from multiple sources confirms a weak trading range <a class="cite" href="#ev-PYTH-3151">PYTH</a> <a class="cite" href="#ev-CB-3151">CB</a> <a class="cite" href="#ev-KR-3151">KR</a><div class="ce">Pyth reports a price of 66.7557 with a negative deviation from its EMA of -76 bps, aligning closely with Coinbase (66.67) and Kraken (66.74), showing consistent selling below recent highs.</div></li></ol>
+    <p class="muted">Would change my mind: A reversal of the 1-hour and 7-day negative momentum into positive territory, accompanied by rising volume and prices trading consistently above the 24-hour VWAP.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">NEITHER wins - HOLD at conviction 45</span></h4>
+        <p>The market shows mixed short-term signals with price sources agreeing tightly around 66.70 USD [PYTH, CB, KR], but overall downward momentum is present with negative 24h and 7d changes [CG, KR]. Conviction remains below the mandatory 60 threshold required to execute a trade, pointing to a HOLD decision.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-PYTH-3151">PYTH</a> <a class="cite" href="#ev-CG-3151">CG</a> <a class="cite" href="#ev-KR-3151">KR</a> - stop 100 bps, target 100 bps, horizon 60 min, size 0% of max</p>
+        <p class="muted">Rejected:</p><ul><li><b>BULL</b>: Kraken reports positive price versus VWAP indicating underlying short-term buying strength. - A slight positive deviation (43 bps) versus VWAP does not override broader 7-day and 24-day negative performance.</li><li><b>BEAR</b>: Pyth price negative deviation from its EMA causes expectations of continued downward drift. - A deviation of -76 bps from EMA is very small and within normal market noise, insufficient on its own to warrant a short position.</li></ul>
+      </div>
+  <details><summary>Rules (5/6 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>evidence.pyth_fresh</code> Pyth age 8s, limit 900s</li><li class="pass"><span>PASS</span> <code>evidence.pyth_tight</code> Pyth confidence 4 bps, limit 100</li><li class="pass"><span>PASS</span> <code>evidence.sources_agree</code> CB -12 bps vs PYTH, KR -2 bps vs PYTH, CG -11 bps vs PYTH; limit 150 bps</li><li class="pass"><span>PASS</span> <code>ruling.citations_valid</code> cited [PYTH, CG, KR]; unknown []; need 2+</li><li class="pass"><span>PASS</span> <code>ruling.coherent</code> winner NEITHER, verdict HOLD</li><li class="fail"><span>FAIL</span> <code>ruling.verdict</code> judge ruled HOLD</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=3151"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/5hkWoDQ1xW5MZJq5iBaaec1tguesTxW2w5hcLbnxaCq2itXddeaGX6XYoinVQiLB1GgoAFpR6LrvDc9JUc6FwWKh?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="e83aa347eda18f2b31d1b3e1bd5ec1e312042b44368b303a50a3e47ed58f1f20">receipt e83aa347eda1...</code>
+  </footer>
+</article>
 <article class="card" id="r3150">
   <header>
     <span class="badge hold">HOLD</span>
