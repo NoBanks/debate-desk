@@ -38,8 +38,8 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>3163</b><span>receipts on chain</span></div>
-  <div class="stat"><b>480</b><span>debates</span></div>
+  <div class="stat"><b>3164</b><span>receipts on chain</span></div>
+  <div class="stat"><b>481</b><span>debates</span></div>
   <div class="stat"><b>208</b><span>entries</span></div>
   <div class="stat"><b>208</b><span>rule exits</span></div>
   <div class="stat"><b>37</b><span>rulings blocked by rules</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r3163">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #3163</span>
+    <time>2026-12-04T11:32:51Z</time>
+    <span class="px">SOL $66.84</span>
+  </header>
+  <p class="reason">judge ruled HOLD (conviction 40)</p>
+  <details ><summary>Evidence (11) - pack <code>cb8947c1...</code></summary><ul class="ev"><li id="ev-PYTH-3163"><b>PYTH</b> <a>$66.8407</a> - EMA $67.0001, -23 bps from EMA, 6s old <code title="e886f5a68351e9960aa9b280e30ce7aed5bad50de10452fb804546134f8fc87f">e886f5a6...</code></li><li id="ev-CB-3163"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$66.83</a> - 24h 429 bps <code title="18df6aa68acef87b39d7ff47d75354291ec56ad3bd87f0b06385b0ca73824eae">18df6aa6...</code></li><li id="ev-KR-3163"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$66.84</a> - 4 bps vs 24h VWAP <code title="a67a56268a84f5a7d844debf1c1605e8d7b85db1e3aeaac0389b8e2aad1f032b">a67a5626...</code></li><li id="ev-CG-3163"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$66.88</a> - 1h 94 bps, 24h 384 bps, 7d -876 bps <code title="d00ba09b0e5ff36b121d9e96232e3ba317879cdf31826f82deb403fe7ab77ccb">d00ba09b...</code></li><li id="ev-NEWS-1-3163"><b>NEWS-1</b> <a href="https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift" target="_blank" rel="noopener">Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift</a> <code title="52c1a09c564b76951e18e3e85f84688e447f1f897b89892c5dec1db4f21b0fb5">52c1a09c...</code></li><li id="ev-NEWS-2-3163"><b>NEWS-2</b> <a href="https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months" target="_blank" rel="noopener">Ark buys the market slump with biggest Coinbase, Circle purchases in months</a> <code title="0ce61b9fbbd65bc7bbcdcb172124f726271fef3f746af5239e7a7706829508cf">0ce61b9f...</code></li><li id="ev-NEWS-3-3163"><b>NEWS-3</b> <a href="https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff" target="_blank" rel="noopener">Live news: Bitcoin tests $50,000 as OpenAI revenue report sparks global tech selloff</a> <code title="943062fd074fe1d73d61488ddcf96256b2076afad1ae685f33bf896e2ff650b4">943062fd...</code></li><li id="ev-NEWS-4-3163"><b>NEWS-4</b> <a href="https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Bitcoin price tags $50K as developers pledge January quantum 'proposals'</a> <code title="afb727ed48bc08480143bf44f52f83de6b0580a25899cfc55bbff9a2f1af8d75">afb727ed...</code></li><li id="ev-NEWS-5-3163"><b>NEWS-5</b> <a href="https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay" target="_blank" rel="noopener">MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay</a> <code title="c28e9db3575560ec43c8c45b162057f7dc3decb25bc73520eb8b5e8c7ec425bf">c28e9db3...</code></li><li id="ev-NEWS-6-3163"><b>NEWS-6</b> <a href="https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips" target="_blank" rel="noopener">'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips</a> <code title="99b7d1649fd2e9e405a6ef46da58827793419102459871af44937fcebdd32aa6">99b7d164...</code></li><li id="ev-KOL-3163"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">32 signals from 9 public voices; convergence: 6 voices BEAR on BTC; SOL 0 bull / 0 bear</a> <code title="6fe8bbdee58e8c08c70264a8a7b3298790c108e5e37ee109bf4ecbfa8012f1d4">6fe8bbde...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 65</span></h4>
+    <p class="thesis">The evidence shows positive short-term price momentum and stable decentralized pricing across major feeds, supporting a modest long case despite broader market fear.</p>
+    <ol><li>SOL has positive 24-hour price appreciation. <a class="cite" href="#ev-CB-3163">CB</a> <a class="cite" href="#ev-CG-3163">CG</a><div class="ce">Coinbase records a 24-hour change of positive 429 bps and CoinGecko notes 384 bps, causing an expected upward continuation.</div></li><li>Price feeds are closely aligned. <a class="cite" href="#ev-PYTH-3163">PYTH</a> <a class="cite" href="#ev-CB-3163">CB</a> <a class="cite" href="#ev-KR-3163">KR</a><div class="ce">Pyth price is 66.8407 USD, Coinbase is 66.83 USD, and Kraken is 66.84 USD, meeting the tight spread requirements for execution.</div></li></ol>
+    <p class="muted">Would change my mind: A drop in price below the 24-hour low of 62.24 USD or a widening discrepancy between price feeds.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 15</span></h4>
+    <p class="thesis">The evidence for selling SOL right now is extremely weak, supported only by a minor 1-day price pullback on Kraken, while other metrics show positive 24-hour gains and no direct negative catalyst for Solana.</p>
+    <ol><li>Kraken shows a negative change today of -268 bps. <a class="cite" href="#ev-KR-3163">KR</a><div class="ce">The negative daily change on Kraken indicates near-term downward pressure on the exchange price, causing a potential short-term drift lower.</div></li></ol>
+    <p class="muted">Would change my mind: A broader market crash driven by significant negative on-chain metrics or prominent bearish news specifically targeting Solana would increase my confidence to sell.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">NEITHER wins - HOLD at conviction 40</span></h4>
+        <p>Conviction is below the required threshold of 60 to initiate a trade. Although Coinbase and CoinGecko show positive 24-hour momentum, Kraken shows a negative change, and there are insufficient decisive catalysts or convergent directional evidence to justify taking a position.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-CB-3163">CB</a> <a class="cite" href="#ev-KR-3163">KR</a> <a class="cite" href="#ev-CG-3163">CG</a> - stop 100 bps, target 100 bps, horizon 60 min, size 0% of max</p>
+        <p class="muted">Rejected:</p><ul><li><b>BULL</b>: SOL has positive 24-hour price appreciation. - While 24h metrics are positive, the mixed performance across individual tickers like Kraken does not provide enough high-conviction directional continuation to meet the 60 conviction limit.</li><li><b>BEAR</b>: Kraken shows a negative change today of -268 bps. - A single exchange's intraday negative print is offset by positive 24-hour changes on Coinbase and CoinGecko, failing to provide a strong bearish thesis for Solana.</li></ul>
+      </div>
+  <details><summary>Rules (5/6 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>evidence.pyth_fresh</code> Pyth age 6s, limit 900s</li><li class="pass"><span>PASS</span> <code>evidence.pyth_tight</code> Pyth confidence 4 bps, limit 100</li><li class="pass"><span>PASS</span> <code>evidence.sources_agree</code> CB -1 bps vs PYTH, KR 0 bps vs PYTH, CG 5 bps vs PYTH; limit 150 bps</li><li class="pass"><span>PASS</span> <code>ruling.citations_valid</code> cited [CB, KR, CG]; unknown []; need 2+</li><li class="pass"><span>PASS</span> <code>ruling.coherent</code> winner NEITHER, verdict HOLD</li><li class="fail"><span>FAIL</span> <code>ruling.verdict</code> judge ruled HOLD</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=3163"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/4ZmC8d6kEvqFqjrfFphdM4NGVRowWcRVaqufjyyQjZSepeoVFE2iqnAVbRf55mxagJiBaQHBKzLMb3pC7xFa4CLY?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="38d396ad5d942ff56412d537721625dda37b21f2967b339dac3b8856e984a1dc">receipt 38d396ad5d94...</code>
+  </footer>
+</article>
 <article class="card" id="r3162">
   <header>
     <span class="badge hold">HOLD</span>
