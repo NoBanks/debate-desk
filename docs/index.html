@@ -38,12 +38,12 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>3206</b><span>receipts on chain</span></div>
+  <div class="stat"><b>3207</b><span>receipts on chain</span></div>
   <div class="stat"><b>509</b><span>debates</span></div>
   <div class="stat"><b>210</b><span>entries</span></div>
-  <div class="stat"><b>209</b><span>rule exits</span></div>
+  <div class="stat"><b>210</b><span>rule exits</span></div>
   <div class="stat"><b>37</b><span>rulings blocked by rules</span></div>
-  <div class="stat"><b>+1581</b><span>bps on closed trades (market price)</span></div>
+  <div class="stat"><b>+2286</b><span>bps on closed trades (market price)</span></div>
 </div>
 <div class="how">
   <b>How to check every word on this page</b>
@@ -57,6 +57,28 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r3206">
+  <header>
+    <span class="badge buy">BUY</span>
+    <span class="kind">EXIT</span>
+    <span class="seq">receipt #3206</span>
+    <time>2026-12-04T22:59:03Z</time>
+    <span class="px">SOL $56.46</span>
+  </header>
+  <p class="reason">TAKE_PROFIT: close SHORT from #3203 at 705 bps</p>
+  <details ><summary>Evidence (11) - pack <code>1dac7d3f...</code></summary><ul class="ev"><li id="ev-PYTH-3206"><b>PYTH</b> <a>$56.4637</a> - EMA $60.3245, -640 bps from EMA, 23s old <code title="11af61c20b03549edef5261b4737b8a4daf81bce9dedb109cf8b0d1fb45eaed3">11af61c2...</code></li><li id="ev-CB-3206"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$56.22</a> - 24h -1939 bps <code title="e1851066853f964c7c227bdbda44761aa5e1cd4b511e584c756777a9e869de05">e1851066...</code></li><li id="ev-KR-3206"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$56.69</a> - -1079 bps vs 24h VWAP <code title="45336c82911754eaae2d50e82204c8915e7b14dcc736ea6d76154626364c27a6">45336c82...</code></li><li id="ev-CG-3206"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$56.52</a> - 1h -271 bps, 24h -1891 bps, 7d -1566 bps <code title="c85511ebf9253acc69059abdfeb998d8040733384ada31d36558642c6db765e6">c85511eb...</code></li><li id="ev-NEWS-1-3206"><b>NEWS-1</b> <a href="https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">'Memecoins had to walk' so tokenized RWAs could run: Solana exec</a> <code title="ebada440d3ba28fe2cbf370710fb48a7568ac94dcad6b3613f4405f85e8ddd9b">ebada440...</code></li><li id="ev-NEWS-2-3206"><b>NEWS-2</b> <a href="https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Why Metaplanet might sell Bitcoin to buy back its stock</a> <code title="7aab2a7a63b51a90a7d0c6e6fea6bf48e3c4a8c16533ba8fb95bc04caae35c67">7aab2a7a...</code></li><li id="ev-NEWS-3-3206"><b>NEWS-3</b> <a href="https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Here's what happened in crypto today</a> <code title="1b8b444e11297efdf5b1f7916c413974b61082fcc822b24b38978e0bb647c743">1b8b444e...</code></li><li id="ev-NEWS-4-3206"><b>NEWS-4</b> <a href="https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation" target="_blank" rel="noopener">Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels</a> <code title="d713abc33678d9641b8d53edd7a2bd24031c593ac4f60b801554c27c784663c8">d713abc3...</code></li><li id="ev-NEWS-5-3206"><b>NEWS-5</b> <a href="https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution</a> <code title="e5376ecd47370e573359e6e7c6fa611eee8fb0c9ad538a54575ef1f6c0a0a3e1">e5376ecd...</code></li><li id="ev-NEWS-6-3206"><b>NEWS-6</b> <a href="https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Binance warns Chrome flaw could expose Android users' saved passwords</a> <code title="5da96f8bc042a6c53438712dce139a29a621d9d6d7fd99ffc6f060554d7b91a6">5da96f8b...</code></li><li id="ev-KOL-3206"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">35 signals from 9 public voices; convergence: 6 voices BEAR on BTC; 2 voices BEAR on ETH; SOL 0 bull / 1 bear</a> <code title="57e113a8c530a19e375d9cc85bfa0f5edb4cc824c7a56e1e89b480f14db7a40b">57e113a8...</code></li></ul></details>
+  
+  <div class="judge"><h4>NO DEBATE</h4><p>A position was open, so the exit rules ran alone. No model was asked.</p></div>
+  <details><summary>Rules (3/3 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>exit.pyth_fresh</code> Pyth age 23s, limit 900s</li><li class="pass"><span>PASS</span> <code>exit.trigger</code> SHORT from #3203: market moved -705 bps (position 705 bps), stop -200, target +400, horizon not reached</li><li class="pass"><span>PASS</span> <code>exit.funded</code> exit wants 780377, available 10192215, minimum 100000</li></ul></details>
+  <footer>
+    <span>swap in 780377 -> est out 34512842 (min 34167713)</span>
+    <span>closed #3203 on TAKE_PROFIT at 705 bps</span>
+    
+    <a href="record.html?seq=3206"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/UDoE9BTdgzFpSP9WjCvBgsaRMyHty1fPLWHNQ1SyKq3XAHZDRmKWiC6GwZKnVKEFRKq49gZRcmsjv1UwAyU7tuu?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="9120b6d478c4bec5f8fb1458a3cbb616816a793fd9295b77aa319c4acea1e6da">receipt 9120b6d478c4...</code>
+  </footer>
+</article>
 <article class="card" id="r3205">
   <header>
     <span class="badge hold">HOLD</span>
