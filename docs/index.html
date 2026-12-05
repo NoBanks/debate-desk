@@ -38,12 +38,12 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>3256</b><span>receipts on chain</span></div>
+  <div class="stat"><b>3257</b><span>receipts on chain</span></div>
   <div class="stat"><b>523</b><span>debates</span></div>
   <div class="stat"><b>215</b><span>entries</span></div>
-  <div class="stat"><b>214</b><span>rule exits</span></div>
+  <div class="stat"><b>215</b><span>rule exits</span></div>
   <div class="stat"><b>38</b><span>rulings blocked by rules</span></div>
-  <div class="stat"><b>+2329</b><span>bps on closed trades (market price)</span></div>
+  <div class="stat"><b>+2459</b><span>bps on closed trades (market price)</span></div>
 </div>
 <div class="how">
   <b>How to check every word on this page</b>
@@ -57,6 +57,28 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r3256">
+  <header>
+    <span class="badge buy">BUY</span>
+    <span class="kind">EXIT</span>
+    <span class="seq">receipt #3256</span>
+    <time>2026-12-05T11:52:42Z</time>
+    <span class="px">SOL $56.26</span>
+  </header>
+  <p class="reason">HORIZON: close SHORT from #3248 at 130 bps</p>
+  <details ><summary>Evidence (11) - pack <code>35ce92f9...</code></summary><ul class="ev"><li id="ev-PYTH-3256"><b>PYTH</b> <a>$56.2557</a> - EMA $56.8133, -98 bps from EMA, 7s old <code title="35e913abe53d446824b13c89c45598a2c3cd15262a53ab08aa4ae1d3980b1ada">35e913ab...</code></li><li id="ev-CB-3256"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$56.18</a> - 24h -1553 bps <code title="fa1dfdac84c999c29c6d6dee26a1813dbc50af2741bfee4fb8578a3bc5ab33f2">fa1dfdac...</code></li><li id="ev-KR-3256"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$56.31</a> - -591 bps vs 24h VWAP <code title="03e012d0ed069190e36d0b85d0dcfa5fc609911a8fc4314c3bb5b393c51cf4c6">03e012d0...</code></li><li id="ev-CG-3256"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$56.13</a> - 1h -31 bps, 24h -1599 bps, 7d -2020 bps <code title="6a7c729dd1a90911ca4c6ade0c9730db263f47756735cb33fb4a960a6b9e54ea">6a7c729d...</code></li><li id="ev-NEWS-1-3256"><b>NEWS-1</b> <a href="https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">'Memecoins had to walk' so tokenized RWAs could run: Solana exec</a> <code title="98bf4ff5425c5c714706fceb0e309dc4817c7573548a170ecee7c606bda67ff3">98bf4ff5...</code></li><li id="ev-NEWS-2-3256"><b>NEWS-2</b> <a href="https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Bronx man charged with $6M crypto theft in Coinbase impersonation fraud</a> <code title="57a503aaaaa739c44a939aa50c22a3d228f61f291b6cbb825b6c41ca260ec7ba">57a503aa...</code></li><li id="ev-NEWS-3-3256"><b>NEWS-3</b> <a href="https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto" target="_blank" rel="noopener">Lottura unveils blockchain-based transparent global lottery powered by crypto</a> <code title="4eca12783fb6d529dd9dd4b344e71550c0dfbbf4f392d78272c69cd4d2e40f99">4eca1278...</code></li><li id="ev-NEWS-4-3256"><b>NEWS-4</b> <a href="https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report</a> <code title="22074b156e1a57ea28bc6308a331ecd80f4cbfef8aedc1ac23cf806fbedfd83b">22074b15...</code></li><li id="ev-NEWS-5-3256"><b>NEWS-5</b> <a href="https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed" target="_blank" rel="noopener">Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed</a> <code title="ecd150bc3105a626037adf71f880e7ac3668f2f33abbdc9c8e71a18974b621e5">ecd150bc...</code></li><li id="ev-NEWS-6-3256"><b>NEWS-6</b> <a href="https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says" target="_blank" rel="noopener">Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says</a> <code title="67c3cfe311982b234c4423f830a0c045c42b4d3557946690746c6a7d20459001">67c3cfe3...</code></li><li id="ev-KOL-3256"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">26 signals from 9 public voices; convergence: 5 voices BEAR on BTC; 2 voices BEAR on ETH; 2 voices BEAR on SOL; SOL 0 bull / 2 bear</a> <code title="a839748d3bd450b3429a18d903811f087a60a31c3b860d30793fe43c433c3ede">a839748d...</code></li></ul></details>
+  
+  <div class="judge"><h4>NO DEBATE</h4><p>A position was open, so the exit rules ran alone. No model was asked.</p></div>
+  <details><summary>Rules (3/3 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>exit.pyth_fresh</code> Pyth age 7s, limit 900s</li><li class="pass"><span>PASS</span> <code>exit.trigger</code> SHORT from #3248: market moved -130 bps (position 130 bps), stop -200, target +400, horizon passed</li><li class="pass"><span>PASS</span> <code>exit.funded</code> exit wants 334404, available 9772426, minimum 100000</li></ul></details>
+  <footer>
+    <span>swap in 334404 -> est out 14854767 (min 14706219)</span>
+    <span>closed #3248 on HORIZON at 130 bps</span>
+    
+    <a href="record.html?seq=3256"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/5VXgaM3qaWZPKjkTQXTAowXUzatFh8w42fUArnj753x4TEktoQzs9x4gPSVTMGDcqHTztGEaYTmbmacFwvzU9xVi?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="4bbc12bab173a486dcb39671daeb0efc2478a86ca65e41382f34d2c9fb99c4fc">receipt 4bbc12bab173...</code>
+  </footer>
+</article>
 <article class="card" id="r3255">
   <header>
     <span class="badge hold">HOLD</span>
