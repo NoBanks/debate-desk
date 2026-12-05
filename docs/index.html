@@ -38,7 +38,7 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>3241</b><span>receipts on chain</span></div>
+  <div class="stat"><b>3242</b><span>receipts on chain</span></div>
   <div class="stat"><b>520</b><span>debates</span></div>
   <div class="stat"><b>214</b><span>entries</span></div>
   <div class="stat"><b>213</b><span>rule exits</span></div>
@@ -57,6 +57,28 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r3241">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #3241</span>
+    <time>2026-12-05T08:00:53Z</time>
+    <span class="px">SOL $57.64</span>
+  </header>
+  <p class="reason">position from #3237 open at -20 bps; no exit condition met</p>
+  <details ><summary>Evidence (11) - pack <code>65f9ae1b...</code></summary><ul class="ev"><li id="ev-PYTH-3241"><b>PYTH</b> <a>$57.6396</a> - EMA $57.5533, 14 bps from EMA, 28s old <code title="9a70a0d41d0383bf12c40f9dbe65884028d562ef93782c7a79040ddbaa2dd0bb">9a70a0d4...</code></li><li id="ev-CB-3241"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$57.6</a> - 24h -1386 bps <code title="5839bf04c545e2b08b84c290bd2011620725d4077331f229fcd7ab58dec7d1c0">5839bf04...</code></li><li id="ev-KR-3241"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$57.59</a> - -502 bps vs 24h VWAP <code title="d5edd376b0c483a1a2f6a6455460677426f7f8681fd6fa81866b74ce4372434d">d5edd376...</code></li><li id="ev-CG-3241"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$57.73</a> - 1h 24 bps, 24h -1370 bps, 7d -1911 bps <code title="799a851609899d04c2d5a279147a025fc3e41f82c85f17558295cc8e839297b1">799a8516...</code></li><li id="ev-NEWS-1-3241"><b>NEWS-1</b> <a href="https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">'Memecoins had to walk' so tokenized RWAs could run: Solana exec</a> <code title="86ab141486f47ea2581168b042fcb5a785f36002fe4d18310af32348857a3b9f">86ab1414...</code></li><li id="ev-NEWS-2-3241"><b>NEWS-2</b> <a href="https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report</a> <code title="cc6c79d01be0e9ae9bd21b3d32b450f57def964ecde01cc4fc345f6f01024649">cc6c79d0...</code></li><li id="ev-NEWS-3-3241"><b>NEWS-3</b> <a href="https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed" target="_blank" rel="noopener">Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed</a> <code title="8104ce6a81fd2c3bcf4402999000bddf8a40122cd71401583d5cc0b6352bc6d7">8104ce6a...</code></li><li id="ev-NEWS-4-3241"><b>NEWS-4</b> <a href="https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says" target="_blank" rel="noopener">Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says</a> <code title="c1ea0a58e6f1a13249dc6301056ef657ac2b6455c0ec5dfad4ad5878c9a59416">c1ea0a58...</code></li><li id="ev-NEWS-5-3241"><b>NEWS-5</b> <a href="https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings" target="_blank" rel="noopener">Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings</a> <code title="8596f412b5c4852f4dde72eb4fe39d4f74f1f3704f5f42ff2fe6d88a9f4e7fcc">8596f412...</code></li><li id="ev-NEWS-6-3241"><b>NEWS-6</b> <a href="https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan" target="_blank" rel="noopener">Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan</a> <code title="3d466cc2d62b352d54114b3efd8cedcd77e0f7de323b130bf95ddc9f60db6605">3d466cc2...</code></li><li id="ev-KOL-3241"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">30 signals from 9 public voices; convergence: 5 voices BEAR on BTC; 4 voices BEAR on ETH; 2 voices BEAR on SOL; SOL 0 bull / 2 bear</a> <code title="9515bebd011c5cdc756aeedb9ac419c6dcec5cb2d7f1a29a33e639f4732f118f">9515bebd...</code></li></ul></details>
+  
+  <div class="judge"><h4>NO DEBATE</h4><p>A position was open, so the exit rules ran alone. No model was asked.</p></div>
+  <details><summary>Rules (1/2 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>exit.pyth_fresh</code> Pyth age 28s, limit 900s</li><li class="fail"><span>FAIL</span> <code>exit.trigger</code> SHORT from #3237: market moved 20 bps (position -20 bps), stop -200, target +400, horizon not reached</li></ul></details>
+  <footer>
+    
+    
+    <span>open SHORT from #3237 at $57.52</span>
+    <a href="record.html?seq=3241"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/2BrpxVpnMAcATptApf66kCRdRTMjQjfa4tMieScRBENHCfBu6BCg9stZjnLQ8Hck7Luv8kMibk9MWd3b4pdiD1yd?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="d9445691157724b05b456177bd27b297b4c53d81b5a72175295624a00bcc476d">receipt d94456911577...</code>
+  </footer>
+</article>
 <article class="card" id="r3240">
   <header>
     <span class="badge hold">HOLD</span>
