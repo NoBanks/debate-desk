@@ -38,9 +38,9 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>3436</b><span>receipts on chain</span></div>
-  <div class="stat"><b>630</b><span>debates</span></div>
-  <div class="stat"><b>224</b><span>entries</span></div>
+  <div class="stat"><b>3437</b><span>receipts on chain</span></div>
+  <div class="stat"><b>631</b><span>debates</span></div>
+  <div class="stat"><b>225</b><span>entries</span></div>
   <div class="stat"><b>224</b><span>rule exits</span></div>
   <div class="stat"><b>38</b><span>rulings blocked by rules</span></div>
   <div class="stat"><b>+2886</b><span>bps on closed trades (market price)</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r3436">
+  <header>
+    <span class="badge sell">SELL</span>
+    <span class="kind">ENTRY</span>
+    <span class="seq">receipt #3436</span>
+    <time>2026-12-07T10:14:10Z</time>
+    <span class="px">SOL $62.72</span>
+  </header>
+  <p class="reason">BEAR won: SELL 16250000 lamports at conviction 65, stop 100 bps, target 200 bps, 60 min</p>
+  <details ><summary>Evidence (11) - pack <code>4036b599...</code></summary><ul class="ev"><li id="ev-PYTH-3436"><b>PYTH</b> <a>$62.724</a> - EMA $62.5639, 25 bps from EMA, 9s old <code title="32f82f057edb889cf22b5e5334489365efb7123d2ebd9f8079b18e9cd2982892">32f82f05...</code></li><li id="ev-CB-3436"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$62.73</a> - 24h 483 bps <code title="e16f649fb4e06b9c1f49e32d3108c0d2d96d5a640c1c6555f245c2c62bdf0277">e16f649f...</code></li><li id="ev-KR-3436"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$62.73</a> - 208 bps vs 24h VWAP <code title="6b0806f02bfe0b65cf88bdcc286d8c48580df93a62c2d4ac89db3b77b7326619">6b0806f0...</code></li><li id="ev-CG-3436"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$62.69</a> - 1h 12 bps, 24h 529 bps, 7d -1227 bps <code title="e0665432c85ca8b165490d8a184f8be000b7ddec8b772ab2c22e555a44691dec">e0665432...</code></li><li id="ev-NEWS-1-3436"><b>NEWS-1</b> <a href="https://www.coindesk.com/policy/2026/12/07/uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears" target="_blank" rel="noopener">UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears</a> <code title="e4ec3d977f63773dc86e69aed03db75917ed7920ffcf7c036bdf779cc50773e5">e4ec3d97...</code></li><li id="ev-NEWS-2-3436"><b>NEWS-2</b> <a href="https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">UK targets near-final tokenized securities framework by mid-2028</a> <code title="6210a9880d81d0c0e37b55a26c45912cfd35b883a1bf00c795ff1cf72be73db8">6210a988...</code></li><li id="ev-NEWS-3-3436"><b>NEWS-3</b> <a href="https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead" target="_blank" rel="noopener">Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead</a> <code title="bc903c6437122d36801dcf7e312bdb13b15a661e0c38d1bc4339e21c3967f91c">bc903c64...</code></li><li id="ev-NEWS-4-3436"><b>NEWS-4</b> <a href="https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare</a> <code title="14b836dfe2f270410c941a166e7c84fefc8daa7984e4914978cf999bebb0f807">14b836df...</code></li><li id="ev-NEWS-5-3436"><b>NEWS-5</b> <a href="https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">BN254 explained: What Ethereum's warning means for crypto</a> <code title="215556a9015b58816bd0d9e6d4e92eba9ff63fb07d508980535a8669920ee221">215556a9...</code></li><li id="ev-NEWS-6-3436"><b>NEWS-6</b> <a href="https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse" target="_blank" rel="noopener">Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse</a> <code title="7ee478d744c64afc386dd8633e2f1c45cb7f71885736c692a02251948c10d6ed">7ee478d7...</code></li><li id="ev-KOL-3436"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">22 signals from 9 public voices; convergence: 2 voices BEAR on BTC; 2 voices BEAR on ETH; 2 voices BEAR on SOL; SOL 0 bull / 2 bear</a> <code title="285fcbdef95d4d6f275592cbb9d0a63a5cd03c2064d7dc198ad3165ae9e2dc0d">285fcbde...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 10</span></h4>
+    <p class="thesis">The evidence for buying SOL right now is very weak as it is heavily outweighed by bearish flows, negative public voice convergence, and strict desk rules.</p>
+    <ol><li>Public market voices show a bearish convergence against SOL, which requires cutting size or avoiding the trade under desk rules. <a class="cite" href="#ev-KOL-3436">KOL</a><div class="ce">Two distinct KOL voices converging on a bearish stance for SOL causes the trade size to be cut to 50% or dismissed, making a strong bull case impossible.</div></li></ol>
+    <p class="muted">Would change my mind: Positive spot ETF net flows for SOL and bullish consensus among multiple independent market voices.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 65</span></h4>
+    <p class="thesis">The evidence points to ongoing heavy insider liquidations and spot ETF outflows, creating downward pressure on SOL despite short-term intraday gains.</p>
+    <ol><li>Major holders and early investors are aggressively dumping large amounts of SOL into market maker wallets. <a class="cite" href="#ev-KOL-3436">KOL</a><div class="ce">Linked wallets of Forward Industries Chairman Kyle Samani transferred hundreds of thousands of SOL to FalconX and Wintermute, creating sustained sell-side distribution pressure that causes downward price moves.</div></li><li>Spot SOL ETFs experienced net outflows over the prior week. <a class="cite" href="#ev-KOL-3436">KOL</a><div class="ce">Negative weekly net outflows of $5.42 million from spot SOL ETFs indicate a withdrawal of institutional capital, reducing buy support and driving prices lower.</div></li><li>SOL is down substantially over a broader 7-day window. <a class="cite" href="#ev-CG-3436">CG</a><div class="ce">A 7-day change of -1227 bps demonstrates a persistent medium-term downtrend that overwhelms minor 24-hour bounces.</div></li></ol>
+    <p class="muted">Would change my mind: A complete reversal of ETF flows into positive net inflows combined with a cessation of insider wallet transfers to market makers and a break above the 24-hour high of 62.96.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">BEAR wins - SELL at conviction 65</span></h4>
+        <p>The bear case is supported by evidence of continued insider distribution, with early investor linked wallets moving large amounts of SOL to market makers [KOL], alongside weekly spot SOL ETF outflows representing institutional capital withdrawal [KOL], and a notable negative 7-day price change [CG]. The bull advocate failed to present a coherent bullish thesis, instead arguing a weak case and essentially conceding the point. Because two public voices converge bearishly on SOL, the trade size will be halved per desk rules.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-KOL-3436">KOL</a> <a class="cite" href="#ev-CG-3436">CG</a> - stop 100 bps, target 200 bps, horizon 60 min, size 50% of max</p>
+        <p class="muted">Rejected:</p><ul><li><b>BULL</b>: The evidence for buying SOL right now is very weak as it is heavily outweighed by bearish flows, negative public voice convergence, and strict desk rules. - The bull advocate argues entirely against their own side, admitting the case is weak and favoring the bearish argument instead of providing a valid long thesis.</li></ul>
+      </div>
+  <details><summary>Rules (9/9 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>evidence.pyth_fresh</code> Pyth age 9s, limit 900s</li><li class="pass"><span>PASS</span> <code>evidence.pyth_tight</code> Pyth confidence 2 bps, limit 100</li><li class="pass"><span>PASS</span> <code>evidence.sources_agree</code> CB 0 bps vs PYTH, KR 0 bps vs PYTH, CG -5 bps vs PYTH; limit 150 bps</li><li class="pass"><span>PASS</span> <code>ruling.citations_valid</code> cited [KOL, CG]; unknown []; need 2+</li><li class="pass"><span>PASS</span> <code>ruling.coherent</code> winner BEAR, verdict SELL</li><li class="pass"><span>PASS</span> <code>ruling.conviction</code> conviction 65, minimum 60</li><li class="pass"><span>PASS</span> <code>ruling.exit_plan</code> stop 100 bps, target 200 bps, horizon 60 min (judge asked 100/200/60, clamped to policy)</li><li class="pass"><span>PASS</span> <code>kol.no_counter_narrative</code> 0 public voice(s) net BULL on SOL against this SELL (cut at 2+); no cut; KOL never adds size</li><li class="pass"><span>PASS</span> <code>risk.funded</code> size 16250000 lamports (max 50000000 x 50% x conviction 65%), available 1424409485, minimum 5000000</li></ul></details>
+  <footer>
+    <span>swap in 16250000 -> est out 364203 (min 360560)</span>
+    
+    <span>open SHORT from #3436 at $62.72</span>
+    <a href="record.html?seq=3436"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/3hZkqmbMKzro5EnGvShrKC8A41oUjpn71fHdmaEwFGM6JX4dWK5J2dwAh8pevjyc68nqHTBEX39N5prJxrPfVf7G?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="7cf0e00f12948dd6bd701abec1f50a2f093f4e5725a31dba0e722b0f2d965e09">receipt 7cf0e00f1294...</code>
+  </footer>
+</article>
 <article class="card" id="r3435">
   <header>
     <span class="badge hold">HOLD</span>
