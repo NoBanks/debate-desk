@@ -38,8 +38,8 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>3608</b><span>receipts on chain</span></div>
-  <div class="stat"><b>786</b><span>debates</span></div>
+  <div class="stat"><b>3609</b><span>receipts on chain</span></div>
+  <div class="stat"><b>787</b><span>debates</span></div>
   <div class="stat"><b>227</b><span>entries</span></div>
   <div class="stat"><b>227</b><span>rule exits</span></div>
   <div class="stat"><b>38</b><span>rulings blocked by rules</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r3608">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #3608</span>
+    <time>2026-12-09T09:56:11Z</time>
+    <span class="px">SOL $60.15</span>
+  </header>
+  <p class="reason">judge ruled HOLD (conviction 50)</p>
+  <details ><summary>Evidence (11) - pack <code>3f50e9aa...</code></summary><ul class="ev"><li id="ev-PYTH-3608"><b>PYTH</b> <a>$60.152</a> - EMA $60.2208, -11 bps from EMA, 11s old <code title="231af3c3b73ee1d0a6c05c036677e4a780c61c621be3a5be1db157ed7b65c874">231af3c3...</code></li><li id="ev-CB-3608"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$60.15</a> - 24h 23 bps <code title="389279e67b0e14c434a128f3196cceebd51c58a4d7d8a0d9c8de7d1311e69e28">389279e6...</code></li><li id="ev-KR-3608"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$60.16</a> - 42 bps vs 24h VWAP <code title="b7f00fc121ae8b89b126b9b318704fa01c82a7c717650932329e1ef44e854091">b7f00fc1...</code></li><li id="ev-CG-3608"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$60.11</a> - 1h 33 bps, 24h 5 bps, 7d -1685 bps <code title="89adff8b3955e3a0d0214805a0be70cc8b9ab5c4c9a5b418076621c67de53fa9">89adff8b...</code></li><li id="ev-NEWS-1-3608"><b>NEWS-1</b> <a href="https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m" target="_blank" rel="noopener">GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M</a> <code title="6174e72f332d563e8eeda84e407147c72dbacb097a802ad998efe46557164d57">6174e72f...</code></li><li id="ev-NEWS-2-3608"><b>NEWS-2</b> <a href="https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Ethereum Foundation declares 'war mode' to fast-track quantum security</a> <code title="9d36a211db387a01dfcc18c310024024ed8913791e25ff5012ea2745df5103d0">9d36a211...</code></li><li id="ev-NEWS-3-3608"><b>NEWS-3</b> <a href="https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows</a> <code title="288223ecc0a334bef2e0464f5b308cec581ce0bceaa7e0a3f02845cb427a0104">288223ec...</code></li><li id="ev-NEWS-4-3608"><b>NEWS-4</b> <a href="https://www.coindesk.com/tech/2026/12/09/xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch" target="_blank" rel="noopener">XRP Ledger catches a flaw that could have charged borrowers twice before lending launch</a> <code title="b0e9b19421dfa23ada87c3f5c2e815e83a46d09837689e80b436130580052cff">b0e9b194...</code></li><li id="ev-NEWS-5-3608"><b>NEWS-5</b> <a href="https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks" target="_blank" rel="noopener">Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks</a> <code title="351f8a196ab357e62e98b2ec06e41cdde4adbe0eda7b3a3750d937e72b231019">351f8a19...</code></li><li id="ev-NEWS-6-3608"><b>NEWS-6</b> <a href="https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange" target="_blank" rel="noopener">A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange</a> <code title="100299be87a0d63cf4383bc32c97eb8a6bd203ff7751058f573bb549a0116a30">100299be...</code></li><li id="ev-KOL-3608"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">28 signals from 9 public voices; convergence: 3 voices BEAR on BTC; SOL 0 bull / 0 bear</a> <code title="907863eb4c7262897950097398d677738625e23ced121ded760decca1fe3b90b">907863eb...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 10</span></h4>
+    <p class="thesis">The evidence for buying SOL right now is extremely weak, as spot inflows are negative and the overall data fails to provide a strong bullish catalyst, warranting a very low confidence score.</p>
+    <ol><li>SOL spot ETFs experienced net outflows recently. <a class="cite" href="#ev-KOL-3608">KOL</a><div class="ce">Cointelegraph reporting shows SOL spot ETFs had negative net flows of -$12.22M, which creates selling pressure and reduces immediate upside momentum.</div></li><li>Price changes over the last 24 hours are marginal. <a class="cite" href="#ev-CG-3608">CG</a> <a class="cite" href="#ev-CB-3608">CB</a> <a class="cite" href="#ev-KR-3608">KR</a><div class="ce">CoinGecko shows a minor 24h change of 5 basis points, indicating stagnant near-term price action and an absence of strong buying demand.</div></li></ol>
+    <p class="muted">Would change my mind: Significant positive net inflows into SOL spot ETFs combined with a sharp increase in 24h trading volume and positive price acceleration.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 10</span></h4>
+    <p class="thesis">The evidence for selling SOL is weak as prices show slight upward movement and spot ETF outflows are modest, meaning conviction is low and no short trade should be executed.</p>
+    <ol><li>SOL spot ETFs saw net outflows of 12.22M USD. <a class="cite" href="#ev-KOL-3608">KOL</a><div class="ce">Outflows in spot ETFs cause institutional distribution, leading to downward pressure on SOL/USD prices.</div></li></ol>
+    <p class="muted">Would change my mind: Substantial sustained net outflows across multiple reporting periods combined with breakdown of local price supports on high volume.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">NEITHER wins - HOLD at conviction 50</span></h4>
+        <p>Both advocates present low conviction cases below the required threshold of 60 for taking a trade. Price sources (PYTH, CB, KR, CG) are tightly aligned around 60.15 USD, satisfying the agreement check, but there is insufficient directional edge and lack of decisive strong catalysts to trigger a buy or sell. Therefore, holding is the correct decision.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-PYTH-3608">PYTH</a> <a class="cite" href="#ev-CG-3608">CG</a> - stop 100 bps, target 100 bps, horizon 60 min, size 0% of max</p>
+        <p class="muted">Rejected:</p><ul><li><b>BULL</b>: SOL spot ETFs experienced net inflows and positive momentum. - The bull advocate actually argued the evidence was extremely weak, contradicting a bull stance, and cited outflows rather than inflows.</li></ul>
+      </div>
+  <details><summary>Rules (5/6 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>evidence.pyth_fresh</code> Pyth age 11s, limit 900s</li><li class="pass"><span>PASS</span> <code>evidence.pyth_tight</code> Pyth confidence 2 bps, limit 100</li><li class="pass"><span>PASS</span> <code>evidence.sources_agree</code> CB 0 bps vs PYTH, KR 1 bps vs PYTH, CG -6 bps vs PYTH; limit 150 bps</li><li class="pass"><span>PASS</span> <code>ruling.citations_valid</code> cited [PYTH, CG]; unknown []; need 2+</li><li class="pass"><span>PASS</span> <code>ruling.coherent</code> winner NEITHER, verdict HOLD</li><li class="fail"><span>FAIL</span> <code>ruling.verdict</code> judge ruled HOLD</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=3608"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/3JiuWPqhmh92ZkB1zbJLxEhaD32E8uByYRWVMeMENmYEqJbwmD6wAfn34XoM6snEkZfkQGgFE2zFs1SG6ucBEAju?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="4149cfd1ebdc17a1d2a98152c9beac879080896ec34f307b312e755e85ecf65c">receipt 4149cfd1ebdc...</code>
+  </footer>
+</article>
 <article class="card" id="r3607">
   <header>
     <span class="badge hold">HOLD</span>
