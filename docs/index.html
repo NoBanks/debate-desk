@@ -38,8 +38,8 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>3610</b><span>receipts on chain</span></div>
-  <div class="stat"><b>788</b><span>debates</span></div>
+  <div class="stat"><b>3611</b><span>receipts on chain</span></div>
+  <div class="stat"><b>789</b><span>debates</span></div>
   <div class="stat"><b>227</b><span>entries</span></div>
   <div class="stat"><b>227</b><span>rule exits</span></div>
   <div class="stat"><b>38</b><span>rulings blocked by rules</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r3610">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #3610</span>
+    <time>2026-12-09T10:27:20Z</time>
+    <span class="px">SOL $60.68</span>
+  </header>
+  <p class="reason">judge ruled HOLD (conviction 40)</p>
+  <details ><summary>Evidence (11) - pack <code>2da1832e...</code></summary><ul class="ev"><li id="ev-PYTH-3610"><b>PYTH</b> <a>$60.6768</a> - EMA $60.2876, 64 bps from EMA, 23s old <code title="60c1f3049ed8a2cd5a473de2469f3a264399871630a37f0215dff8ccd5d68a88">60c1f304...</code></li><li id="ev-CB-3610"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$60.64</a> - 24h 103 bps <code title="137cc8413c9c4faa92a75a02e12f0dfc9a78b239d4260776b7b1682437ae80df">137cc841...</code></li><li id="ev-KR-3610"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$60.66</a> - 120 bps vs 24h VWAP <code title="25f58ae843ad0d0fe3c951c185d662e82eaafc0a1fb66f4ba9df23118b8f5591">25f58ae8...</code></li><li id="ev-CG-3610"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$60.83</a> - 1h -57 bps, 24h 144 bps, 7d -1743 bps <code title="715db0936169776a35223478c46a880aa6d0673a3aa112b9fbdfa14c2b005c9a">715db093...</code></li><li id="ev-NEWS-1-3610"><b>NEWS-1</b> <a href="https://www.coindesk.com/markets/2026/12/09/bitcoin-implied-volatility-retreats-from-a-panic-spike-to-170" target="_blank" rel="noopener">Bitcoin 'implied volatility' retreats from a panic spike to 170%</a> <code title="4d7c14531b7e8b285ee0f95cc673ee30e2837ad8da45b799b7205197758f1378">4d7c1453...</code></li><li id="ev-NEWS-2-3610"><b>NEWS-2</b> <a href="https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000" target="_blank" rel="noopener">Fed is about to make a big mistake, experts say. Bitcoin tops $48,000</a> <code title="d98222b908377039c6abbf442686b4bf57dad2387d9e09f4d4cd852c91cb9ddc">d98222b9...</code></li><li id="ev-NEWS-3-3610"><b>NEWS-3</b> <a href="https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Cboe taps Ondo to explore US trading venue for tokenized stocks</a> <code title="d18e19f8d728ec8538d46d98d74de084dc57ca2d1f1c29ab680b7b62173bc2e6">d18e19f8...</code></li><li id="ev-NEWS-4-3610"><b>NEWS-4</b> <a href="https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m" target="_blank" rel="noopener">GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M</a> <code title="74e9f35eefa5d9fa5f77488b9e4dc719d40c9692b93f93b756d1e4617a5cfe5d">74e9f35e...</code></li><li id="ev-NEWS-5-3610"><b>NEWS-5</b> <a href="https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Ethereum Foundation declares 'war mode' to fast-track quantum security</a> <code title="8c50eeb083996b6a8ca7b80e65ab25e86aa6738affce4af40cafce3851b431d1">8c50eeb0...</code></li><li id="ev-NEWS-6-3610"><b>NEWS-6</b> <a href="https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows</a> <code title="18d18328bd3df57f108d81ac4fbafdf6c44879cdb303f018abf1f4eeb746a6f5">18d18328...</code></li><li id="ev-KOL-3610"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">25 signals from 9 public voices; convergence: 2 voices BEAR on BTC; SOL 0 bull / 0 bear</a> <code title="abe463e93a639470ddae27f5d103966afd71972f3629badde3ebe49e87f78ea0">abe463e9...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 35</span></h4>
+    <p class="thesis">The evidence for buying SOL right now is weak and unsupported by decisive bullish catalysts, as the available exchange data shows modest 24-hour gains while CoinGecko indicates a sharp 7-day decline and negative 1-hour momentum, requiring a lowered confidence score.</p>
+    <ol><li>SOL has positive 24-hour price change and trading volume across major exchanges like Coinbase and Kraken. <a class="cite" href="#ev-CB-3610">CB</a> <a class="cite" href="#ev-KR-3610">KR</a><div class="ce">Coinbase shows SOL up 103 bps at 60.64 USD and Kraken shows a 164 bps increase at 60.66 USD with positive volume, which causes a weak short-term upward drift argument.</div></li><li>Wider timeframe data and recent momentum for SOL show significant weakness, limiting the bull case. <a class="cite" href="#ev-CG-3610">CG</a><div class="ce">CoinGecko reports a 7-day drop of 1743 bps and a 1-hour decline of 57 bps, which causes downward pressure and offsets the minor 24-hour gains.</div></li></ol>
+    <p class="muted">Would change my mind: A sustained reversal of the 7-day downtrend backed by multi-exchange volume expansion and positive spot ETF flows for Solana.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 15</span></h4>
+    <p class="thesis">The evidence for selling SOL right now is extremely weak, as spot prices show positive momentum over 24 hours and net outflows are minimal.</p>
+    <ol><li>SOL spot prices and 24-hour changes are positive across major exchanges. <a class="cite" href="#ev-CB-3610">CB</a> <a class="cite" href="#ev-KR-3610">KR</a> <a class="cite" href="#ev-CG-3610">CG</a><div class="ce">Positive 24-hour price changes and upward price action indicate a lack of bearish momentum, making a short case difficult to justify.</div></li><li>Public market voices report modest ETF outflows for SOL. <a class="cite" href="#ev-KOL-3610">KOL</a><div class="ce">Minor spot ETF net outflows could imply slight selling pressure, but this alone does not outweigh the positive price action.</div></li></ol>
+    <p class="muted">Would change my mind: A significant acceleration in net outflows, widespread bearish public sentiment, and a breakdown of local support levels across exchanges.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">NEITHER wins - HOLD at conviction 40</span></h4>
+        <p>Neither advocate makes a compelling case supported by high conviction. The Bull case cites modest 24-hour gains but acknowledges the severe 7-day drop and negative 1-hour momentum, while the Bear case concedes that spot prices and 24-hour changes are positive. With conviction below the required 60 threshold and mixed signals across timeframes, a HOLD decision is mandated.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-CB-3610">CB</a> <a class="cite" href="#ev-KR-3610">KR</a> <a class="cite" href="#ev-CG-3610">CG</a> - stop 50 bps, target 50 bps, horizon 30 min, size 0% of max</p>
+        <p class="muted">Rejected:</p><ul><li><b>BULL</b>: SOL has positive 24-hour price change and trading volume across major exchanges like Coinbase and Kraken. - The cited evidence shows modest gains, but the bull advocate assigns an insufficient confidence score of 35 and admits wider timeframe weakness, failing to meet the conviction threshold.</li><li><b>BEAR</b>: Public market voices report modest ETF outflows for SOL. - The cited KOL post indicates a minor outflow of 12.22M USD, but the bear advocate correctly notes this is too weak to justify a sell thesis against positive spot price action.</li></ul>
+      </div>
+  <details><summary>Rules (5/6 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>evidence.pyth_fresh</code> Pyth age 23s, limit 900s</li><li class="pass"><span>PASS</span> <code>evidence.pyth_tight</code> Pyth confidence 2 bps, limit 100</li><li class="pass"><span>PASS</span> <code>evidence.sources_agree</code> CB -6 bps vs PYTH, KR -2 bps vs PYTH, CG 25 bps vs PYTH; limit 150 bps</li><li class="pass"><span>PASS</span> <code>ruling.citations_valid</code> cited [CB, KR, CG]; unknown []; need 2+</li><li class="pass"><span>PASS</span> <code>ruling.coherent</code> winner NEITHER, verdict HOLD</li><li class="fail"><span>FAIL</span> <code>ruling.verdict</code> judge ruled HOLD</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=3610"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/2gAAHJCy27L21cZFSSLRfTsUX8FQyLFihCQCAB5mvN5aAiuATL2KRNWo6RLWy62kTprSGtcZ3GeArMhzPK2WFQ8H?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="82ffca99ac456f5084d733d6420bd175dfe38f1c58d3d80bcc2bce3e3557ce11">receipt 82ffca99ac45...</code>
+  </footer>
+</article>
 <article class="card" id="r3609">
   <header>
     <span class="badge hold">HOLD</span>
