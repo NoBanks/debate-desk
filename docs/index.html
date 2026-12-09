@@ -38,8 +38,8 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>3601</b><span>receipts on chain</span></div>
-  <div class="stat"><b>779</b><span>debates</span></div>
+  <div class="stat"><b>3602</b><span>receipts on chain</span></div>
+  <div class="stat"><b>780</b><span>debates</span></div>
   <div class="stat"><b>227</b><span>entries</span></div>
   <div class="stat"><b>227</b><span>rule exits</span></div>
   <div class="stat"><b>38</b><span>rulings blocked by rules</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r3601">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #3601</span>
+    <time>2026-12-09T08:07:39Z</time>
+    <span class="px">SOL $60.10</span>
+  </header>
+  <p class="reason">judge ruled HOLD (conviction 0)</p>
+  <details ><summary>Evidence (11) - pack <code>8890dbf9...</code></summary><ul class="ev"><li id="ev-PYTH-3601"><b>PYTH</b> <a>$60.0966</a> - EMA $60.0478, 8 bps from EMA, 12s old <code title="fe34cf005a5839074af557e7a2c96550ca790b7a6d4e99574764b2bb1d366387">fe34cf00...</code></li><li id="ev-CB-3601"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$60.07</a> - 24h 35 bps <code title="c6a0960999546940c6b0a179193ed9f61993094e0bd199b994e230d0f182c06a">c6a09609...</code></li><li id="ev-KR-3601"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$60.1</a> - 35 bps vs 24h VWAP <code title="b8256e9d16fcde20b5494a22f0df07edbc19d7ae4d444ce43052e14724097968">b8256e9d...</code></li><li id="ev-CG-3601"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$60.1</a> - 1h 131 bps, 24h 99 bps, 7d -1671 bps <code title="8d651dea0e7692fd3d74a2d066f56d8e98b76852a2750214b4b56ed32dcb5a41">8d651dea...</code></li><li id="ev-NEWS-1-3601"><b>NEWS-1</b> <a href="https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks" target="_blank" rel="noopener">Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks</a> <code title="d9bcfeaef89d00f19f8eda4d2d0d0203f207ab88cec14972c6d1a711c26fa413">d9bcfeae...</code></li><li id="ev-NEWS-2-3601"><b>NEWS-2</b> <a href="https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange" target="_blank" rel="noopener">A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange</a> <code title="2ea9a078acdb955649ad078287833ce73688b7e25b6b18a7c5a0993ac985547a">2ea9a078...</code></li><li id="ev-NEWS-3-3601"><b>NEWS-3</b> <a href="https://www.coindesk.com/policy/2026/12/09/u-s-military-bill-bars-soldiers-from-using-classified-information-to-trade-on-prediction-markets-includes-sports-in-definition" target="_blank" rel="noopener">Senate military bill bans troops and spies from trading classified info on prediction markets, includes sports in definition</a> <code title="788ff4dc6c69ca9edc11af34f8900c37266a2726b9a104ec9c2cd4e6d1e84660">788ff4dc...</code></li><li id="ev-NEWS-4-3601"><b>NEWS-4</b> <a href="https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Here's what happened in crypto today</a> <code title="475f033d0fdc508d6716b074beee2523f51f4086ab336af2d5f964c9279fd82e">475f033d...</code></li><li id="ev-NEWS-5-3601"><b>NEWS-5</b> <a href="https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Ethereum's post-quantum testnet hums along 18 hours after launch</a> <code title="1730c0d5f036130b048e09cb855c838da0190f333176a5e79247b6e0a8604207">1730c0d5...</code></li><li id="ev-NEWS-6-3601"><b>NEWS-6</b> <a href="https://www.coindesk.com/business/2026/12/09/crypto-trading-firm-amber-group-looking-for-a-buyer-at-well-below-previous-valuation" target="_blank" rel="noopener">Crypto trading firm Amber Group is looking for a buyer 'well below' previous valuation</a> <code title="2ef25cbd2a3d37864892853593accada4f438f5bdd5b79c3d5bfd2f9263d50b4">2ef25cbd...</code></li><li id="ev-KOL-3601"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">29 signals from 9 public voices; convergence: 5 voices BEAR on BTC; SOL 0 bull / 0 bear</a> <code title="e30fab9256b30b313ea01a09d45b9d520794dfdfeb699a0c344661f671f3c6fc">e30fab92...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 10</span></h4>
+    <p class="thesis">The evidence for buying SOL is exceptionally weak because price momentum is mixed with negative spot ETF flows and a 7-day decline, resulting in a low confidence score that does not clear the desk threshold.</p>
+    <ol><li>SOL spot ETFs saw net outflows on December 8. <a class="cite" href="#ev-KOL-3601">KOL</a><div class="ce">Negative net ETF flows of negative 12.22 million USD on SOL spot ETFs cause downward pressure on price expectation.</div></li><li>SOL has experienced a negative 7-day return. <a class="cite" href="#ev-CG-3601">CG</a><div class="ce">A 7-day change of negative 1671 bps indicates a larger medium-term downtrend overriding short-term 1h or 24h positive changes.</div></li></ol>
+    <p class="muted">Would change my mind: Sustained positive net ETF inflows across multiple days, a reversal of the 7-day negative trend into positive territory, and a larger accumulation of positive market momentum.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 15</span></h4>
+    <p class="thesis">The evidence supporting a bearish stance on SOL is extremely weak, as spot ETF data showing net outflows and a minor drop in the 7-day window are heavily outweighed by positive 24-hour price appreciation and strong spot exchange stats.</p>
+    <ol><li>SOL spot ETFs experienced net outflows recently. <a class="cite" href="#ev-KOL-3601">KOL</a><div class="ce">Recent net outflows of 12.22M USD from SOL spot ETFs create immediate selling pressure, depressing short-term price action.</div></li></ol>
+    <p class="muted">Would change my mind: A sustained increase in multi-exchange volume selling, larger consecutive daily ETF outflows, and a broader market breakdown below key 24-hour lows.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">NEITHER wins - HOLD at conviction 0</span></h4>
+        <p>Both advocates present extremely low conviction theses under 60, and neither side builds a compelling directional case meeting the desk threshold. Price action shows modest positive 24-hour returns across Coinbase, Kraken, and CoinGecko [CB, KR, CG], while ETF flows show mild outflows [KOL]. Due to insufficient directional conviction and lack of strong catalysts, the correct verdict is HOLD.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-CB-3601">CB</a> <a class="cite" href="#ev-KR-3601">KR</a> <a class="cite" href="#ev-CG-3601">CG</a> <a class="cite" href="#ev-KOL-3601">KOL</a> - stop 100 bps, target 100 bps, horizon 60 min, size 0% of max</p>
+        <p class="muted">Rejected:</p><ul><li><b>BULL</b>: SOL spot ETFs saw net outflows on December 8 causing downward pressure. - The advocate cites this as a bullish point while arguing for buying, which is internally contradictory and fails to establish a buy thesis.</li><li><b>BEAR</b>: SOL spot ETF outflows create immediate selling pressure depressing short term price action. - The advocate cites net outflows as a bear point but argues that bearish stance is extremely weak, failing to justify a actionable short position given positive 24h metrics.</li></ul>
+      </div>
+  <details><summary>Rules (5/6 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>evidence.pyth_fresh</code> Pyth age 12s, limit 900s</li><li class="pass"><span>PASS</span> <code>evidence.pyth_tight</code> Pyth confidence 2 bps, limit 100</li><li class="pass"><span>PASS</span> <code>evidence.sources_agree</code> CB -4 bps vs PYTH, KR 0 bps vs PYTH, CG 0 bps vs PYTH; limit 150 bps</li><li class="pass"><span>PASS</span> <code>ruling.citations_valid</code> cited [CB, KR, CG, KOL]; unknown []; need 2+</li><li class="pass"><span>PASS</span> <code>ruling.coherent</code> winner NEITHER, verdict HOLD</li><li class="fail"><span>FAIL</span> <code>ruling.verdict</code> judge ruled HOLD</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=3601"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/4QY69g3GL34TZzGfYGSgJMSo5pzzjAqCPuS5QAj2yDnVm8HFqXWGFPKCx7wNU2BAriTr1dyzpR44fvR2NvhLdDtt?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="5b3187741292fac509691a8e6163d97f6be6556c5924a3940d602c196f2dc3e2">receipt 5b3187741292...</code>
+  </footer>
+</article>
 <article class="card" id="r3600">
   <header>
     <span class="badge hold">HOLD</span>
