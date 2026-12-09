@@ -38,8 +38,8 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>3644</b><span>receipts on chain</span></div>
-  <div class="stat"><b>806</b><span>debates</span></div>
+  <div class="stat"><b>3645</b><span>receipts on chain</span></div>
+  <div class="stat"><b>807</b><span>debates</span></div>
   <div class="stat"><b>229</b><span>entries</span></div>
   <div class="stat"><b>229</b><span>rule exits</span></div>
   <div class="stat"><b>38</b><span>rulings blocked by rules</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r3644">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #3644</span>
+    <time>2026-12-09T19:15:30Z</time>
+    <span class="px">SOL $61.16</span>
+  </header>
+  <p class="reason">judge ruled HOLD (conviction 0)</p>
+  <details ><summary>Evidence (11) - pack <code>d964664b...</code></summary><ul class="ev"><li id="ev-PYTH-3644"><b>PYTH</b> <a>$61.1567</a> - EMA $62.0363, -141 bps from EMA, 32s old <code title="efbeef56dd476106f84be925ca4fb769e77ac2315251f959a7cda98efb8a6483">efbeef56...</code></li><li id="ev-CB-3644"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$61.16</a> - 24h 198 bps <code title="6980b07245a0f3736ff72bafd3509e8d0c3c9181ce98954ecea1534080bf1a4c">6980b072...</code></li><li id="ev-KR-3644"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$61.34</a> - 10 bps vs 24h VWAP <code title="340b3cd7e2276c6ff42c09d0875d8f816b8c3de13ea66dbc0aff40d4a8130c17">340b3cd7...</code></li><li id="ev-CG-3644"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$61.26</a> - 1h 82 bps, 24h 144 bps, 7d -1337 bps <code title="2ae6bb04173ade16f5eb85bdd4e4bb42b2fa6202f2b52ae096a2f96da3a9f186">2ae6bb04...</code></li><li id="ev-NEWS-1-3644"><b>NEWS-1</b> <a href="https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board" target="_blank" rel="noopener">Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board</a> <code title="e2b022e818e33c7a9e7406b55ef3cd935305c5324a247ad8d2892532ee5693d7">e2b022e8...</code></li><li id="ev-NEWS-2-3644"><b>NEWS-2</b> <a href="https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price" target="_blank" rel="noopener">Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K</a> <code title="e7865ea4d66d2d2633cef1d0a627fb6074933ac73d018a5a1a2d218ccfa104a8">e7865ea4...</code></li><li id="ev-NEWS-3-3644"><b>NEWS-3</b> <a href="https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Fed raises interest rates by 25 basis points as crypto investors eye 2027 outlook</a> <code title="e19435333a088f484bc5378633ef67cec1b8b44e47f3990ab421ef5b03f5a819">e1943533...</code></li><li id="ev-NEWS-4-3644"><b>NEWS-4</b> <a href="https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected" target="_blank" rel="noopener">Fed raises benchmark interest rates by 25 basis points, expects at least two more hikes next year</a> <code title="bbc3919348825b8130bc731c4b13ea58efc0582cb85b54c02686f2f56a6a135b">bbc39193...</code></li><li id="ev-NEWS-5-3644"><b>NEWS-5</b> <a href="https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Lagarde calls digital euro 'much better' than stablecoins as EU talks advance</a> <code title="3ba51c48b7a5661dae9d027eac74bf6c39905855e385a88d4291746a248c1123">3ba51c48...</code></li><li id="ev-NEWS-6-3644"><b>NEWS-6</b> <a href="https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect" target="_blank" rel="noopener">Bitcoin and Ethereum's quantum race will heat up in 2027. Here's what insiders expect</a> <code title="8e072242fe3e24147e321c9fed0aa56132393bddfbcb5aa9d1538aa2ccf81cd8">8e072242...</code></li><li id="ev-KOL-3644"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">29 signals from 9 public voices; convergence: 4 voices BEAR on BTC; 3 voices BULL on BTC; SOL 0 bull / 0 bear</a> <code title="52f15ba903383de34a8360cb49429cfa6cf1f654101e644217de4e69e6ca4f63">52f15ba9...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 35</span></h4>
+    <p class="thesis">The evidence for buying SOL right now is weak and unconvincing, as positive price momentum and strategic industry partnerships are offset by negative ETF flows and broader macroeconomic rate hikes.</p>
+    <ol><li>SOL has positive 24-hour price changes and is trading higher across major exchanges. <a class="cite" href="#ev-CB-3644">CB</a> <a class="cite" href="#ev-KR-3644">KR</a> <a class="cite" href="#ev-CG-3644">CG</a><div class="ce">Coinbase, Kraken, and CoinGecko show positive 24-hour price changes and volume, which could indicate near-term upside pressure.</div></li><li>Solana is advancing strategic initiatives with major traditional financial and tech firms. <a class="cite" href="#ev-NEWS-1-3644">NEWS-1</a><div class="ce">Partnerships involving Mastercard, Stripe, and Coinbase to address quantum threats provide fundamental validation and bullish sentiment.</div></li></ol>
+    <p class="muted">Would change my mind: A sustained reversal of spot ETF outflows for Solana along with stronger bullish consensus among public market voices would increase my confidence to execute a trade.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 10</span></h4>
+    <p class="thesis">The evidence for selling SOL right now is extremely weak, as price feeds show positive 24-hour gains, positive hourly momentum, and macroeconomic headlines primarily impact Bitcoin rather than Solana.</p>
+    <ol><li>Solana price shows positive momentum with 24-hour gains across major exchanges. <a class="cite" href="#ev-CB-3644">CB</a> <a class="cite" href="#ev-KR-3644">KR</a> <a class="cite" href="#ev-CG-3644">CG</a><div class="ce">Coinbase, Kraken, and CoinGecko report positive price action and gains over the last 24 hours, which contradicts a bear thesis.</div></li></ol>
+    <p class="muted">Would change my mind: Evidence of significant negative spot flows, broader market crashes, or decisive bearish technical breakdowns directly affecting Solana.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">NEITHER wins - HOLD at conviction 0</span></h4>
+        <p>Both advocates fail to present a conviction above the required threshold of 60. The bull and bear theses are essentially neutral or weak, citing mixed signals such as positive 24h price action offset by broader macroeconomic interest rate hikes and lack of decisive volume catalysts for SOL specifically. Therefore, the desk defaults to a HOLD position.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-CB-3644">CB</a> <a class="cite" href="#ev-KR-3644">KR</a> <a class="cite" href="#ev-CG-3644">CG</a> <a class="cite" href="#ev-NEWS-4-3644">NEWS-4</a> - stop 100 bps, target 100 bps, horizon 60 min, size 0% of max</p>
+        <p class="muted">Rejected:</p><ul><li><b>BULL</b>: SOL has positive 24-hour price changes and is trading higher across major exchanges. - Acknowledges positive price action but admits the evidence is weak and unconvincing, leading to a conviction below the minimum threshold for a trade.</li><li><b>BULL</b>: Solana is advancing strategic initiatives with major traditional financial and tech firms. - Headline mentions aims and partnerships [NEWS-1], but does not provide immediate measurable price catalyst or liquidity impact to justify a high-conviction buy setup.</li><li><b>BEAR</b>: Solana price shows positive momentum with 24-hour gains across major exchanges. - Presents a contradiction since the bear side argues against its own thesis by citing positive price action [CB, KR, CG].</li></ul>
+      </div>
+  <details><summary>Rules (5/6 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>evidence.pyth_fresh</code> Pyth age 32s, limit 900s</li><li class="pass"><span>PASS</span> <code>evidence.pyth_tight</code> Pyth confidence 2 bps, limit 100</li><li class="pass"><span>PASS</span> <code>evidence.sources_agree</code> CB 0 bps vs PYTH, KR 29 bps vs PYTH, CG 16 bps vs PYTH; limit 150 bps</li><li class="pass"><span>PASS</span> <code>ruling.citations_valid</code> cited [CB, KR, CG, NEWS-4]; unknown []; need 2+</li><li class="pass"><span>PASS</span> <code>ruling.coherent</code> winner NEITHER, verdict HOLD</li><li class="fail"><span>FAIL</span> <code>ruling.verdict</code> judge ruled HOLD</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=3644"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/4EJWuaiJaLS4LZahhtaW1UvXJzbe1Ki3HhYi59dEYzYFAZKLj7L6VBn75QXgYjx2ta5c8JcfKYHAAZKaU7mSXJqA?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="c3737ab1103712af90dad17bcf0c33303302611fc4e35b5dc6bbe7d0c34f5979">receipt c3737ab11037...</code>
+  </footer>
+</article>
 <article class="card" id="r3643">
   <header>
     <span class="badge hold">HOLD</span>
