@@ -38,8 +38,8 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>3702</b><span>receipts on chain</span></div>
-  <div class="stat"><b>856</b><span>debates</span></div>
+  <div class="stat"><b>3703</b><span>receipts on chain</span></div>
+  <div class="stat"><b>857</b><span>debates</span></div>
   <div class="stat"><b>230</b><span>entries</span></div>
   <div class="stat"><b>230</b><span>rule exits</span></div>
   <div class="stat"><b>38</b><span>rulings blocked by rules</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r3702">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #3702</span>
+    <time>2026-12-10T10:19:58Z</time>
+    <span class="px">SOL $59.57</span>
+  </header>
+  <p class="reason">judge ruled HOLD (conviction 0)</p>
+  <details ><summary>Evidence (11) - pack <code>ee93b334...</code></summary><ul class="ev"><li id="ev-PYTH-3702"><b>PYTH</b> <a>$59.5725</a> - EMA $59.7775, -34 bps from EMA, 30s old <code title="739d2383af0a1a02ddc15b363b17bc9d59937534c50b051ec330d498957a5e0c">739d2383...</code></li><li id="ev-CB-3702"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$59.58</a> - 24h -157 bps <code title="cffb369f58bcef66f1305f137180ce6acdb2a672c448b0ac1b49ce8a74bea0dc">cffb369f...</code></li><li id="ev-KR-3702"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$59.57</a> - -332 bps vs 24h VWAP <code title="d7980f1f9bb231d2eb76a2a9d57e1f8b57c7214d6b61d6574fdcd19ab7f2b16b">d7980f1f...</code></li><li id="ev-CG-3702"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$59.56</a> - 1h 9 bps, 24h -135 bps, 7d -1082 bps <code title="f5fa445a885af64cbeeb49aa4fbc65c04fe62f4593961e52f7061ecb2f0e6f67">f5fa445a...</code></li><li id="ev-NEWS-1-3702"><b>NEWS-1</b> <a href="https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad" target="_blank" rel="noopener">Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad</a> <code title="a393b68ba2aa590b26414839e4646958745334122961330433fad5b2c72d23ec">a393b68b...</code></li><li id="ev-NEWS-2-3702"><b>NEWS-2</b> <a href="https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board" target="_blank" rel="noopener">Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board</a> <code title="16f737e8b4b7de42a2a9a92f2174a77245c0f914fe9572577aacbb2f2086c85e">16f737e8...</code></li><li id="ev-NEWS-3-3702"><b>NEWS-3</b> <a href="https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">EU Council and Parliament reach agreement on digital euro rules</a> <code title="57b2c482164fb49f93c754c01631a896f17a228a00de0e72c8fbc2742b2e477b">57b2c482...</code></li><li id="ev-NEWS-4-3702"><b>NEWS-4</b> <a href="https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike" target="_blank" rel="noopener">Live updates: Bitcoin slips under $48,000 as traders brace for CPI after Fed hike</a> <code title="9638343aaed4413ed58d747a1835189db4b0848c5420431c291a20efda614abf">9638343a...</code></li><li id="ev-NEWS-5-3702"><b>NEWS-5</b> <a href="https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments" target="_blank" rel="noopener">EU announces digital euro deal, lays groundwork for future offline payments</a> <code title="f23d760dd5719eda2adf6b396261436cfe30c316dde14d79d1efed30aa49cd4a">f23d760d...</code></li><li id="ev-NEWS-6-3702"><b>NEWS-6</b> <a href="https://www.coindesk.com/tech/2026/12/10/this-usd137-desktop-bitcoin-miner-offers-a-one-in-25-400-annual-shot-at-usd150-000" target="_blank" rel="noopener">This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000</a> <code title="ff59508c2bceebde25275d6baed9316a88c948134162ba242e7566ff5a78bc61">ff59508c...</code></li><li id="ev-KOL-3702"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">21 signals from 9 public voices; convergence: 2 voices BEAR on BTC; SOL 0 bull / 0 bear</a> <code title="6e0e6e55cf84632b99b80ba05de53d949b03287511af5583b8eea5d253122a48">6e0e6e55...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 65</span></h4>
+    <p class="thesis">The evidence shows Solana forming strong strategic partnerships for post-quantum defense with major traditional and crypto institutions, and while short-term price action is slightly negative, the fundamental news flow supports a bullish outlook.</p>
+    <ol><li>Solana is collaborating with Coinbase, Mastercard, and Stripe on quantum defense. <a class="cite" href="#ev-NEWS-1-3702">NEWS-1</a> <a class="cite" href="#ev-NEWS-2-3702">NEWS-2</a><div class="ce">Recruiting major industry players for a quantum defense squad builds enterprise confidence and long-term ecosystem value, driving positive sentiment and upward price pressure.</div></li><li>Solana's current price is testing the 24-hour low support level. <a class="cite" href="#ev-CB-3702">CB</a> <a class="cite" href="#ev-KR-3702">KR</a> <a class="cite" href="#ev-CG-3702">CG</a><div class="ce">Trading near the lower bound of the 24-hour range (around 59.50 USD) offers an attractive risk-reward entry point for a rebound toward the daily VWAP and high.</div></li></ol>
+    <p class="muted">Would change my mind: A breakdown below the 24-hour low of 59.48 USD accompanied by rising negative momentum and an increase in bearish public voice convergence.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 10</span></h4>
+    <p class="thesis">The evidence for selling SOL right now is extremely weak, as price data shows minor negative momentum across multiple exchanges, but without strong bearish catalysts or conviction to justify a short position.</p>
+    <ol><li>Solana price shows slight negative 24-hour momentum across exchange feeds. <a class="cite" href="#ev-CB-3702">CB</a> <a class="cite" href="#ev-KR-3702">KR</a> <a class="cite" href="#ev-CG-3702">CG</a><div class="ce">Coinbase, Kraken, and CoinGecko report 24-hour price declines ranging from -135 bps to -447 bps, creating mild downward pressure on SOL/USD towards the $59.57 range.</div></li></ol>
+    <p class="muted">Would change my mind: A significant increase in confirmed on-chain selling pressure, larger negative basis points relative to the EMA, and high-conviction bearish technical breakdowns supported by exchange volume.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">NEITHER wins - HOLD at conviction 0</span></h4>
+        <p>Conviction is below the 60 minimum threshold required to take a trade. While the bull advocate points to quantum defense squad partnerships [NEWS-1, NEWS-2] and the bear notes minor negative price momentum [CB, KR, CG], neither argument presents a compelling directional setup with high-conviction catalysts that overcome the neutral market chop and desk risk rules.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-PYTH-3702">PYTH</a> <a class="cite" href="#ev-CB-3702">CB</a> <a class="cite" href="#ev-KR-3702">KR</a> - stop 50 bps, target 50 bps, horizon 30 min, size 0% of max</p>
+        <p class="muted">Rejected:</p><ul><li><b>BULL</b>: Solana is collaborating with Coinbase, Mastercard, and Stripe on quantum defense, driving positive sentiment and upward price pressure. - The headlines indicate strategic announcements regarding quantum defense squads [NEWS-1, NEWS-2], but the direct cause-and-effect link to immediate upward price action is speculative rather than proven by the evidence.</li><li><b>BEAR</b>: Solana price shows slight negative 24-hour momentum creating mild downward pressure towards $59.57. - The bear advocate assigns a negligible conviction of 10 and admits the evidence for selling is extremely weak, making it insufficient for a trade.</li></ul>
+      </div>
+  <details><summary>Rules (5/6 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>evidence.pyth_fresh</code> Pyth age 30s, limit 900s</li><li class="pass"><span>PASS</span> <code>evidence.pyth_tight</code> Pyth confidence 2 bps, limit 100</li><li class="pass"><span>PASS</span> <code>evidence.sources_agree</code> CB 1 bps vs PYTH, KR 0 bps vs PYTH, CG -2 bps vs PYTH; limit 150 bps</li><li class="pass"><span>PASS</span> <code>ruling.citations_valid</code> cited [PYTH, CB, KR]; unknown []; need 2+</li><li class="pass"><span>PASS</span> <code>ruling.coherent</code> winner NEITHER, verdict HOLD</li><li class="fail"><span>FAIL</span> <code>ruling.verdict</code> judge ruled HOLD</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=3702"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/4aBmHsPKBuEnygwe6knsyhGNTMro9koxz85sFrGBf5W1jejsXX94cyPa7RozcvFHppvH1tfjx9quSqnKsWRE313o?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="2582b341c069135cd5ab381caa1d76aa6f510b815d352201ea68c4228776b784">receipt 2582b341c069...</code>
+  </footer>
+</article>
 <article class="card" id="r3701">
   <header>
     <span class="badge hold">HOLD</span>
