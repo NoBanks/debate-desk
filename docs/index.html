@@ -38,7 +38,7 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>3832</b><span>receipts on chain</span></div>
+  <div class="stat"><b>3833</b><span>receipts on chain</span></div>
   <div class="stat"><b>969</b><span>debates</span></div>
   <div class="stat"><b>233</b><span>entries</span></div>
   <div class="stat"><b>232</b><span>rule exits</span></div>
@@ -57,6 +57,28 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r3832">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #3832</span>
+    <time>2026-12-11T20:49:20Z</time>
+    <span class="px">SOL $56.07</span>
+  </header>
+  <p class="reason">position from #3830 open at -19 bps; no exit condition met</p>
+  <details ><summary>Evidence (11) - pack <code>1e85bf8b...</code></summary><ul class="ev"><li id="ev-PYTH-3832"><b>PYTH</b> <a>$56.065</a> - EMA $56.1802, -20 bps from EMA, 19s old <code title="e8ff8fb57b6994dac4119d2e57e10905dab7679ad8a2f868c6ba24bc3d38fc10">e8ff8fb5...</code></li><li id="ev-CB-3832"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$56.09</a> - 24h -464 bps <code title="2fdacb106c8d907db958ede36a2c9faeec56fa5c4de5b4b216357565bf983959">2fdacb10...</code></li><li id="ev-KR-3832"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$56.11</a> - -187 bps vs 24h VWAP <code title="217fb4f03172d988719fb04ee9f94b7d7059d7d1d40913024d78f7f6cc49d5d2">217fb4f0...</code></li><li id="ev-CG-3832"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$56.02</a> - 1h -71 bps, 24h -508 bps, 7d -1010 bps <code title="736787c988904580d233afccad849ecb02224f80cfb8fba84419719d27868d3b">736787c9...</code></li><li id="ev-NEWS-1-3832"><b>NEWS-1</b> <a href="https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Ledger finds 7 more apps affected by private key vulnerability</a> <code title="7b7e541ce01e67f3794c709914610744fd819250eaab370528fe32eeba8fe716">7b7e541c...</code></li><li id="ev-NEWS-2-3832"><b>NEWS-2</b> <a href="https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027" target="_blank" rel="noopener">AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027</a> <code title="74d2853638558c440b876a545498fac92f78b51e7ad30fa37ab4a829eb49263d">74d28536...</code></li><li id="ev-NEWS-3-3832"><b>NEWS-3</b> <a href="https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Bitcoin eyes $45K as oil tumbles, tech stocks rebound</a> <code title="f55e499fe2c7b9d45840ab4c18170bf3ef080e9a7dfbf3cc86fe3c7b82e4b26a">f55e499f...</code></li><li id="ev-NEWS-4-3832"><b>NEWS-4</b> <a href="https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook</a> <code title="fd64c52aae898793f5ce8ba6e6d6940e752631bc5ea32ad3fac8f6b63ed66fef">fd64c52a...</code></li><li id="ev-NEWS-5-3832"><b>NEWS-5</b> <a href="https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year" target="_blank" rel="noopener">Kraken owner Payward offered to buy FalconX for around $2 billion last year</a> <code title="2b623b4fe026348a9c773534c99a73d7b05dcfcb7d2a90aa54d8053d28852f8b">2b623b4f...</code></li><li id="ev-NEWS-6-3832"><b>NEWS-6</b> <a href="https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027" target="_blank" rel="noopener">AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?</a> <code title="70e8aa8524e3788b731899c6e08cadb8239aebb848435c860c5457c0d676d5fb">70e8aa85...</code></li><li id="ev-KOL-3832"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">23 signals from 9 public voices; convergence: 3 voices BEAR on BTC; 2 voices BULL on BTC; SOL 0 bull / 1 bear</a> <code title="bdf66554ee9839755eba65107743ac228328d324c040005422f0f4fa3b4e619f">bdf66554...</code></li></ul></details>
+  
+  <div class="judge"><h4>NO DEBATE</h4><p>A position was open, so the exit rules ran alone. No model was asked.</p></div>
+  <details><summary>Rules (1/2 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>exit.pyth_fresh</code> Pyth age 19s, limit 900s</li><li class="fail"><span>FAIL</span> <code>exit.trigger</code> SHORT from #3830: market moved 19 bps (position -19 bps), stop -200, target +400, horizon not reached</li></ul></details>
+  <footer>
+    
+    
+    <span>open SHORT from #3830 at $55.96</span>
+    <a href="record.html?seq=3832"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/5sjM5dQwnYdo8XKkqGTVc475QKg3gbpg8hyFVL8BJkNidDHWak2Y4N71EbCyrFD395xzPe5bkDqC9wtmWbG7SL8P?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="a30b340eed19a75515d0d8c4e1e2cb45acdf3045691ad4e9abd7e7b480590490">receipt a30b340eed19...</code>
+  </footer>
+</article>
 <article class="card" id="r3831">
   <header>
     <span class="badge hold">HOLD</span>
