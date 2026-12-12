@@ -38,8 +38,8 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>3850</b><span>receipts on chain</span></div>
-  <div class="stat"><b>978</b><span>debates</span></div>
+  <div class="stat"><b>3851</b><span>receipts on chain</span></div>
+  <div class="stat"><b>979</b><span>debates</span></div>
   <div class="stat"><b>233</b><span>entries</span></div>
   <div class="stat"><b>233</b><span>rule exits</span></div>
   <div class="stat"><b>39</b><span>rulings blocked by rules</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r3850">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #3850</span>
+    <time>2026-12-12T01:28:38Z</time>
+    <span class="px">SOL $57.51</span>
+  </header>
+  <p class="reason">judge ruled HOLD (conviction 50)</p>
+  <details ><summary>Evidence (11) - pack <code>bc1e27d7...</code></summary><ul class="ev"><li id="ev-PYTH-3850"><b>PYTH</b> <a>$57.5134</a> - EMA $57.3894, 21 bps from EMA, 9s old <code title="9512abe05538f4fa9a5046f1c9bb3bc7ca53a64832b8d9ae3de85fbdcb490f3d">9512abe0...</code></li><li id="ev-CB-3850"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$57.48</a> - 24h -152 bps <code title="f4bf880f083f269fd30c6edf4211b3204ea097bb381eb91945c0b2958512fe09">f4bf880f...</code></li><li id="ev-KR-3850"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$57.53</a> - 97 bps vs 24h VWAP <code title="3b6c9483d963a076119ed59e7317a843cd2e5ce7e205d23e9b499a57cdaf8e96">3b6c9483...</code></li><li id="ev-CG-3850"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$57.53</a> - 1h 35 bps, 24h -156 bps, 7d -12 bps <code title="807c3d5ec7896e898659509f55b71cbde8d1a124842f42d2d55f57f51c8bbd16">807c3d5e...</code></li><li id="ev-NEWS-1-3850"><b>NEWS-1</b> <a href="https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning" target="_blank" rel="noopener">After AI ate the seed funding, crypto venture faces 2027 reckoning</a> <code title="cbfa7ad8d98e55182973f9719aaf15c90b79ce91196a5d48bbfc1a24416502f5">cbfa7ad8...</code></li><li id="ev-NEWS-2-3850"><b>NEWS-2</b> <a href="https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Here's what happened in crypto today</a> <code title="472629278c602682c7443333126d8dcc3fbee8f01bf1e363fab1b2737d1febc4">47262927...</code></li><li id="ev-NEWS-3-3850"><b>NEWS-3</b> <a href="https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">US lawmaker moves to block CFTC's prediction market framework</a> <code title="d6808495a73a20a4a12d53968c7f9c7c60b43bae3ef55dde6a31a6575e4910ba">d6808495...</code></li><li id="ev-NEWS-4-3850"><b>NEWS-4</b> <a href="https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network</a> <code title="c7d8e92a596707ed04a0dc2d2a6fafff8317236a56a79a44d251c987f348ce56">c7d8e92a...</code></li><li id="ev-NEWS-5-3850"><b>NEWS-5</b> <a href="https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Ledger finds 7 more apps affected by private key vulnerability</a> <code title="86d1cab04610130a6209ffd493c554a7739443d393e512d733cc38a0d6095adb">86d1cab0...</code></li><li id="ev-NEWS-6-3850"><b>NEWS-6</b> <a href="https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027" target="_blank" rel="noopener">AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027</a> <code title="bf79e117236b8ec48842660bb34e1aa1103804e4ed5b85e151a04870f429a9cd">bf79e117...</code></li><li id="ev-KOL-3850"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">22 signals from 9 public voices; convergence: 3 voices BEAR on BTC; 2 voices BULL on BTC; SOL 0 bull / 1 bear</a> <code title="9a4bc764ce0278a4a487f9ef33fd4790e55c8ea83abfd03b5907bd061d2c34c8">9a4bc764...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 10</span></h4>
+    <p class="thesis">The evidence is extremely weak for buying SOL right now due to a negative 1-hour change and a recent exploit report, making a long position untenable and forcing a low confidence score.</p>
+    <ol><li>Price indicators show downward momentum and a recent exploit report weighs on sentiment. <a class="cite" href="#ev-CG-3850">CG</a> <a class="cite" href="#ev-KOL-3850">KOL</a><div class="ce">The 1-hour price change and exploit mentioned in KOL cause downward pressure on SOL, making a buy case very weak.</div></li></ol>
+    <p class="muted">Would change my mind: Positive price momentum across multiple exchanges, no recent exploit reports, and supportive public voice convergence.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 15</span></h4>
+    <p class="thesis">The evidence for selling SOL is exceptionally weak because price action shows negative 24-hour losses are already stabilizing, exchange metrics show positive daily changes and high relative strength, and the single negative Solana-specific news item involves only one protocol exploit rumor that lacks systemic confirmation. Therefore, the case for selling is not supported by the evidence.</p>
+    <ol><li>Solana price shows mixed 24-hour performance with stabilizing metrics and positive hourly and daily gains on select exchanges. <a class="cite" href="#ev-CB-3850">CB</a> <a class="cite" href="#ev-KR-3850">KR</a> <a class="cite" href="#ev-CG-3850">CG</a><div class="ce">Coinbase shows a 24-hour decline of 152 bps, but Kraken shows a positive change of 42 bps and CoinGecko indicates a 1-hour positive change of 35 bps, showing that downward momentum is stalling rather than accelerating into a clear sell trend.</div></li><li>The sole negative news item regarding Solana is an isolated suspected exploit on a single DeFi protocol, which is insufficient evidence to justify a short position. <a class="cite" href="#ev-KOL-3850">KOL</a><div class="ce">DegenerateNews reports that Solana DeFi protocol Hylo was suspected of being exploited for 91,255 SOL, but this affects only one protocol and does not provide systemic bearish confirmation across the entire network.</div></li></ol>
+    <p class="muted">Would change my mind: Multiple major DeFi protocols suffering concurrent exploits, significant negative net flows across major spot exchanges, and broad-based negative convergence from multiple public market voices explicitly targeting SOL.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">NEITHER wins - HOLD at conviction 50</span></h4>
+        <p>Both advocates present weak cases that fail to meet the minimum conviction threshold of 60 for taking a position. The bull case essentially argues against itself with a conviction of 10, citing negative factors. The bear case correctly highlights mixed price action and an isolated protocol exploit, concluding the evidence for a short position is insufficient. With conflicting signals and low conviction, holding is the correct verdict.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-KR-3850">KR</a> <a class="cite" href="#ev-CG-3850">CG</a> <a class="cite" href="#ev-KOL-3850">KOL</a> - stop 100 bps, target 100 bps, horizon 60 min, size 0% of max</p>
+        
+      </div>
+  <details><summary>Rules (5/6 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>evidence.pyth_fresh</code> Pyth age 9s, limit 900s</li><li class="pass"><span>PASS</span> <code>evidence.pyth_tight</code> Pyth confidence 2 bps, limit 100</li><li class="pass"><span>PASS</span> <code>evidence.sources_agree</code> CB -5 bps vs PYTH, KR 2 bps vs PYTH, CG 2 bps vs PYTH; limit 150 bps</li><li class="pass"><span>PASS</span> <code>ruling.citations_valid</code> cited [KR, CG, KOL]; unknown []; need 2+</li><li class="pass"><span>PASS</span> <code>ruling.coherent</code> winner NEITHER, verdict HOLD</li><li class="fail"><span>FAIL</span> <code>ruling.verdict</code> judge ruled HOLD</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=3850"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/2bHKmWyqkGb4wUxg6wgGFpUe5krdEUPfxobWfJCiE2Q5TfaJoH6eHKoEnkePbCcnd7D1tvnXgB84Y8RrNb7Eoxef?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="f2c907399f6b7eca06f6cf7f1f74132f242a69b040ce1c14bd89b2f656b23c13">receipt f2c907399f6b...</code>
+  </footer>
+</article>
 <article class="card" id="r3849">
   <header>
     <span class="badge hold">HOLD</span>
