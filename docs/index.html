@@ -38,8 +38,8 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>4007</b><span>receipts on chain</span></div>
-  <div class="stat"><b>1119</b><span>debates</span></div>
+  <div class="stat"><b>4008</b><span>receipts on chain</span></div>
+  <div class="stat"><b>1120</b><span>debates</span></div>
   <div class="stat"><b>235</b><span>entries</span></div>
   <div class="stat"><b>235</b><span>rule exits</span></div>
   <div class="stat"><b>39</b><span>rulings blocked by rules</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r4007">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #4007</span>
+    <time>2026-12-13T18:41:32Z</time>
+    <span class="px">SOL $57.83</span>
+  </header>
+  <p class="reason">judge ruled HOLD (conviction 50)</p>
+  <details ><summary>Evidence (11) - pack <code>3951fbc4...</code></summary><ul class="ev"><li id="ev-PYTH-4007"><b>PYTH</b> <a>$57.8298</a> - EMA $57.677, 26 bps from EMA, 22s old <code title="8ae0c355a76357275b0034fae281086e8219e0bb229445663a56fe3aa1a7b437">8ae0c355...</code></li><li id="ev-CB-4007"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$57.83</a> - 24h 78 bps <code title="d598295f6a0800bcee1aba1bc4c63bb6ce77a6a1f9b43a42ac9a017e95001ee4">d598295f...</code></li><li id="ev-KR-4007"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$57.82</a> - 22 bps vs 24h VWAP <code title="c50c2894d5e0c466c7c479e92486f8d94f6cc4db5a68d89e3692d03af83a1c41">c50c2894...</code></li><li id="ev-CG-4007"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$57.83</a> - 1h 59 bps, 24h 67 bps, 7d -736 bps <code title="14490664d0c117411633d92bf100ad7957b4c7f949ef51836fc10ee71f1797da">14490664...</code></li><li id="ev-NEWS-1-4007"><b>NEWS-1</b> <a href="https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Hylo offers 10% bounty to recover funds after $9.86M Solana exploit</a> <code title="ba8713f9261c2e190b2620b19eb43311292064beb1ad734488dd8765320f737f">ba8713f9...</code></li><li id="ev-NEWS-2-4007"><b>NEWS-2</b> <a href="https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs" target="_blank" rel="noopener">Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs</a> <code title="da461d256307ffed88312878ac7bac9e01ccbc35f19ab183ade58651766eaad5">da461d25...</code></li><li id="ev-NEWS-3-4007"><b>NEWS-3</b> <a href="https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks" target="_blank" rel="noopener">Bitcoin's security scare raises a question for Wall Street's tokenized stocks</a> <code title="e84e13a8815ec0d9228604fb9159edc3ff0e4c6036710fdf8d07a2b137c45a71">e84e13a8...</code></li><li id="ev-NEWS-4-4007"><b>NEWS-4</b> <a href="https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate" target="_blank" rel="noopener">Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate</a> <code title="b349174d769e583d0f7af79949c24eb5356bfded1d39ad6e9c51713d2ed517d3">b349174d...</code></li><li id="ev-NEWS-5-4007"><b>NEWS-5</b> <a href="https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out" target="_blank" rel="noopener">Ethereum's 25-day staking wait has flipped from getting in to getting out</a> <code title="16c6ab8600308255dbef4ee0517f867245e0e1f80a063e47701d1b90477f58de">16c6ab86...</code></li><li id="ev-NEWS-6-4007"><b>NEWS-6</b> <a href="https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix" target="_blank" rel="noopener">What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix</a> <code title="25cd2b897f99e6c46b50b3241f673255979d42db3037e9a872ef27ae401c8d0e">25cd2b89...</code></li><li id="ev-KOL-4007"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">15 signals from 9 public voices; convergence: 3 voices BEAR on ETH; SOL 0 bull / 1 bear</a> <code title="8675adc1952bf557675f6fe020fd2e962aea708489dc5522d935c77d3b112c07">8675adc1...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 61</span></h4>
+    <p class="thesis">The evidence shows modest upward price momentum across multiple exchanges with tight spreads and positive daily changes, supporting a cautious long trade.</p>
+    <ol><li>SOL is showing positive daily price gains across multiple exchanges, with Coinbase reporting an upward 24h change and Kraken showing positive change today. <a class="cite" href="#ev-CB-4007">CB</a> <a class="cite" href="#ev-KR-4007">KR</a><div class="ce">Positive 24h stats and green daily changes across exchanges cause expected near-term upward continuation.</div></li><li>Price feeds across Pyth, Coinbase, Kraken, and CoinGecko are closely aligned around the 57.82 to 57.83 USD range, providing a stable baseline for execution. <a class="cite" href="#ev-PYTH-4007">PYTH</a> <a class="cite" href="#ev-CB-4007">CB</a> <a class="cite" href="#ev-KR-4007">KR</a> <a class="cite" href="#ev-CG-4007">CG</a><div class="ce">Tight pricing across independent sources reduces slippage risk and supports steady execution for a buy order.</div></li></ol>
+    <p class="muted">Would change my mind: A drop in price below the 24-hour low or an increase in negative exploit news causing widespread sell pressure.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 10</span></h4>
+    <p class="thesis">The evidence for selling SOL is very weak, relying solely on a minor exploit headline while prices show positive 24-hour momentum and low confidence, requiring a low confidence score below the trading threshold.</p>
+    <ol><li>A Solana exploit has occurred involving a $9.86M loss. <a class="cite" href="#ev-NEWS-1-4007">NEWS-1</a><div class="ce">Negative news regarding a Solana exploit could cause some localized negative sentiment, but it is insufficient to prove a sustained bearish price trend.</div></li></ol>
+    <p class="muted">Would change my mind: Multiple reliable pieces of evidence indicating widespread network failure, heavy volume sell-offs, and negative technical momentum breaking recent lows.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">NEITHER wins - HOLD at conviction 50</span></h4>
+        <p>Conviction is below the mandatory 60 threshold required by desk rules to execute a trade. While the bull points out positive exchange momentum, the conviction is insufficient, and the bear's case fails to meet meaningful conviction. Therefore, holding is the correct decision.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-PYTH-4007">PYTH</a> <a class="cite" href="#ev-CB-4007">CB</a> - stop 50 bps, target 50 bps, horizon 30 min, size 0% of max</p>
+        
+      </div>
+  <details><summary>Rules (5/6 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>evidence.pyth_fresh</code> Pyth age 22s, limit 900s</li><li class="pass"><span>PASS</span> <code>evidence.pyth_tight</code> Pyth confidence 2 bps, limit 100</li><li class="pass"><span>PASS</span> <code>evidence.sources_agree</code> CB 0 bps vs PYTH, KR -1 bps vs PYTH, CG 0 bps vs PYTH; limit 150 bps</li><li class="pass"><span>PASS</span> <code>ruling.citations_valid</code> cited [PYTH, CB]; unknown []; need 2+</li><li class="pass"><span>PASS</span> <code>ruling.coherent</code> winner NEITHER, verdict HOLD</li><li class="fail"><span>FAIL</span> <code>ruling.verdict</code> judge ruled HOLD</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=4007"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/2MSBuPPmc6LeGdWELDEHLomoQbBUU627Uur3eMf3eFt2DUVUPc5ckRCP1FTa9YDCUV2U7BnZpHfqDkHnu1yy5Cwd?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="6bef37137459381e7c0905cf1b8ee201c3932993358952c3121925ec1c6299dd">receipt 6bef37137459...</code>
+  </footer>
+</article>
 <article class="card" id="r4006">
   <header>
     <span class="badge hold">HOLD</span>
