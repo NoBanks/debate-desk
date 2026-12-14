@@ -38,7 +38,7 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>4049</b><span>receipts on chain</span></div>
+  <div class="stat"><b>4050</b><span>receipts on chain</span></div>
   <div class="stat"><b>1157</b><span>debates</span></div>
   <div class="stat"><b>236</b><span>entries</span></div>
   <div class="stat"><b>235</b><span>rule exits</span></div>
@@ -57,6 +57,28 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r4049">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #4049</span>
+    <time>2026-12-14T05:40:06Z</time>
+    <span class="px">SOL $57.74</span>
+  </header>
+  <p class="reason">position from #4044 open at -12 bps; no exit condition met</p>
+  <details ><summary>Evidence (11) - pack <code>04386ed1...</code></summary><ul class="ev"><li id="ev-PYTH-4049"><b>PYTH</b> <a>$57.742</a> - EMA $57.7887, -8 bps from EMA, 10s old <code title="9ff4f3d575bed1d7f3e5adedba98d916c51e206902e7de70d91ed3836097dd63">9ff4f3d5...</code></li><li id="ev-CB-4049"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$57.75</a> - 24h -43 bps <code title="f083b8568889fa5605e8e04e9333c0f694adc5c41e873b39a9633ff7ffdd6d07">f083b856...</code></li><li id="ev-KR-4049"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$57.74</a> - 13 bps vs 24h VWAP <code title="c56afcfbab5af04f32adc54462bdc0fd9dc764151a0cbb67c945ce3d98100d57">c56afcfb...</code></li><li id="ev-CG-4049"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$57.71</a> - 1h 36 bps, 24h -85 bps, 7d -566 bps <code title="e3135aa5968c26e1258ed37992218cc71f76d6e81dd975598255ee1989bee03a">e3135aa5...</code></li><li id="ev-NEWS-1-4049"><b>NEWS-1</b> <a href="https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Hylo offers 10% bounty to recover funds after $9.86M Solana exploit</a> <code title="8d82d6bc7d73ea554f8f6b122afab410576cbcbe3383f0543c942f93079806b0">8d82d6bc...</code></li><li id="ev-NEWS-2-4049"><b>NEWS-2</b> <a href="https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns" target="_blank" rel="noopener">Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns</a> <code title="7329a67b835616429054f03c50eaa0950410adf95eda7b5ca359ffcd158de141">7329a67b...</code></li><li id="ev-NEWS-3-4049"><b>NEWS-3</b> <a href="https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week</a> <code title="89d53c793498c84edf9b165fee116a2d017e18cabb64257def179aa35194dc47">89d53c79...</code></li><li id="ev-NEWS-4-4049"><b>NEWS-4</b> <a href="https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Bitcoin snaps 9-week losing streak with nearly 3% gain</a> <code title="1b30a7fedaba5e54ba893a135af8fe72be4ef7e28d38f896d694a2b19ca2e133">1b30a7fe...</code></li><li id="ev-NEWS-5-4049"><b>NEWS-5</b> <a href="https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Vitalik 'not selling,' OG Bitcoin devs back urgent fork and P-521: Hodler's Digest</a> <code title="7dbcf9eb7d4dd08d125a9ccdbdccfdb8628591fe0d94741ed6fe4a5127ce9e41">7dbcf9eb...</code></li><li id="ev-NEWS-6-4049"><b>NEWS-6</b> <a href="https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto" target="_blank" rel="noopener">Kalshi asks SCOTUS not to step in yet: State of Crypto</a> <code title="9fb3e3bd872deab39ddda34f9aa1448cd0d056f2bc927650c594a04bf0634b69">9fb3e3bd...</code></li><li id="ev-KOL-4049"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">17 signals from 9 public voices; convergence: 2 voices BULL on BTC; SOL 0 bull / 1 bear</a> <code title="96dad693ca2e954e49344de26f93d67a1c766b292d8b54970665e7d443c75f2a">96dad693...</code></li></ul></details>
+  
+  <div class="judge"><h4>NO DEBATE</h4><p>A position was open, so the exit rules ran alone. No model was asked.</p></div>
+  <details><summary>Rules (1/2 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>exit.pyth_fresh</code> Pyth age 10s, limit 900s</li><li class="fail"><span>FAIL</span> <code>exit.trigger</code> SHORT from #4044: market moved 12 bps (position -12 bps), stop -100, target +150, horizon not reached</li></ul></details>
+  <footer>
+    
+    
+    <span>open SHORT from #4044 at $57.67</span>
+    <a href="record.html?seq=4049"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/3xQNYTq3SThPUdAbG58bKdXNb89tR99BReCDthGxakqJvKZM4N5ZJobdSDw25KQ5Gu2cSfuZTx27CeJAPL8x1GBS?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="9ca3edde433a14be385ec3c2911ba9577a70f3f742da5ad9b6371f33ceebd190">receipt 9ca3edde433a...</code>
+  </footer>
+</article>
 <article class="card" id="r4048">
   <header>
     <span class="badge hold">HOLD</span>
