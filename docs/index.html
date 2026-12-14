@@ -38,9 +38,9 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>4044</b><span>receipts on chain</span></div>
-  <div class="stat"><b>1156</b><span>debates</span></div>
-  <div class="stat"><b>235</b><span>entries</span></div>
+  <div class="stat"><b>4045</b><span>receipts on chain</span></div>
+  <div class="stat"><b>1157</b><span>debates</span></div>
+  <div class="stat"><b>236</b><span>entries</span></div>
   <div class="stat"><b>235</b><span>rule exits</span></div>
   <div class="stat"><b>39</b><span>rulings blocked by rules</span></div>
   <div class="stat"><b>+3063</b><span>bps on closed trades (market price)</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r4044">
+  <header>
+    <span class="badge sell">SELL</span>
+    <span class="kind">ENTRY</span>
+    <span class="seq">receipt #4044</span>
+    <time>2026-12-14T04:22:11Z</time>
+    <span class="px">SOL $57.67</span>
+  </header>
+  <p class="reason">BEAR won: SELL 32500000 lamports at conviction 65, stop 100 bps, target 150 bps, 120 min</p>
+  <details ><summary>Evidence (11) - pack <code>c9a6e6fc...</code></summary><ul class="ev"><li id="ev-PYTH-4044"><b>PYTH</b> <a>$57.668</a> - EMA $57.6304, 6 bps from EMA, 25s old <code title="72dbf0b7f2eae70b840c6dd597bbf7ddf1a553df231c786800bf6acec2b36ee2">72dbf0b7...</code></li><li id="ev-CB-4044"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$57.69</a> - 24h -24 bps <code title="f8cacea9580d51f1ef69e3807713e3e5325024f048bac1ffa6701d439473aa16">f8cacea9...</code></li><li id="ev-KR-4044"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$57.62</a> - -14 bps vs 24h VWAP <code title="c278dceacdd063e41f6cd5e52ca878e3407d56f3d716e9ad985ee8b8c8f4d5e0">c278dcea...</code></li><li id="ev-CG-4044"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$57.68</a> - 1h -1 bps, 24h -3 bps, 7d -640 bps <code title="eaf4b64caa1c6536f4348b73f27b6f19bd886aaccd167c03b9d6ecb14bbe3fae">eaf4b64c...</code></li><li id="ev-NEWS-1-4044"><b>NEWS-1</b> <a href="https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Hylo offers 10% bounty to recover funds after $9.86M Solana exploit</a> <code title="9770aaa0deacab9c7e3b3b120cc67abf4da2e9422052d1cfe17ff1ec3b46697c">9770aaa0...</code></li><li id="ev-NEWS-2-4044"><b>NEWS-2</b> <a href="https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week</a> <code title="d86a336653d066774118624648f75e3c36a234fe9a2a523683e78ee17d38260c">d86a3366...</code></li><li id="ev-NEWS-3-4044"><b>NEWS-3</b> <a href="https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Bitcoin snaps 9-week losing streak with nearly 3% gain</a> <code title="e3c7af03c3a8ff910c4ad55fa65a39d1ff7cc0f421693e5758bd6104f9cb2045">e3c7af03...</code></li><li id="ev-NEWS-4-4044"><b>NEWS-4</b> <a href="https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Vitalik 'not selling,' OG Bitcoin devs back urgent fork and P-521: Hodler's Digest</a> <code title="5fcf92ed697b968f54ba36af908ab635e1651c78f4518153dfa0abbec9933497">5fcf92ed...</code></li><li id="ev-NEWS-5-4044"><b>NEWS-5</b> <a href="https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto" target="_blank" rel="noopener">Kalshi asks SCOTUS not to step in yet: State of Crypto</a> <code title="677df2141984a9d4b7453ae685169c5ad59c8cde9792733cd274fc7e52f7462b">677df214...</code></li><li id="ev-NEWS-6-4044"><b>NEWS-6</b> <a href="https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs" target="_blank" rel="noopener">Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs</a> <code title="251e063149ff6f15f8bb11b55d1e411291217883318bbfc133e454564638b2eb">251e0631...</code></li><li id="ev-KOL-4044"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">19 signals from 9 public voices; convergence: 2 voices BULL on BTC; SOL 0 bull / 1 bear</a> <code title="52c14898b39dad9ece2253d901a4c4e135eb63437a8e46fdab114829a9d4a9f5">52c14898...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 10</span></h4>
+    <p class="thesis">The evidence for buying SOL right now is extremely weak, given recent exploitative news, bearish whale dumping reports, and negative 7-day performance, so my confidence is very low.</p>
+    <ol><li>SOL has a negative 7-day performance trend. <a class="cite" href="#ev-CG-4044">CG</a><div class="ce">The 7-day change of -640 bps indicates downward pressure, which works against a strong buy case.</div></li><li>There are exploits and negative insider movements reported for Solana. <a class="cite" href="#ev-NEWS-1-4044">NEWS-1</a> <a class="cite" href="#ev-KOL-4044">KOL</a><div class="ce">The Solana exploit headline and reported dumps of SOL by early investors create selling pressure and caution.</div></li></ol>
+    <p class="muted">Would change my mind: Positive net inflows, cessation of large insider token dumps, and bullish technical confirmation across major exchanges.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 65</span></h4>
+    <p class="thesis">The evidence demonstrates negative short-term momentum and large insider dumping on Solana, providing a clear case for a short-term sell position on SOL.</p>
+    <ol><li>Solana has experienced recent negative price action and a major exploit bounty event. <a class="cite" href="#ev-CG-4044">CG</a> <a class="cite" href="#ev-NEWS-1-4044">NEWS-1</a><div class="ce">A 24-hour price drop and a reported $9.86M Solana exploit create immediate negative sentiment, causing downward pressure on SOL/USD prices.</div></li><li>Substantial whale selling has been observed on Solana wallets. <a class="cite" href="#ev-KOL-4044">KOL</a><div class="ce">Early Solana investors dumping large amounts of SOL tokens into market makers causes increased sell-side liquidity and downward price momentum.</div></li></ol>
+    <p class="muted">Would change my mind: A reversal of the multi-day negative returns on CoinGecko, cessation of large whale transfers to market makers, and a positive shift in overall network security news.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">BEAR wins - SELL at conviction 65</span></h4>
+        <p>The evidence supports a short-term sell position on SOL/USD. CoinGecko reports negative 24h and 7d price changes [CG], and Cointelegraph highlights a $9.86M Solana exploit [NEWS-1]. Additionally, prominent Telegram market voices report that early Solana investors have dumped millions of dollars worth of SOL tokens to market makers [KOL], creating substantial sell-side pressure. The price sources (Coinbase, Kraken, Pyth) agree closely within the required threshold.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-CG-4044">CG</a> <a class="cite" href="#ev-NEWS-1-4044">NEWS-1</a> <a class="cite" href="#ev-KOL-4044">KOL</a> - stop 100 bps, target 150 bps, horizon 120 min, size 100% of max</p>
+        
+      </div>
+  <details><summary>Rules (9/9 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>evidence.pyth_fresh</code> Pyth age 25s, limit 900s</li><li class="pass"><span>PASS</span> <code>evidence.pyth_tight</code> Pyth confidence 2 bps, limit 100</li><li class="pass"><span>PASS</span> <code>evidence.sources_agree</code> CB 3 bps vs PYTH, KR -8 bps vs PYTH, CG 2 bps vs PYTH; limit 150 bps</li><li class="pass"><span>PASS</span> <code>ruling.citations_valid</code> cited [CG, NEWS-1, KOL]; unknown []; need 2+</li><li class="pass"><span>PASS</span> <code>ruling.coherent</code> winner BEAR, verdict SELL</li><li class="pass"><span>PASS</span> <code>ruling.conviction</code> conviction 65, minimum 60</li><li class="pass"><span>PASS</span> <code>ruling.exit_plan</code> stop 100 bps, target 150 bps, horizon 120 min (judge asked 100/150/120, clamped to policy)</li><li class="pass"><span>PASS</span> <code>kol.no_counter_narrative</code> 0 public voice(s) net BULL on SOL against this SELL (cut at 2+); no cut; KOL never adds size</li><li class="pass"><span>PASS</span> <code>risk.funded</code> size 32500000 lamports (max 50000000 x 100% x conviction 65%), available 1419139029, minimum 5000000</li></ul></details>
+  <footer>
+    <span>swap in 32500000 -> est out 728347 (min 721063)</span>
+    
+    <span>open SHORT from #4044 at $57.67</span>
+    <a href="record.html?seq=4044"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/4NBknYNjA1ubmDDXEAAEHTeZquMuRvMCmVCds5VQ5miekofcib7RAqsMxuk1waTf1Txh6ZnTEjDKGmp4ja2FZQcd?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="743206bfdfd435ad6be1c84c561a1406980ac6f8f8265b2c56e957f5ec7c5a63">receipt 743206bfdfd4...</code>
+  </footer>
+</article>
 <article class="card" id="r4043">
   <header>
     <span class="badge hold">HOLD</span>
