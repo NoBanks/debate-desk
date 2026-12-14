@@ -38,8 +38,8 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>4110</b><span>receipts on chain</span></div>
-  <div class="stat"><b>1206</b><span>debates</span></div>
+  <div class="stat"><b>4111</b><span>receipts on chain</span></div>
+  <div class="stat"><b>1207</b><span>debates</span></div>
   <div class="stat"><b>237</b><span>entries</span></div>
   <div class="stat"><b>237</b><span>rule exits</span></div>
   <div class="stat"><b>39</b><span>rulings blocked by rules</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r4110">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #4110</span>
+    <time>2026-12-14T22:27:14Z</time>
+    <span class="px">SOL $56.21</span>
+  </header>
+  <p class="reason">judge's ruling is not grounded in the evidence pack</p>
+  <details ><summary>Evidence (11) - pack <code>d2c7821c...</code></summary><ul class="ev"><li id="ev-PYTH-4110"><b>PYTH</b> <a>$56.2103</a> - EMA $56.4937, -50 bps from EMA, 18s old <code title="21caf34765540f5e82cc60bb2169ab8742a56d3d40f3038a6ec46b650073f110">21caf347...</code></li><li id="ev-CB-4110"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$56.17</a> - 24h -255 bps <code title="969aaba3b2ea27c474b8add8dedaa46efcfed3ded8302943cfde08273598cd32">969aaba3...</code></li><li id="ev-KR-4110"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$56.2</a> - -180 bps vs 24h VWAP <code title="6c38e4cbd4ca98d3194dfd98390d69d5126727bd6d5fdabc0e30acff7f98af26">6c38e4cb...</code></li><li id="ev-CG-4110"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$56.33</a> - 1h 18 bps, 24h -180 bps, 7d -508 bps <code title="78991174b33cd9be061fd7eec612427d75dfcd67ee1080886eacb656cfd31f81">78991174...</code></li><li id="ev-NEWS-1-4110"><b>NEWS-1</b> <a href="https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors" target="_blank" rel="noopener">Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors</a> <code title="718fe86334343b387c04658dfd6f830c3dfa8bfe674c2aee91c83392f97d010b">718fe863...</code></li><li id="ev-NEWS-2-4110"><b>NEWS-2</b> <a href="https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">US regulator kicks off stablecoin licensing under new federal rules</a> <code title="37e6814372ca5d8b3496a2074013428f24cd456ccccbb3dd1b3e7b8482727f97">37e68143...</code></li><li id="ev-NEWS-3-4110"><b>NEWS-3</b> <a href="https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">US disrupts Akira ransomware network following $3M USDT seizure</a> <code title="68a0a4f7d8887cb6ef6515fca5aad4a1876d57e279238ed56299dab997108666">68a0a4f7...</code></li><li id="ev-NEWS-4-4110"><b>NEWS-4</b> <a href="https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time" target="_blank" rel="noopener">OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time</a> <code title="7dad2b8dbb38d1a25d6f59a99f95f06d02c97973e6cd27bbe0589cf56913ba64">7dad2b8d...</code></li><li id="ev-NEWS-5-4110"><b>NEWS-5</b> <a href="https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Etherscan discloses server breach linked to Microsoft vulnerabilities</a> <code title="aad126ad06b1092d8e18d3fff4d4f4d42d1c69407bec9b9391db0a18539fdf00">aad126ad...</code></li><li id="ev-NEWS-6-4110"><b>NEWS-6</b> <a href="https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak" target="_blank" rel="noopener">Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak</a> <code title="f4ae2dd02ce00603ccf99f3bac0304109b5e113b26dbf7f8138b7f04e5a93f6f">f4ae2dd0...</code></li><li id="ev-KOL-4110"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">28 signals from 9 public voices; convergence: 2 voices BEAR on USDT; SOL 0 bull / 1 bear</a> <code title="8e6ed21fd89efd25d0e69d14ba63d8d5753b162dc442c1e1870013afd8700d8a">8e6ed21f...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 35</span></h4>
+    <p class="thesis">The evidence for buying SOL right now is weak and counterbalanced by significant negative catalysts and bearish market voices, making a long trade unadvisable.</p>
+    <ol><li>Solana's price action shows broad downward momentum over 7 days despite a modest 1-hour uptick. <a class="cite" href="#ev-CG-4110">CG</a><div class="ce">A 7-day change of -508 bps indicates sustained selling pressure, causing downward traction despite a small 1-hour bounce of +18 bps.</div></li><li>Major ecosystem infrastructure is shutting down, presenting fundamental headwinds. <a class="cite" href="#ev-KOL-4110">KOL</a><div class="ce">The planned shutdown of the Solana perps exchange Velocity due to low activity causes negative sentiment and reduces ecosystem utility.</div></li></ol>
+    <p class="muted">Would change my mind: A sustained reversal in 24-hour and 7-hour price trends accompanied by positive inflows and bullish KOL consensus would change my mind.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 45</span></h4>
+    <p class="thesis">The evidence reveals downward pressure on SOL with a negative 24-hour price change across exchanges and negative 7-day performance, combined with negative news regarding the shutdown of a major Solana perps exchange due to low activity following a past exploit.</p>
+    <ol><li>SOL is down over the past 24 hours and 7 days according to market data. <a class="cite" href="#ev-CB-4110">CB</a> <a class="cite" href="#ev-KR-4110">KR</a> <a class="cite" href="#ev-CG-4110">CG</a><div class="ce">Coinbase, Kraken, and CoinGecko report negative 24-hour price changes (-255 bps, -214 bps, and -180 bps respectively) and CoinGecko shows a -508 bps 7-day drop, which causes a bearish outlook for continued downward price movement.</div></li><li>Ecosystem challenges are highlighted by the shutdown of a prominent Solana perps exchange. <a class="cite" href="#ev-DegenerateNews-4110">DegenerateNews</a><div class="ce">DegenerateNews reports that Solana perps exchange Velocity (formerly Drift) will shut down on December 31 citing trading activity well below needs after an exploit, which causes reduced ecosystem liquidity and negative sentiment for SOL.</div></li></ol>
+    <p class="muted">Would change my mind: A reversal of the 24-hour negative price trend with sustained positive net inflows and bullish spot volume across exchanges would change my mind.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">NEITHER wins - HOLD at conviction 40</span></h4>
+        <p>Both advocates failed to present a high conviction case. The bullish advocate argued against buying and admitted the thesis was weak. The bearish advocate highlighted downward 24h and 7d price changes [CB, KR, CG] and the shutdown of the Velocity perps exchange [DegenerateNews], but conviction remains below the required 60 threshold to execute a trade. Therefore, HOLD is the correct verdict.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-CB-4110">CB</a> <a class="cite" href="#ev-KR-4110">KR</a> <a class="cite" href="#ev-CG-4110">CG</a> <a class="cite" href="#ev-DegenerateNews-4110">DegenerateNews</a> - stop 100 bps, target 100 bps, horizon 60 min, size 0% of max</p>
+        
+      </div>
+  <details><summary>Rules (3/4 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>evidence.pyth_fresh</code> Pyth age 18s, limit 900s</li><li class="pass"><span>PASS</span> <code>evidence.pyth_tight</code> Pyth confidence 2 bps, limit 100</li><li class="pass"><span>PASS</span> <code>evidence.sources_agree</code> CB -7 bps vs PYTH, KR -1 bps vs PYTH, CG 21 bps vs PYTH; limit 150 bps</li><li class="fail"><span>FAIL</span> <code>ruling.citations_valid</code> cited [CB, KR, CG, DegenerateNews]; unknown [DegenerateNews]; need 2+</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=4110"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/5PRUUd9GzohMPfpSWHivbLE2NxULvJoqVHVSZwogZjVhnGCsLy7XeDWWRjbEyc39a4MFi1QgyTwVWAszbBEF4dXp?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="683dcfbb2ac74748f07785e4462d0c3a76b50adaf72245b19ac5f477e3db8396">receipt 683dcfbb2ac7...</code>
+  </footer>
+</article>
 <article class="card" id="r4109">
   <header>
     <span class="badge hold">HOLD</span>
