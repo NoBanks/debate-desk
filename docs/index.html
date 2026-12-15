@@ -38,8 +38,8 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>4184</b><span>receipts on chain</span></div>
-  <div class="stat"><b>1264</b><span>debates</span></div>
+  <div class="stat"><b>4185</b><span>receipts on chain</span></div>
+  <div class="stat"><b>1265</b><span>debates</span></div>
   <div class="stat"><b>239</b><span>entries</span></div>
   <div class="stat"><b>239</b><span>rule exits</span></div>
   <div class="stat"><b>39</b><span>rulings blocked by rules</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r4184">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #4184</span>
+    <time>2026-12-15T20:19:31Z</time>
+    <span class="px">SOL $56.16</span>
+  </header>
+  <p class="reason">market price is stale; refusing to trade on it</p>
+  <details ><summary>Evidence (11) - pack <code>c5f9b40c...</code></summary><ul class="ev"><li id="ev-PYTH-4184"><b>PYTH</b> <a>$56.1612</a> - EMA $55.7903, 66 bps from EMA, 3561s old <code title="8046df27301090843803b5a73ec8d655abbe8336475b823fb7885768de684afb">8046df27...</code></li><li id="ev-CB-4184"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$56.1</a> - 24h -58 bps <code title="27acfe44d6cf310793b6230f6284f62d10b1cd6f38a7e3ba75676f1721bf38f0">27acfe44...</code></li><li id="ev-KR-4184"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$56.11</a> - 96 bps vs 24h VWAP <code title="0392931f37c1901ab376a4fd863816421372e89577a01598f0ccae79bc99b5a4">0392931f...</code></li><li id="ev-CG-4184"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$56.14</a> - 1h 62 bps, 24h -90 bps, 7d -760 bps <code title="1087dac01c7b618cdd42da2de1b478e6fef0ca6a80bbd2d95be57f709e4073d8">1087dac0...</code></li><li id="ev-NEWS-1-4184"><b>NEWS-1</b> <a href="https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal" target="_blank" rel="noopener">Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal</a> <code title="e2ac1e085237f82bdafa3462f8fc394589a284f52567b0f38217ac26975b01e6">e2ac1e08...</code></li><li id="ev-NEWS-2-4184"><b>NEWS-2</b> <a href="https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Ethereum tests faster staking exits as $2B in ETH awaits withdrawal</a> <code title="24c5631af5c9e02300281d37ecc39273c6050d415532ae8fe4601817a8d6b74d">24c5631a...</code></li><li id="ev-NEWS-3-4184"><b>NEWS-3</b> <a href="https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain" target="_blank" rel="noopener">The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain</a> <code title="e36e4897c905c2234842c5a254363cceae5afc9818bbd55e0ac75f4c0ad42f9e">e36e4897...</code></li><li id="ev-NEWS-4-4184"><b>NEWS-4</b> <a href="https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">US stablecoin rules could push Circle and SoFi toward Treasurys</a> <code title="3cf56f0d78215d59e0ee33d966062e3bfd2ff08020b290d0435bc162034172c1">3cf56f0d...</code></li><li id="ev-NEWS-5-4184"><b>NEWS-5</b> <a href="https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying" target="_blank" rel="noopener">Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying</a> <code title="17cebe5b15cd53654cad07b7dba3a5eaab192567f0abbb72ad24c350f284ab3b">17cebe5b...</code></li><li id="ev-NEWS-6-4184"><b>NEWS-6</b> <a href="https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">US producer prices fall less than expected as Bitcoin slides to $44K</a> <code title="97f8595869314ef23baf161b3ed6c5c83418fc49e0c3fbf4ee76f1e7aaebfcb4">97f85958...</code></li><li id="ev-KOL-4184"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">28 signals from 9 public voices; convergence: 3 voices BULL on BTC; SOL 1 bull / 0 bear</a> <code title="5e67fba3d64077f609318294f06a01ed8b3919d7719869c5b417a46acbcec307">5e67fba3...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 50</span></h4>
+    <p class="thesis">The evidence shows positive price momentum on Kraken and CoinGecko over the short term, supporting a modest long position.</p>
+    <ol><li>Kraken reports positive price change today and price trading above VWAP. <a class="cite" href="#ev-KR-4184">KR</a><div class="ce">A positive change today of 47 bps and price vs VWAP at 96 bps causes an upward push toward higher targets.</div></li><li>CoinGecko reports a positive 1-hour price change. <a class="cite" href="#ev-CG-4184">CG</a><div class="ce">A positive 1h price change of 62 bps indicates immediate short-term buying pressure.</div></li></ol>
+    <p class="muted">Would change my mind: A drop in volume or negative 1-hour and 24-hour price changes across all exchanges would make me abandon the bullish thesis.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 30</span></h4>
+    <p class="thesis">The case for selling SOL is very weak based on the current evidence, as 24-hour and 7-day data show mixed momentum with negative 24h change figures and positive short-term intervals, forcing a low confidence score.</p>
+    <ol><li>SOL has a negative 24-hour change on Coinbase and CoinGecko. <a class="cite" href="#ev-CB-4184">CB</a> <a class="cite" href="#ev-CG-4184">CG</a><div class="ce">A negative 24h change of -58 bps on Coinbase and -90 bps on CoinGecko indicates mild downward pressure over the past day, leading to a possible short-term drift lower.</div></li><li>SOL is down significantly over the 7-day period. <a class="cite" href="#ev-CG-4184">CG</a><div class="ce">A 7-day change of -760 bps shows broader downward medium-term momentum, causing sustained selling interest from recent highs.</div></li></ol>
+    <p class="muted">Would change my mind: A clearer bearish catalyst, lower prices across all exchange feeds, and a decisive breakdown below the 24-hour low of 54.58 USD.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">NEITHER wins - HOLD at conviction 40</span></h4>
+        <p>Neither advocate reaches the required conviction threshold of 60. The bull case relies on minor short-term positive ticks from Kraken and CoinGecko, while the bear case cites mild 24-hour and larger 7-day losses that are offset by mixed intraday recovery attempts. With insufficient directional conviction and conflicting price signals across timeframes, holding is the correct decision.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-KR-4184">KR</a> <a class="cite" href="#ev-CG-4184">CG</a> <a class="cite" href="#ev-CB-4184">CB</a> - stop 100 bps, target 100 bps, horizon 60 min, size 0% of max</p>
+        <p class="muted">Rejected:</p><ul><li><b>BULL</b>: Kraken price vs VWAP at 96 bps causes an upward push toward higher targets. - A price vs VWAP of 96 bps simply means the price is currently slightly above the daily volume-weighted average price, which is descriptive state data rather than a proven mechanical cause of an upward push.</li><li><b>BEAR</b>: A negative 24h change of -58 bps on Coinbase and -90 bps on CoinGecko indicates mild downward pressure over the past day, leading to a possible short-term drift lower. - The bear advocate admits their case is very weak and assigns a low confidence score of 30, which fails to meet the desk conviction threshold.</li></ul>
+      </div>
+  <details><summary>Rules (0/1 passed)</summary><ul class="rules"><li class="fail"><span>FAIL</span> <code>evidence.pyth_fresh</code> Pyth age 3561s, limit 900s</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=4184"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/4HWW1ACo8S94Y6cQq4h9mCPoXgbMgxA9sYhMZTzNWD31sCb5c1sUq5yC8zru7k5zYQ4WZBreRAktYbzNdhkF8Nho?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="fa8dbcb393223706aaf0799db99d1cc7364805b8b2de30b02f18b04eb90c43ab">receipt fa8dbcb39322...</code>
+  </footer>
+</article>
 <article class="card" id="r4183">
   <header>
     <span class="badge hold">HOLD</span>
