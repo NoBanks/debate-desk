@@ -38,8 +38,8 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>4178</b><span>receipts on chain</span></div>
-  <div class="stat"><b>1258</b><span>debates</span></div>
+  <div class="stat"><b>4179</b><span>receipts on chain</span></div>
+  <div class="stat"><b>1259</b><span>debates</span></div>
   <div class="stat"><b>239</b><span>entries</span></div>
   <div class="stat"><b>239</b><span>rule exits</span></div>
   <div class="stat"><b>39</b><span>rulings blocked by rules</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r4178">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #4178</span>
+    <time>2026-12-15T18:42:20Z</time>
+    <span class="px">SOL $56.12</span>
+  </header>
+  <p class="reason">market price is stale; refusing to trade on it</p>
+  <details ><summary>Evidence (11) - pack <code>79f9537d...</code></summary><ul class="ev"><li id="ev-PYTH-4178"><b>PYTH</b> <a>$56.1169</a> - EMA $55.6634, 81 bps from EMA, 963s old <code title="1d6222b32f7fcf2ad6323b0e203b8a5445953612e510d8b5859c101ccb6a3155">1d6222b3...</code></li><li id="ev-CB-4178"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$55.75</a> - 24h -240 bps <code title="d568aaec147554af36c43b0416135a3ddcce36d8019293e1de53aa4060996c69">d568aaec...</code></li><li id="ev-KR-4178"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$55.72</a> - 17 bps vs 24h VWAP <code title="dd2dcad38c241f48ab13ce4647b2b0423935363888b33ef5b9146e4c9e29cdff">dd2dcad3...</code></li><li id="ev-CG-4178"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$55.81</a> - 1h -22 bps, 24h -219 bps, 7d -600 bps <code title="f85863d8fa9c519cad7cf1312ca21317de98941a42a168da5a8795cf5eb9fe65">f85863d8...</code></li><li id="ev-NEWS-1-4178"><b>NEWS-1</b> <a href="https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">US stablecoin rules could push Circle and SoFi toward Treasurys</a> <code title="3b9de8d3080a309c8265992f4bea5cb3ae1df3ba29fbd234316a0763d93abb06">3b9de8d3...</code></li><li id="ev-NEWS-2-4178"><b>NEWS-2</b> <a href="https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying" target="_blank" rel="noopener">Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying</a> <code title="1711c80a216e6d432f77cb0d8e7227e50b31343151347405f4c2b8ee826ec6a1">1711c80a...</code></li><li id="ev-NEWS-3-4178"><b>NEWS-3</b> <a href="https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">US producer prices fall less than expected as Bitcoin slides to $44K</a> <code title="791eea56bee1ff3479bc4b52f5924ae8c6d474bb65743b6ffc2cec6a172f8510">791eea56...</code></li><li id="ev-NEWS-4-4178"><b>NEWS-4</b> <a href="https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization" target="_blank" rel="noopener">WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization</a> <code title="0cb99d5bca986c5aad642a647cf6219ce16b85a858e23df2d90ae4669e537f0b">0cb99d5b...</code></li><li id="ev-NEWS-5-4178"><b>NEWS-5</b> <a href="https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Google Cloud shuts down blockchain node services amid institutional push</a> <code title="220bb497198020420d2bea5da0d67b52eddb2a9bb45e5b396f0c92a80b876a86">220bb497...</code></li><li id="ev-NEWS-6-4178"><b>NEWS-6</b> <a href="https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty" target="_blank" rel="noopener">U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty</a> <code title="7713e55205297001cba3897a5e0f5b68b4519e4690d22715e695c6169c5277f6">7713e552...</code></li><li id="ev-KOL-4178"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">28 signals from 9 public voices; convergence: 2 voices BEAR on BTC; 2 voices BULL on BTC; SOL 1 bull / 0 bear</a> <code title="ea284fbb6e8e17336461240c45b364db50b7dbc020c8ba473af7fc54fc712479">ea284fbb...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 10</span></h4>
+    <p class="thesis">The evidence for buying SOL right now is very weak and does not meet the desk minimum conviction threshold of 60.</p>
+    <ol><li>SOL price action shows negative 24h momentum across exchanges. <a class="cite" href="#ev-CB-4178">CB</a> <a class="cite" href="#ev-CG-4178">CG</a><div class="ce">Coinbase change_24h_bps is -240 and CoinGecko change_24h_bps is -219, indicating downward price drift rather than bullish momentum.</div></li><li>Market sentiment and relative performance show SOL losing ground to alternatives like HYPE. <a class="cite" href="#ev-KOL-4178">KOL</a><div class="ce">DegenerateNews reports HYPE hitting a new all-time high against SOL, rising 3.92% in 24 hours, meaning SOL is underperforming relative to other assets.</div></li></ol>
+    <p class="muted">Would change my mind: Clear positive price momentum, supportive fundamental news mentioning Solana, and strong bullish convergence from multiple independent market voices.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 15</span></h4>
+    <p class="thesis">The evidence for selling SOL is exceptionally weak, with spot prices showing negative 24-hour momentum but virtually no independent catalysts or strong bearish evidence supporting a dedicated short-side trade.</p>
+    <ol><li>SOL has experienced negative 24-hour price changes across multiple exchanges. <a class="cite" href="#ev-CB-4178">CB</a> <a class="cite" href="#ev-KR-4178">KR</a> <a class="cite" href="#ev-CG-4178">CG</a><div class="ce">Coinbase, Kraken, and CoinGecko report 24-hour price drops of 240 bps, 23 bps, and 219 bps respectively, which establishes short-term downward drift in the asset.</div></li></ol>
+    <p class="muted">Would change my mind: Evidence of heavy net outflows, explicit negative Solana-specific regulatory news, or multiple bearish KOL convergences directly targeting SOL.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">NEITHER wins - HOLD at conviction 0</span></h4>
+        <p>Both advocates present extremely low conviction scores well below the required threshold of 60. Neither side provides sufficient decisive evidence or strong directional catalysts to justify opening a position in SOL/USD.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-CB-4178">CB</a> <a class="cite" href="#ev-CG-4178">CG</a> - stop 50 bps, target 50 bps, horizon 30 min, size 0% of max</p>
+        <p class="muted">Rejected:</p><ul><li><b>BULL</b>: SOL price action shows negative 24h momentum across exchanges. - Negative 24h momentum indicates downward pressure, which contradicts a BULL thesis.</li><li><b>BEAR</b>: SOL has experienced negative 24-hour price changes across multiple exchanges. - The Bear advocate assigns a conviction of only 15, failing to meet the minimum threshold of 60 for any trade.</li></ul>
+      </div>
+  <details><summary>Rules (0/1 passed)</summary><ul class="rules"><li class="fail"><span>FAIL</span> <code>evidence.pyth_fresh</code> Pyth age 963s, limit 900s</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=4178"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/3ono6EbwfkCLjnAfnA17n6wENEct87udhQEP4BKzuzz8JK6h2tb3BW4D2U1whCL1M6iwUXr4N2z4EPQZQ3Cwddcm?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="766b4245f0a59e082bcb1aab1e948405548118c0c1d1299e1fc76446dc3b2b4c">receipt 766b4245f0a5...</code>
+  </footer>
+</article>
 <article class="card" id="r4177">
   <header>
     <span class="badge hold">HOLD</span>
