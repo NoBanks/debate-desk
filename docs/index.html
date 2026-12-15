@@ -38,8 +38,8 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>4190</b><span>receipts on chain</span></div>
-  <div class="stat"><b>1270</b><span>debates</span></div>
+  <div class="stat"><b>4191</b><span>receipts on chain</span></div>
+  <div class="stat"><b>1271</b><span>debates</span></div>
   <div class="stat"><b>239</b><span>entries</span></div>
   <div class="stat"><b>239</b><span>rule exits</span></div>
   <div class="stat"><b>40</b><span>rulings blocked by rules</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r4190">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #4190</span>
+    <time>2026-12-15T21:54:40Z</time>
+    <span class="px">SOL $55.80</span>
+  </header>
+  <p class="reason">market price is stale; refusing to trade on it</p>
+  <details ><summary>Evidence (11) - pack <code>813b0bfc...</code></summary><ul class="ev"><li id="ev-PYTH-4190"><b>PYTH</b> <a>$55.7965</a> - EMA $55.9504, -27 bps from EMA, 2062s old <code title="f06a9e1c37db7eb57691e0fe3c2d6f4cf6862664822cef16803b4cb9feebf20e">f06a9e1c...</code></li><li id="ev-CB-4190"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$55.59</a> - 24h -173 bps <code title="14df195fab3a63f795484035f5e329ab941a25e65936635693e3972528311169">14df195f...</code></li><li id="ev-KR-4190"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$55.58</a> - 8 bps vs 24h VWAP <code title="39e7b58832591566897a4a4e1927e980750e4c03bad8f6038aa1d5ba69cc1919">39e7b588...</code></li><li id="ev-CG-4190"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$55.61</a> - 1h -49 bps, 24h -161 bps, 7d -703 bps <code title="e623fb9189f6b73e0d810d06ad084bbb9f5677ca10bcf5eca655572c6df2baa5">e623fb91...</code></li><li id="ev-NEWS-1-4190"><b>NEWS-1</b> <a href="https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">WisdomTree secures SEC relief for tokenized ETF shares</a> <code title="e92f650b52434a83356290909b33cc521a30e5d5eeb90a2b638aaf43dde62208">e92f650b...</code></li><li id="ev-NEWS-2-4190"><b>NEWS-2</b> <a href="https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action" target="_blank" rel="noopener">U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action</a> <code title="d4c0e2091fcdbd0a8ba800ba05e03a653a3531e11a1b4c2532543dc77ca2eeef">d4c0e209...</code></li><li id="ev-NEWS-3-4190"><b>NEWS-3</b> <a href="https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Aave proposal seeks to scale back token borrowing as risks outweigh revenue</a> <code title="978e6c1a509b26bf78893a38f85dfc344cf56cae8155c7225bd7922011925699">978e6c1a...</code></li><li id="ev-NEWS-4-4190"><b>NEWS-4</b> <a href="https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet" target="_blank" rel="noopener">Zcash Is Preparing to Go Quantum-Resistant: Here's How</a> <code title="d6f702bbf21287aa7b421f0e683180f5443f2a7a2946e71ca49db264d1add7cb">d6f702bb...</code></li><li id="ev-NEWS-5-4190"><b>NEWS-5</b> <a href="https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Bank of England lays out final terms for sterling stablecoins</a> <code title="6913313765a7c9322d099500f0f46a06fd2f426c20acc7e8926867d817572eb1">69133137...</code></li><li id="ev-NEWS-6-4190"><b>NEWS-6</b> <a href="https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips" target="_blank" rel="noopener">Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell</a> <code title="d1ea90bde34361738bcd78968c91c546f449335769536f2a3a81731990824258">d1ea90bd...</code></li><li id="ev-KOL-4190"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">28 signals from 9 public voices; convergence: 2 voices BULL on BTC; SOL 1 bull / 0 bear</a> <code title="a026d7ceea761b4699b7d3a82e8840c8471ad046984672938b1710605f1a4968">a026d7ce...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 10</span></h4>
+    <p class="thesis">The evidence for buying SOL right now is very weak and lacks any solid bullish catalysts, showing negative momentum across 24-hour and 7-day stats and negative price deviation from EMA. I cannot make a robust case for buying.</p>
+    <ol><li>SOL is showing negative price performance over 24-hour and 7-day periods. <a class="cite" href="#ev-CG-4190">CG</a> <a class="cite" href="#ev-CB-4190">CB</a> <a class="cite" href="#ev-KR-4190">KR</a><div class="ce">CoinGecko shows a 7-day drop of -703 bps and 24-hour drop of -161 bps, while Coinbase and Kraken report negative 24-hour price changes as well, causing downward pressure on SOL/USD.</div></li><li>Price is below the Exponential Moving Average, indicating bearish technical positioning. <a class="cite" href="#ev-PYTH-4190">PYTH</a><div class="ce">The Pyth data shows a deviation from EMA of -27 bps with a price of 55.7965 USD compared to an EMA of 55.9504 USD, causing further indication of weakness.</div></li></ol>
+    <p class="muted">Would change my mind: Positive price momentum, positive deviation from EMA, and clear bullish catalysts in the evidence.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 65</span></h4>
+    <p class="thesis">The evidence shows ongoing downward pressure on SOL across multiple tracking sources, justifying a short-term sell position.</p>
+    <ol><li>SOL price has declined over the past 24 hours on multiple exchanges. <a class="cite" href="#ev-CB-4190">CB</a> <a class="cite" href="#ev-KR-4190">KR</a> <a class="cite" href="#ev-CG-4190">CG</a><div class="ce">Coinbase, Kraken, and CoinGecko report 24-hour negative price changes (-173 bps, -48 bps, and -161 bps respectively), indicating a persistent downward trend that causes expectations of continued near-term weakness.</div></li><li>Wider market sentiment and relative performance show SOL losing ground to competitors. <a class="cite" href="#ev-KOL-4190">KOL</a><div class="ce">Public tracking notes that HYPE hit a new all-time high against SOL, causing concern for SOL holders and adding relative-value selling pressure.</div></li></ol>
+    <p class="muted">Would change my mind: A reversal of the 24-hour negative price trends across exchanges and positive 1-hour momentum combined with supportive bullish KOL convergence specifically for SOL.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">NEITHER wins - HOLD at conviction 0</span></h4>
+        <p>Neither advocate has presented a compelling or actionable case that meets the strict conviction threshold of 60 for taking a practice position. The bearish arguments rely on minor negative 24-hour price changes and relative performance metrics, but lack sufficient decisive catalysts to justify a short position under current market conditions. Furthermore, desk rules mandate holding when conviction is below 60.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-PYTH-4190">PYTH</a> <a class="cite" href="#ev-CB-4190">CB</a> <a class="cite" href="#ev-KR-4190">KR</a> <a class="cite" href="#ev-CG-4190">CG</a> - stop 50 bps, target 50 bps, horizon 30 min, size 0% of max</p>
+        <p class="muted">Rejected:</p><ul><li><b>BULL</b>: SOL is showing negative price performance over 24-hour and 7-day periods. - The bull advocate argues for buying while citing negative price performance, which contradicts a bullish thesis and is fundamentally contradictory.</li><li><b>BULL</b>: Price is below the Exponential Moving Average, indicating bearish technical positioning. - The bull advocate uses a bearish technical indicator (price below EMA) to support a bullish thesis, which does not logically support buying.</li><li><b>BEAR</b>: SOL price has declined over the past 24 hours on multiple exchanges. - While true that prices are slightly down over 24 hours, the magnitude of the changes (-48 bps to -173 bps) is insufficient to establish high conviction for a directional sell trade without additional strong catalysts.</li><li><b>BEAR</b>: Wider market sentiment and relative performance show SOL losing ground to competitors. - The cited KOL post notes an exchange ratio change against HYPE, but KOL signals are subjective public voices rather than direct market data and do not provide sufficient quantitative evidence for a high-conviction short position.</li></ul>
+      </div>
+  <details><summary>Rules (0/1 passed)</summary><ul class="rules"><li class="fail"><span>FAIL</span> <code>evidence.pyth_fresh</code> Pyth age 2062s, limit 900s</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=4190"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/57XyznLr6ZxErdubftUzTv2KxpnTJyYvSwmAon1xAsEuKqGYZbVR1DqUZcutpmAbPnr9kv5X7HqUKmYHZHtMDtkP?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="fd71ca8508d7dcda453da9886c7f06c11c7831d1e224c8a8f659c9041c976fb4">receipt fd71ca8508d7...</code>
+  </footer>
+</article>
 <article class="card" id="r4189">
   <header>
     <span class="badge hold">HOLD</span>
