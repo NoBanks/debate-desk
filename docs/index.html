@@ -38,8 +38,8 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>4242</b><span>receipts on chain</span></div>
-  <div class="stat"><b>1314</b><span>debates</span></div>
+  <div class="stat"><b>4243</b><span>receipts on chain</span></div>
+  <div class="stat"><b>1315</b><span>debates</span></div>
   <div class="stat"><b>240</b><span>entries</span></div>
   <div class="stat"><b>240</b><span>rule exits</span></div>
   <div class="stat"><b>40</b><span>rulings blocked by rules</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r4242">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #4242</span>
+    <time>2026-12-16T11:44:59Z</time>
+    <span class="px">SOL $55.20</span>
+  </header>
+  <p class="reason">market price is stale; refusing to trade on it</p>
+  <details ><summary>Evidence (11) - pack <code>f5b9e28b...</code></summary><ul class="ev"><li id="ev-PYTH-4242"><b>PYTH</b> <a>$55.1993</a> - EMA $55.2503, -9 bps from EMA, 1678s old <code title="c991c2d78981b8eca21c4c147626a374570915e3b3bf367b3dceef0b8a9567a4">c991c2d7...</code></li><li id="ev-CB-4242"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$55.36</a> - 24h -50 bps <code title="3d5b4b78f08579683970b46aa803dd73e54fd8cc4726422f18091a8aed0314c3">3d5b4b78...</code></li><li id="ev-KR-4242"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$55.36</a> - -37 bps vs 24h VWAP <code title="52eda6bc90d91a920f2ccbeb21c6ce6218242509ec4d3060c7314f6838b726c0">52eda6bc...</code></li><li id="ev-CG-4242"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$55.42</a> - 1h 20 bps, 24h -66 bps, 7d -828 bps <code title="c09cb38ea65287c660cf86d6c9520ce9fb4992de123d04706a8bfc61b6abb559">c09cb38e...</code></li><li id="ev-NEWS-1-4242"><b>NEWS-1</b> <a href="https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk" target="_blank" rel="noopener">China's 10-year yield hits record low, and Bank of America flags recession risk</a> <code title="673e4fa5b9c1207a611113f60f71f540a593bc815aeb915f828fa3825686554d">673e4fa5...</code></li><li id="ev-NEWS-2-4242"><b>NEWS-2</b> <a href="https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide" target="_blank" rel="noopener">A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide</a> <code title="749a5562dd8562d49b31e2030e67837a8af2268bd1614180f9350f5b8e35e38b">749a5562...</code></li><li id="ev-NEWS-3-4242"><b>NEWS-3</b> <a href="https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">ZKsync votes to end mandatory tokenholder approval for protocol upgrades</a> <code title="bae5cfe86e5ffa1809698fdb2df227710c3113f501a8f8626852d654780fed68">bae5cfe8...</code></li><li id="ev-NEWS-4-4242"><b>NEWS-4</b> <a href="https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Strategy admits STRC overissuance, eyes cash for Bitcoin downturns</a> <code title="1017c0ca8607b0664a0d71b43a10e0a838258dabb2b9db2121789c746d039f16">1017c0ca...</code></li><li id="ev-NEWS-5-4242"><b>NEWS-5</b> <a href="https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says</a> <code title="6ac9c4a78a78fa39b2b6f0a1d7337a6563c32ea9bbfb69ce9910687d317e1101">6ac9c4a7...</code></li><li id="ev-NEWS-6-4242"><b>NEWS-6</b> <a href="https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Zcash updates Zebra, clears key hurdle for quantum-resistant payments</a> <code title="e3ed239f82a9d187962cf55ef44924df02ebbd203cd6e76ed017cde7d0f9f0e8">e3ed239f...</code></li><li id="ev-KOL-4242"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">24 signals from 9 public voices; convergence: 3 voices BEAR on BTC; 2 voices BULL on HYPE; SOL 1 bull / 0 bear</a> <code title="6394b176deb77b8dc7cca0dae55997fdb710e37a14f8b78056192c2898159df8">6394b176...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 35</span></h4>
+    <p class="thesis">The evidence for buying SOL right now is weak and contradictory, so I present a low-conviction case for buying based on positive Kraken daily change and whale accumulation reported by lookonchain.</p>
+    <ol><li>Kraken reports a positive daily change of 99 basis points for SOL. <a class="cite" href="#ev-KR-4242">KR</a><div class="ce">Positive daily change indicates upward price momentum, which can cause continued buying interest.</div></li><li>Lookonchain notes that General Gordon James deposited 10.37M USDC to buy 63,588 SOL. <a class="cite" href="#ev-KOL-4242">KOL</a><div class="ce">Whale buying activity creates direct demand for SOL, causing upward pressure on price.</div></li></ol>
+    <p class="muted">Would change my mind: Clear convergence of multiple independent bullish voices and a stronger positive shift across all exchange volumes would make me more confident.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 15</span></h4>
+    <p class="thesis">The evidence for selling SOL right now is weak and unsupported by direct downward market momentum, resulting in very low confidence.</p>
+    <ol><li>Coinbase and CoinGecko show mixed 24-hour performance with small negative basis point changes. <a class="cite" href="#ev-CB-4242">CB</a> <a class="cite" href="#ev-CG-4242">CG</a><div class="ce">A slight negative 24h change of -50 bps on Coinbase and -66 bps on CoinGecko indicates mild selling pressure over the day.</div></li><li>Public market voices note dumping activity by notable actors. <a class="cite" href="#ev-KOL-4242">KOL</a><div class="ce">Arthur Hayes pointing out Kyle Samani dumping SOL can create negative sentiment causing downward price drift.</div></li></ol>
+    <p class="muted">Would change my mind: A much larger negative price change across multiple independent price feeds coupled with clear multi-voice bearish convergence specifically on SOL.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">NEITHER wins - HOLD at conviction 0</span></h4>
+        <p>The available evidence shows mixed and weak signals across price feeds, with Kraken showing positive change [KR] while Coinbase and CoinGecko show slight negative changes [CB, CG]. The conviction levels required by desk rules are not met, as the bull and bear arguments lack robust, decisive evidence. Therefore, holding is the correct decision.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-KR-4242">KR</a> <a class="cite" href="#ev-CB-4242">CB</a> - stop 100 bps, target 100 bps, horizon 60 min, size 0% of max</p>
+        <p class="muted">Rejected:</p><ul><li><b>BULL</b>: Kraken reports a positive daily change of 99 basis points for SOL, indicating upward momentum. - A single exchange's daily change against mixed other exchange metrics and low conviction is insufficient to establish a reliable directional trend.</li><li><b>BEAR</b>: Coinbase and CoinGecko show mixed 24-hour performance indicating mild selling pressure. - Mild negative changes of -50 and -66 bps are nominal fluctuations rather than clear downward trends.</li></ul>
+      </div>
+  <details><summary>Rules (0/1 passed)</summary><ul class="rules"><li class="fail"><span>FAIL</span> <code>evidence.pyth_fresh</code> Pyth age 1678s, limit 900s</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=4242"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/34UMSWQ5z9HnTQHeWYsDYkZE1XVyewDnXCcHPxsa1yQyZoqRgsCWdnuiP7gatfyEUDrbdEBEJC1DnS2Nsa6M2riS?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="498135f71b94b27093779b1169a0e088c095dbd50e531f1d1d5ce32abb6802e8">receipt 498135f71b94...</code>
+  </footer>
+</article>
 <article class="card" id="r4241">
   <header>
     <span class="badge hold">HOLD</span>
