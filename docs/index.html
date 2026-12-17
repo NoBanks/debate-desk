@@ -38,8 +38,8 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>4297</b><span>receipts on chain</span></div>
-  <div class="stat"><b>1349</b><span>debates</span></div>
+  <div class="stat"><b>4298</b><span>receipts on chain</span></div>
+  <div class="stat"><b>1350</b><span>debates</span></div>
   <div class="stat"><b>243</b><span>entries</span></div>
   <div class="stat"><b>243</b><span>rule exits</span></div>
   <div class="stat"><b>40</b><span>rulings blocked by rules</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r4297">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #4297</span>
+    <time>2026-12-17T03:01:43Z</time>
+    <span class="px">SOL $55.32</span>
+  </header>
+  <p class="reason">market price is stale; refusing to trade on it</p>
+  <details ><summary>Evidence (11) - pack <code>e624db37...</code></summary><ul class="ev"><li id="ev-PYTH-4297"><b>PYTH</b> <a>$55.3217</a> - EMA $54.9348, 70 bps from EMA, 1083s old <code title="b5f28122e389356cd2d0ca991272a3479390360b5ed564afce95dcbe7318ac08">b5f28122...</code></li><li id="ev-CB-4297"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$55.21</a> - 24h -99 bps <code title="cce17f3e73df6e4bdffb4fcb0d60abfeac2c108aa15a4444218a447e9ef297a2">cce17f3e...</code></li><li id="ev-KR-4297"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$55.19</a> - 153 bps vs 24h VWAP <code title="35997db2bff2f88377b8a0b61f94ce209b5c05b7944f989d79c5178231bd48ae">35997db2...</code></li><li id="ev-CG-4297"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$55.17</a> - 1h 14 bps, 24h -78 bps, 7d -878 bps <code title="976e1c57ca5e5dbd4894f68b2103d45df0d3faa9554a2a6878badd64a25b6ca6">976e1c57...</code></li><li id="ev-NEWS-1-4297"><b>NEWS-1</b> <a href="https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">SEC staff says certain DeFi lending activities don't require registration</a> <code title="c6ba4f5cb3292f73fc176fb1b4bc0c3d25052eee76569cffac689c7efd3bca37">c6ba4f5c...</code></li><li id="ev-NEWS-2-4297"><b>NEWS-2</b> <a href="https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Robinhood joins crypto firms seeking US national bank charters</a> <code title="6c3d3531562372283051db3f318e53ec5a69b72fbe6ff9148f27af8191932447">6c3d3531...</code></li><li id="ev-NEWS-3-4297"><b>NEWS-3</b> <a href="https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Here's what happened in crypto today</a> <code title="0a8b8b208f8e5c3f8eeace2ce8b6e449d1f5085e6d200512d39ec300575140f4">0a8b8b20...</code></li><li id="ev-NEWS-4-4297"><b>NEWS-4</b> <a href="https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy" target="_blank" rel="noopener">From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy</a> <code title="4e7fb555b050dd9052a0513d3f2609da2c671d51fef505f5bc511b6e3ab9e322">4e7fb555...</code></li><li id="ev-NEWS-5-4297"><b>NEWS-5</b> <a href="https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Bitcoin mining could make a comeback as AI economics shift: Schwab strategist</a> <code title="2ce4108573d988c633696db21ff423c71260758e9b46e3a12f6c8a281d4bba51">2ce41085...</code></li><li id="ev-NEWS-6-4297"><b>NEWS-6</b> <a href="https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Commodity markets split on 24/7 trading as crypto platforms gain ground</a> <code title="3dfa4af0693552d33b5606fd01db5f8e8330f30b398dbf86efb19032640d0c9c">3dfa4af0...</code></li><li id="ev-KOL-4297"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">21 signals from 9 public voices; convergence: 4 voices BEAR on BTC; 2 voices BEAR on ETH; SOL 0 bull / 1 bear</a> <code title="c9622379da872af1198cfe40f88b1d1e5ac6cb14a72d76f52b7e8c9f3b795c5e">c9622379...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 25</span></h4>
+    <p class="thesis">The evidence for buying SOL right now is extremely weak, supported only by minor intraday gains and a positive VWAP reading on Kraken, while facing negative 24-hour trends and bearish macro context. Confidence must be kept low.</p>
+    <ol><li>Kraken reports SOL is trading above its volume-weighted average price with a positive daily change. <a class="cite" href="#ev-KR-4297">KR</a><div class="ce">A positive change today of 192 bps and price trading 153 bps above VWAP causes a mild short-term bullish impulse.</div></li><li>CoinGecko records a small 14 bps increase over the last hour. <a class="cite" href="#ev-CG-4297">CG</a><div class="ce">A positive 1-hour change indicates immediate localized buying pressure.</div></li></ol>
+    <p class="muted">Would change my mind: A significant shift in 24-hour volume, a reversal of negative 7-day trends, and bullish alignment across major price feeds.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 15</span></h4>
+    <p class="thesis">The evidence for selling SOL right now is weak and unsupported by decisive bearish factors, given that price action shows mixed 24-hour and 7-day signals and public market voices do not form a bearish convergence.</p>
+    <ol><li>SOL price metrics show conflicting short-term and medium-term directions rather than a clear downward trend. <a class="cite" href="#ev-CB-4297">CB</a> <a class="cite" href="#ev-KR-4297">KR</a> <a class="cite" href="#ev-CG-4297">CG</a><div class="ce">Coinbase reports a negative 24h change of -99 bps while Kraken shows a positive change today of 192 bps, leading to ambiguous directional momentum.</div></li><li>Public market voice convergence on SOL is non-existent. <a class="cite" href="#ev-KOL-4297">KOL</a><div class="ce">Only 1 bear voice exists for SOL with no convergence, leaving insufficient community-driven selling pressure.</div></li></ol>
+    <p class="muted">Would change my mind: A solid multi-voice bearish convergence in KOL combined with sustained negative momentum across all price sources exceeding 500 basis points of downside.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">NEITHER wins - HOLD at conviction 0</span></h4>
+        <p>The evidence does not present a strong directional bias or meet the minimum conviction threshold of 60 for taking a trade. Market prices across Coinbase, Kraken, and CoinGecko show mixed signals with minor fluctuations rather than a decisive trend. Furthermore, public telegram voices do not show any convergence against SOL. Therefore, a hold verdict is optimal.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-CB-4297">CB</a> <a class="cite" href="#ev-KR-4297">KR</a> <a class="cite" href="#ev-CG-4297">CG</a> - stop 50 bps, target 50 bps, horizon 30 min, size 0% of max</p>
+        <p class="muted">Rejected:</p><ul><li><b>BULL</b>: A positive change today of 192 bps and price trading 153 bps above VWAP causes a mild short-term bullish impulse. - A single minor positive indicator on one exchange does not outweigh the wider conflicting 24-hour and 7-day data.</li><li><b>BEAR</b>: Public market voice convergence on SOL is non-existent. - While true, this is used to argue for a bear case which contradicts the lack of bearish convergence.</li></ul>
+      </div>
+  <details><summary>Rules (0/1 passed)</summary><ul class="rules"><li class="fail"><span>FAIL</span> <code>evidence.pyth_fresh</code> Pyth age 1083s, limit 900s</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=4297"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/2dCvo9QvA6cmwBodo2btMLp4nQQDiiXTeZyhKrhqc49Qn1cNoCumKNgoX6U1ithtd4C653et3ugsAapcSzmCXHKG?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="fb27f544d9df0eec1d93eaa900dba3dc4470d70b9e2507b2b3e622e55f6f4309">receipt fb27f544d9df...</code>
+  </footer>
+</article>
 <article class="card" id="r4296">
   <header>
     <span class="badge hold">HOLD</span>
