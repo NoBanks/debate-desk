@@ -38,8 +38,8 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>4328</b><span>receipts on chain</span></div>
-  <div class="stat"><b>1380</b><span>debates</span></div>
+  <div class="stat"><b>4329</b><span>receipts on chain</span></div>
+  <div class="stat"><b>1381</b><span>debates</span></div>
   <div class="stat"><b>243</b><span>entries</span></div>
   <div class="stat"><b>243</b><span>rule exits</span></div>
   <div class="stat"><b>42</b><span>rulings blocked by rules</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r4328">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #4328</span>
+    <time>2026-12-17T11:06:38Z</time>
+    <span class="px">SOL $56.83</span>
+  </header>
+  <p class="reason">market price is stale; refusing to trade on it</p>
+  <details ><summary>Evidence (11) - pack <code>fdef720a...</code></summary><ul class="ev"><li id="ev-PYTH-4328"><b>PYTH</b> <a>$56.8334</a> - EMA $56.4715, 64 bps from EMA, 1343s old <code title="c917a87c800d21b54ff7b488faefeb4065a7829dee4efa426cb34da07ab782a3">c917a87c...</code></li><li id="ev-CB-4328"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$57.01</a> - 24h 311 bps <code title="17854c9c5c0c399ccba8485f8810d54dcb996c319d0790436382d98818382fba">17854c9c...</code></li><li id="ev-KR-4328"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$57.03</a> - 454 bps vs 24h VWAP <code title="ce75ffddec1cfffc267eb459dfecf9d02812d5b2de0e91761301251919827ed7">ce75ffdd...</code></li><li id="ev-CG-4328"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$56.81</a> - 1h 75 bps, 24h 272 bps, 7d -485 bps <code title="a981aa95853173fc2312dc0ce5b0c488083c848566116aa6f2d0582c9d4c9f47">a981aa95...</code></li><li id="ev-NEWS-1-4328"><b>NEWS-1</b> <a href="https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally" target="_blank" rel="noopener">Live updates: bitcoin reclaims $45,000 as dollar eases and tech stocks rally</a> <code title="fe2ba35191464e33f001e70d15bc4189ecacc1ebbc4a0b39f3d5c78d186272d9">fe2ba351...</code></li><li id="ev-NEWS-2-4328"><b>NEWS-2</b> <a href="https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">EU adopts 22nd Russia sanctions package targeting crypto firms</a> <code title="6642c8862cb4f4788e0cfb1c1449ca1627da070a32821dc4a5da670cf217be8e">6642c886...</code></li><li id="ev-NEWS-3-4328"><b>NEWS-3</b> <a href="https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters" target="_blank" rel="noopener">Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters</a> <code title="1da8d3cbde013cfa4ade07ce0541e106806ee098d51d5bd468e513eefdddda97">1da8d3cb...</code></li><li id="ev-NEWS-4-4328"><b>NEWS-4</b> <a href="https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Zcash activates quantum-resistant payments in latest network upgrade</a> <code title="97a5c5bcefeb720b87d5a43dc7733140bbfd376b56de2d8b785ae1d8f8db6679">97a5c5bc...</code></li><li id="ev-NEWS-5-4328"><b>NEWS-5</b> <a href="https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism</a> <code title="04e2de699a7cc4ec1ea3ff813e7c126e387e290e5ffdfdb0381c28b7f0e260e5">04e2de69...</code></li><li id="ev-NEWS-6-4328"><b>NEWS-6</b> <a href="https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Here's what happened in crypto today</a> <code title="cf200be9a7ae4315308eafb3aeb2a41b109284cfd13d8c9f701191b87a10478d">cf200be9...</code></li><li id="ev-KOL-4328"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">17 signals from 9 public voices; convergence: 2 voices BEAR on BTC; SOL 0 bull / 0 bear</a> <code title="45bacae1e2ab363352a21395dd70d92b78fd29a0333ce4b6eeef8565b0d86302">45bacae1...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 62</span></h4>
+    <p class="thesis">SOL shows strong positive price momentum with solid upward 24-hour gains across multiple exchanges, and positive technical distance from its VWAP, providing an honest case for a modest long entry.</p>
+    <ol><li>SOL price is displaying strong 24-hour and intraday upward momentum. <a class="cite" href="#ev-CB-4328">CB</a> <a class="cite" href="#ev-KR-4328">KR</a> <a class="cite" href="#ev-CG-4328">CG</a><div class="ce">Coinbase, Kraken, and CoinGecko show positive 24-hour change ranging from +272 bps to +532 bps, causing an expectation of continuation of upward price movement.</div></li><li>Kraken data indicates strong intraday positioning relative to volume-weighted average price. <a class="cite" href="#ev-KR-4328">KR</a><div class="ce">The price is trading at a positive price_vs_vwap_bps of 454, which indicates robust buying pressure and causes expectation of near-term price appreciation.</div></li></ol>
+    <p class="muted">Would change my mind: A drop in price below the 24-hour low or negative exchange flows turning momentum downward.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 10</span></h4>
+    <p class="thesis">The evidence does not support a strong bear case for SOL/USD right now, as prices, daily gains, and lower time frame momentum show positive figures.</p>
+    <ol><li>SOL is showing positive 24-hour price gains across exchanges. <a class="cite" href="#ev-CB-4328">CB</a> <a class="cite" href="#ev-KR-4328">KR</a> <a class="cite" href="#ev-CG-4328">CG</a><div class="ce">Coinbase, Kraken, and CoinGecko report 24-hour price increases of 311 bps, 532 bps, and 272 bps respectively, causing upward price action rather than downward pressure.</div></li><li>There is no significant short-term bearish catalyst or evidence indicating a sell-off in SOL. <a class="cite" href="#ev-CG-4328">CG</a><div class="ce">CoinGecko shows a positive 1-hour change of 75 bps, indicating continued buying interest in the very short term rather than a drop.</div></li></ol>
+    <p class="muted">Would change my mind: Evidence of a sharp reversal in price momentum, rising exchange inflows, and negative 24-hour returns across multiple data providers.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">NEITHER wins - HOLD at conviction 50</span></h4>
+        <p>While the bull advocate highlights positive 24-hour momentum and VWAP positioning [CB, KR, CG], the conviction level remains below the mandatory 60 threshold required to execute a trade. Furthermore, there are insufficient decisive evidence items meeting all strict operational thresholds for an immediate directional bias.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-CB-4328">CB</a> <a class="cite" href="#ev-KR-4328">KR</a> - stop 100 bps, target 100 bps, horizon 60 min, size 0% of max</p>
+        <p class="muted">Rejected:</p><ul><li><b>BULL</b>: SOL price is displaying strong 24-hour and intraday upward momentum. - Although positive momentum exists, conviction does not meet the 60 minimum rule required for action.</li><li><b>BEAR</b>: SOL is showing positive 24-hour price gains across exchanges. - This point actually argues against the bear case and supports neither side as a trade trigger.</li></ul>
+      </div>
+  <details><summary>Rules (0/1 passed)</summary><ul class="rules"><li class="fail"><span>FAIL</span> <code>evidence.pyth_fresh</code> Pyth age 1343s, limit 900s</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=4328"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/282d8bg4dRx1t1vuMurQgvv7oEJCyeGeBHNQXg3H5tzDSQM6F5x8qo6R2s7TgkUBADjz3QF7UrGKRvcKo3ZZ1LHz?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="76b6cd8cca3464caaaa87873bec3228f225c93664c5b49bd796f36ad42a91d8e">receipt 76b6cd8cca34...</code>
+  </footer>
+</article>
 <article class="card" id="r4327">
   <header>
     <span class="badge hold">HOLD</span>
