@@ -38,11 +38,11 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>4341</b><span>receipts on chain</span></div>
-  <div class="stat"><b>1385</b><span>debates</span></div>
+  <div class="stat"><b>4342</b><span>receipts on chain</span></div>
+  <div class="stat"><b>1386</b><span>debates</span></div>
   <div class="stat"><b>244</b><span>entries</span></div>
   <div class="stat"><b>244</b><span>rule exits</span></div>
-  <div class="stat"><b>42</b><span>rulings blocked by rules</span></div>
+  <div class="stat"><b>43</b><span>rulings blocked by rules</span></div>
   <div class="stat"><b>+2812</b><span>bps on closed trades (market price)</span></div>
 </div>
 <div class="how">
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r4341">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #4341</span>
+    <time>2026-12-17T14:48:21Z</time>
+    <span class="px">SOL $56.85</span>
+  </header>
+  <p class="reason">market price is stale; refusing to trade on it</p>
+  <details ><summary>Evidence (11) - pack <code>63c164a7...</code></summary><ul class="ev"><li id="ev-PYTH-4341"><b>PYTH</b> <a>$56.845</a> - EMA $56.9067, -10 bps from EMA, 1970s old <code title="9a78359fe1a93fd569572e61a701bd18ae5213035214758d9e8ebae49ce7d5f2">9a78359f...</code></li><li id="ev-CB-4341"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$56.69</a> - 24h 419 bps <code title="fdd67fc04cff6b84ab147aa576f859057e618a614f7e6be007c4e4d20d18875d">fdd67fc0...</code></li><li id="ev-KR-4341"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$56.64</a> - 316 bps vs 24h VWAP <code title="0cb31921ce90679e3d9ead63669b317e6754b53ef9f0ea64e726fd83b3585bd6">0cb31921...</code></li><li id="ev-CG-4341"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$56.77</a> - 1h 14 bps, 24h 410 bps, 7d -504 bps <code title="80a8b602c7cfe96908a9589844641c94aab477bbd6e876c46d8453cfddb975ee">80a8b602...</code></li><li id="ev-NEWS-1-4341"><b>NEWS-1</b> <a href="https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Solana co-founder eyes quantum-resistant block finality in Q1 2027</a> <code title="86bbb516fcc907a7d009d5a98b8052a9a4abcf839e239fb660c7c5e531c50fa1">86bbb516...</code></li><li id="ev-NEWS-2-4341"><b>NEWS-2</b> <a href="https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis</a> <code title="4665f21f5f1e9a92a0dcc73435a1ff1541aada24260ea5674fce26ada3e7b0d2">4665f21f...</code></li><li id="ev-NEWS-3-4341"><b>NEWS-3</b> <a href="https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Here's what happened in crypto today</a> <code title="0ec7634d374e174bdc08c3928ce76bee941c32d6e4448b129e310b5500a2c5e6">0ec7634d...</code></li><li id="ev-NEWS-4-4341"><b>NEWS-4</b> <a href="https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Crypto ETFs face uncertain 2027 recovery after billions in US outflows</a> <code title="54454f8132ace9a07b8439d34b55ebd9d4e6059a16cce23f04661165cf84d646">54454f81...</code></li><li id="ev-NEWS-5-4341"><b>NEWS-5</b> <a href="https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Tokenized stocks find an unlikely growth engine in memecoins</a> <code title="a3314bdf99a39c0bfa676136fd6bd99cc148df48741eac96c096279221638b4d">a3314bdf...</code></li><li id="ev-NEWS-6-4341"><b>NEWS-6</b> <a href="https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public" target="_blank" rel="noopener">Kraken's parent bets on tokenization to help private companies raise capital without an IPO</a> <code title="c30b38c2f14af2b90fe58d4cb3bece73ef367e8bee9f2b29cac060bd941d60ee">c30b38c2...</code></li><li id="ev-KOL-4341"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">26 signals from 9 public voices; convergence: 2 voices BEAR on SOL; SOL 0 bull / 2 bear</a> <code title="c9b96285d3c6f21883958f4c546c05d913a4530c29a820617744228a9dfe0ad0">c9b96285...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 10</span></h4>
+    <p class="thesis">The evidence for buying SOL is weak because the quantitative metrics and positive news points are outweighed by adverse exchange data and negative public voice convergence.</p>
+    <ol><li>SOL has positive 24-hour price appreciation. <a class="cite" href="#ev-CB-4341">CB</a> <a class="cite" href="#ev-KR-4341">KR</a> <a class="cite" href="#ev-CG-4341">CG</a><div class="ce">Coinbase, Kraken, and CoinGecko show 24-hour gains between 410 bps and 460 bps, creating upward price momentum.</div></li></ol>
+    <p class="muted">Would change my mind: Clear reversal of exchange inflows and a bullish shift in public market voices.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 75</span></h4>
+    <p class="thesis">The evidence points to immediate downward pressure on SOL due to treasury liquidations by corporate holders, large institutional inflows of SOL to exchanges, and negative public market voice convergence.</p>
+    <ol><li>Solana treasury firm SOL Strategies sold 69,000 SOL from its treasury to cut its loan on Kamino, and states more sales may follow. <a class="cite" href="#ev-KOL-4341">KOL</a><div class="ce">Corporate treasury liquidation of SOL causes direct sell-side volume, exerting downward pressure on the SOL price.</div></li><li>Whale Alert records a transfer of 1,200,131 SOL from an unknown wallet to Coinbase Institutional. <a class="cite" href="#ev-KOL-4341">KOL</a><div class="ce">Large amounts of SOL transferred to an institutional exchange cause increased selling liquidity, driving prices lower.</div></li><li>Public market voices show a bearish convergence on SOL with multiple bearish posts and zero bullish posts. <a class="cite" href="#ev-KOL-4341">KOL</a><div class="ce">Negative narrative convergence among market participants causes worsening sentiment and potential momentum selling.</div></li></ol>
+    <p class="muted">Would change my mind: Evidence of large net outflows of SOL from exchanges, halting of treasury liquidations, and a shift in KOL convergence to bullish.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">BEAR wins - SELL at conviction 70</span></h4>
+        <p>Evidence confirms active supply pressure on SOL with treasury liquidations and large exchange deposits. Corporate treasury holder SOL Strategies sold 69,000 SOL to pay down loans with potential for more sales, and 1,200,131 SOL was transferred to Coinbase Institutional. Public voice convergence is bearish on SOL.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-KOL-4341">KOL</a> - stop 150 bps, target 300 bps, horizon 120 min, size 50% of max</p>
+        
+      </div>
+  <details><summary>Rules (0/1 passed)</summary><ul class="rules"><li class="fail"><span>FAIL</span> <code>evidence.pyth_fresh</code> Pyth age 1970s, limit 900s</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=4341"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/25RpD2uZK7gmmPHEFsv4dpAyRAhUiycmprALKWXbd8Y1kVp7p4gvjo2vKCyLG74unzpfs8VXqoiqtTfLriPpLC1E?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="f1a5c04b3bf6abd04ee05296b905bb6e7464c015720f819701f452e693cffd18">receipt f1a5c04b3bf6...</code>
+  </footer>
+</article>
 <article class="card" id="r4340">
   <header>
     <span class="badge hold">HOLD</span>
