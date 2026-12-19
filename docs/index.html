@@ -38,7 +38,7 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>4521</b><span>receipts on chain</span></div>
+  <div class="stat"><b>4522</b><span>receipts on chain</span></div>
   <div class="stat"><b>1541</b><span>debates</span></div>
   <div class="stat"><b>248</b><span>entries</span></div>
   <div class="stat"><b>247</b><span>rule exits</span></div>
@@ -57,6 +57,28 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r4521">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #4521</span>
+    <time>2026-12-19T16:18:53Z</time>
+    <span class="px">SOL $60.26</span>
+  </header>
+  <p class="reason">position from #4514 open at -4 bps; no exit condition met</p>
+  <details ><summary>Evidence (11) - pack <code>27da2920...</code></summary><ul class="ev"><li id="ev-PYTH-4521"><b>PYTH</b> <a>$60.2598</a> - EMA $60.3142, -9 bps from EMA, 34s old <code title="1559dc8839060829162a51614c3d8b9ac309416b9d9a10f5d0c97a2f87c359e4">1559dc88...</code></li><li id="ev-CB-4521"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$60.17</a> - 24h 591 bps <code title="8eea1a2323bd5e5f26c928a560537364afc0c20cdaa8ca66825bd8e265aadd1f">8eea1a23...</code></li><li id="ev-KR-4521"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$60.28</a> - 265 bps vs 24h VWAP <code title="302721c80b09794a2f0b2d6a2901dfa2cb3fd1f832181348901014e68b241487">302721c8...</code></li><li id="ev-CG-4521"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$60.2</a> - 1h -38 bps, 24h 708 bps, 7d 392 bps <code title="f6187f9d5c09e73bbd24e80bc01dbb649dae786d949a22b99cde4edf7ee62961">f6187f9d...</code></li><li id="ev-NEWS-1-4521"><b>NEWS-1</b> <a href="https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027" target="_blank" rel="noopener">Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027</a> <code title="9b2a3a8ab28a42d693de84bc2c5f0ad2ebada8c5e10a26205dabdd0d16ce6140">9b2a3a8a...</code></li><li id="ev-NEWS-2-4521"><b>NEWS-2</b> <a href="https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million" target="_blank" rel="noopener">Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million</a> <code title="a458b05a70e1c6b2a1a86c74197f1e730219c2dc8c9eb5c0d089a225afbd1155">a458b05a...</code></li><li id="ev-NEWS-3-4521"><b>NEWS-3</b> <a href="https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny" target="_blank" rel="noopener">Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny</a> <code title="46730b6fcb8e650deb6b5998e3524cd8d6d5063b3d75870ef6b422fff3bd31a2">46730b6f...</code></li><li id="ev-NEWS-4-4521"><b>NEWS-4</b> <a href="https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts" target="_blank" rel="noopener">Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts</a> <code title="c268fe4c1d9c9734af94999b73b1979079d2080dfbca0dc62d55306896762ca7">c268fe4c...</code></li><li id="ev-NEWS-5-4521"><b>NEWS-5</b> <a href="https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud" target="_blank" rel="noopener">Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud</a> <code title="91df951b6a463b20c6c425f7640d9488af9992e111197b1a9452f2c8e38edefb">91df951b...</code></li><li id="ev-NEWS-6-4521"><b>NEWS-6</b> <a href="https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Binance restricts KuCoin transactions following EU sanctions</a> <code title="6362fdff76bc6056c99bfed4c69ddcb2e04ce94a80a3b1932ced4ff7e97d2923">6362fdff...</code></li><li id="ev-KOL-4521"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">13 signals from 9 public voices; no convergence; SOL 0 bull / 0 bear</a> <code title="addb3f3361f9c32bf39730049c0c01ad70993c609317ddf575ac7d7bfcd9220d">addb3f33...</code></li></ul></details>
+  
+  <div class="judge"><h4>NO DEBATE</h4><p>A position was open, so the exit rules ran alone. No model was asked.</p></div>
+  <details><summary>Rules (1/2 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>exit.pyth_fresh</code> Pyth age 34s, limit 900s</li><li class="fail"><span>FAIL</span> <code>exit.trigger</code> LONG from #4514: market moved -4 bps (position -4 bps), stop -200, target +400, horizon not reached</li></ul></details>
+  <footer>
+    
+    
+    <span>open LONG from #4514 at $60.29</span>
+    <a href="record.html?seq=4521"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/5iFNxWEUnVBfSk7K2moFLoQgc2RvNGbhjwyCWM4CgSwVPYqB8BvH1zEtQR4wrqTh5Dz1guYYRQ3BY1qXyAn7pg7V?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="4270e998997da4a51362e3e37dc9c3069e4ebf5b8cd300ccef4f5dfdb4d24da9">receipt 4270e998997d...</code>
+  </footer>
+</article>
 <article class="card" id="r4520">
   <header>
     <span class="badge hold">HOLD</span>
