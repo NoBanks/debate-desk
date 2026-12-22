@@ -38,12 +38,12 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>4812</b><span>receipts on chain</span></div>
+  <div class="stat"><b>4813</b><span>receipts on chain</span></div>
   <div class="stat"><b>1819</b><span>debates</span></div>
   <div class="stat"><b>250</b><span>entries</span></div>
-  <div class="stat"><b>249</b><span>rule exits</span></div>
+  <div class="stat"><b>250</b><span>rule exits</span></div>
   <div class="stat"><b>43</b><span>rulings blocked by rules</span></div>
-  <div class="stat"><b>+2627</b><span>bps on closed trades (market price)</span></div>
+  <div class="stat"><b>+2941</b><span>bps on closed trades (market price)</span></div>
 </div>
 <div class="how">
   <b>How to check every word on this page</b>
@@ -57,6 +57,28 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r4812">
+  <header>
+    <span class="badge sell">SELL</span>
+    <span class="kind">EXIT</span>
+    <span class="seq">receipt #4812</span>
+    <time>2026-12-22T22:23:42Z</time>
+    <span class="px">SOL $62.00</span>
+  </header>
+  <p class="reason">TAKE_PROFIT: close LONG from #4808 at 314 bps</p>
+  <details ><summary>Evidence (11) - pack <code>92bf3f25...</code></summary><ul class="ev"><li id="ev-PYTH-4812"><b>PYTH</b> <a>$62.0003</a> - EMA $60.3667, 270 bps from EMA, 37s old <code title="87bd26c7fa217e94544c97557c8bfc48acc1da656f0728a97382107e572ebfc3">87bd26c7...</code></li><li id="ev-CB-4812"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$62.21</a> - 24h 741 bps <code title="9550e4abdc2a4b92fface3211daf6c0172e5c938fb7190bc63fbcdc1c1eb445c">9550e4ab...</code></li><li id="ev-KR-4812"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$62.18</a> - 621 bps vs 24h VWAP <code title="68b7054972d3f3e6a0853ff48d4f5aee818763c153e7926ee7c87af5d3746ebc">68b70549...</code></li><li id="ev-CG-4812"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$61.83</a> - 1h 237 bps, 24h 707 bps, 7d 938 bps <code title="514d0c25106d60d563e4ffe9a72de6e97db7332f3db5a8deefddd005fae2232e">514d0c25...</code></li><li id="ev-NEWS-1-4812"><b>NEWS-1</b> <a href="https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">BlackRock, VanEck funds rank highest in Solana token risk assessment</a> <code title="3338e88fa03bb37eaf8de6d9df9cd59ffbca4a186f99ab4d2a71fb7714f3a867">3338e88f...</code></li><li id="ev-NEWS-2-4812"><b>NEWS-2</b> <a href="https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades" target="_blank" rel="noopener">Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades</a> <code title="45f9e50a3cbb108263058e2034ac322968c1eae36d535fd11ec772bd581b41c9">45f9e50a...</code></li><li id="ev-NEWS-3-4812"><b>NEWS-3</b> <a href="https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Gemini expands prediction market business as crypto trading slows</a> <code title="85d77376a2f76208a8aefd2f9f60344eab816a14530c2c39367e9f14f82ef417">85d77376...</code></li><li id="ev-NEWS-4-4812"><b>NEWS-4</b> <a href="https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Nomura's crypto trading freeze sends staff to padel courts: Report</a> <code title="3b6fea04eb20b0e735d565e6d562314b27e840b2488e6eae2b2e03d2d1a9e0b4">3b6fea04...</code></li><li id="ev-NEWS-5-4812"><b>NEWS-5</b> <a href="https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">CoinDesk sale talk surfaces 3 years after Bullish takeover</a> <code title="37b0adaed94a1a13f547b0dd6afaac9130dec8538fca1ba18b58cbc53f08f783">37b0adae...</code></li><li id="ev-NEWS-6-4812"><b>NEWS-6</b> <a href="https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout</a> <code title="9567eb1e8b4b0e5e9b811183b82f63cf60301dc6848ed67df49539b763e3749e">9567eb1e...</code></li><li id="ev-KOL-4812"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">19 signals from 9 public voices; convergence: 2 voices BULL on ZEC; SOL 0 bull / 0 bear</a> <code title="071b77af4f9010d68e816051da3082dfed371516eb22bfe62fa43e95f839074e">071b77af...</code></li></ul></details>
+  
+  <div class="judge"><h4>NO DEBATE</h4><p>A position was open, so the exit rules ran alone. No model was asked.</p></div>
+  <details><summary>Rules (3/3 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>exit.pyth_fresh</code> Pyth age 37s, limit 900s</li><li class="pass"><span>PASS</span> <code>exit.trigger</code> LONG from #4808: market moved 314 bps (position 314 bps), stop -150, target +300, horizon not reached</li><li class="pass"><span>PASS</span> <code>exit.funded</code> exit wants 28759075, available 1441064047, minimum 5000000</li></ul></details>
+  <footer>
+    <span>swap in 28759075 -> est out 640915 (min 634505)</span>
+    <span>closed #4808 on TAKE_PROFIT at 314 bps</span>
+    
+    <a href="record.html?seq=4812"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/DmztAyxeZmTrMSjhT3sn16zeWmTzwx4fAMcPvYf2UxjnFujXcax14LosxgTT42KCRJSBJC16bJm6dtcVxWiFK4n?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="785734bf976e3e99b391039575cfa39de58bc743225bbc1faf2b500b4990d49e">receipt 785734bf976e...</code>
+  </footer>
+</article>
 <article class="card" id="r4811">
   <header>
     <span class="badge hold">HOLD</span>
