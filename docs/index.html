@@ -38,8 +38,8 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>4850</b><span>receipts on chain</span></div>
-  <div class="stat"><b>1848</b><span>debates</span></div>
+  <div class="stat"><b>4851</b><span>receipts on chain</span></div>
+  <div class="stat"><b>1849</b><span>debates</span></div>
   <div class="stat"><b>251</b><span>entries</span></div>
   <div class="stat"><b>251</b><span>rule exits</span></div>
   <div class="stat"><b>43</b><span>rulings blocked by rules</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r4850">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #4850</span>
+    <time>2026-12-23T08:55:04Z</time>
+    <span class="px">SOL $59.00</span>
+  </header>
+  <p class="reason">judge ruled HOLD (conviction 50)</p>
+  <details ><summary>Evidence (11) - pack <code>0230b4ab...</code></summary><ul class="ev"><li id="ev-PYTH-4850"><b>PYTH</b> <a>$58.9988</a> - EMA $58.9271, 12 bps from EMA, 13s old <code title="93e7c5d0ae7c72f8e7c666cecefdfb5620ae6a277784eb5cabc05fc26290240c">93e7c5d0...</code></li><li id="ev-CB-4850"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$59</a> - 24h 266 bps <code title="fbbd3b1209e06e4568a769defbddd9a6f45bae4c70b0f4a536a2bf0d14346f4d">fbbd3b12...</code></li><li id="ev-KR-4850"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$59.02</a> - -40 bps vs 24h VWAP <code title="3c4ede5dab053b1b52c01fcbd41f5e7c96328aa600159b91b8e926bddaae060d">3c4ede5d...</code></li><li id="ev-CG-4850"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$58.97</a> - 1h 108 bps, 24h 261 bps, 7d 696 bps <code title="ead1c9d940a8a38ee6eb44c6343a23777199d7456d546271cd2429523f17c8aa">ead1c9d9...</code></li><li id="ev-NEWS-1-4850"><b>NEWS-1</b> <a href="https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers" target="_blank" rel="noopener">Inside Claude's review of bitcoin's quantum defenses and the gaps it found</a> <code title="5a0b7c56e465c1401a980d1dda2493e6eccd8352427fe9c4a5e031e4e695193b">5a0b7c56...</code></li><li id="ev-NEWS-2-4850"><b>NEWS-2</b> <a href="https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers" target="_blank" rel="noopener">Ethereum's plan to survive quantum computers favors its biggest ETH stakers</a> <code title="ba27b2232f416d71e2ef2607b2f37340361e44b5efd3b18d31307e05e3ca605b">ba27b223...</code></li><li id="ev-NEWS-3-4850"><b>NEWS-3</b> <a href="https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Here's what happened in crypto today</a> <code title="2d2ea7a0b2e778d683c2b487284edc526cb48f270b18a1e51ed9e167e0a3db74">2d2ea7a0...</code></li><li id="ev-NEWS-4-4850"><b>NEWS-4</b> <a href="https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story" target="_blank" rel="noopener">Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.</a> <code title="b1e08969bc78d8587cb6f8016d25287bcdb9b7dc8f0c02cd1fc720f1d6da3eb3">b1e08969...</code></li><li id="ev-NEWS-5-4850"><b>NEWS-5</b> <a href="https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Governments take services offline as AI hackers threaten Christmas</a> <code title="22423ab0c9f0489757228641fadddc6effd11a8de1690138b858acf36e36f108">22423ab0...</code></li><li id="ev-NEWS-6-4850"><b>NEWS-6</b> <a href="https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">US lawmakers urge crypto, banks to go post-quantum in 'no-fail mission'</a> <code title="fc19eec785d5af97b165dc18d80fb1e6512f32e1cabbac409d681af9a0d0c6b3">fc19eec7...</code></li><li id="ev-KOL-4850"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">21 signals from 9 public voices; convergence: 2 voices BULL on BTC; SOL 0 bull / 0 bear</a> <code title="a84eb3df85fbf318c071b84521800ec145627d1c1be163d6c8cd40585baa8d49">a84eb3df...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 62</span></h4>
+    <p class="thesis">The evidence supports a bullish case for SOL based on strong positive 24-hour and 7-day price changes, significant positive volume momentum, and supportive exchange data showing upward price pressure despite minor negative indicators.</p>
+    <ol><li>SOL shows robust positive momentum over 24-hour and 7-day periods. <a class="cite" href="#ev-CG-4850">CG</a> <a class="cite" href="#ev-CB-4850">CB</a><div class="ce">A 24-hour price increase of 261 bps on CoinGecko and 266 bps on Coinbase, combined with a 7-day gain of 696 bps, causes sustained buying interest and upward price continuation.</div></li><li>Exchange volume and pricing metrics indicate solid underlying demand. <a class="cite" href="#ev-PYTH-4850">PYTH</a> <a class="cite" href="#ev-CG-4850">CG</a><div class="ce">A robust 24-hour volume of over $3.75 billion on CoinGecko and consistent pricing near 58.99 USD on Pyth indicates active market participation which supports further upside.</div></li></ol>
+    <p class="muted">Would change my mind: A significant drop in trading volume, negative shifts across multiple exchange price feeds below major support levels, or a surge in bearish public market voice convergence against SOL would change my mind.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 45</span></h4>
+    <p class="thesis">The evidence for selling SOL right now is weak and primarily relies on exchange deposit activity, leaving confidence low.</p>
+    <ol><li>FTX and Alameda Research deposited 250,000 SOL to Wintermute. <a class="cite" href="#ev-KOL-4850">KOL</a><div class="ce">Large exchange deposits by distressed entities increase sell-side liquidity, creating downward pressure on SOL price.</div></li><li>Kraken reports a negative change today of 224 basis points and a negative price versus VWAP. <a class="cite" href="#ev-KR-4850">KR</a><div class="ce">Negative daily change and trading below volume-weighted average price indicate short-term weakness.</div></li></ol>
+    <p class="muted">Would change my mind: Clear evidence of sustained bullish momentum, broader ecosystem inflows, and positive price action across multiple spot exchanges exceeding 500 basis points of daily gain.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">NEITHER wins - HOLD at conviction 50</span></h4>
+        <p>The evidence does not meet the minimum conviction threshold of 60 required by desk rules to execute a trade. While there are positive price metrics on CoinGecko [CG] and Coinbase [CB], and minor negative signals on Kraken [KR] and large wallet transfers in KOL [KOL], the conflicting signals and insufficient directional edge dictate a HOLD stance.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-CG-4850">CG</a> <a class="cite" href="#ev-KR-4850">KR</a> - stop 100 bps, target 100 bps, horizon 60 min, size 0% of max</p>
+        <p class="muted">Rejected:</p><ul><li><b>BULL</b>: A 24-hour price increase of 261 bps on CoinGecko and 266 bps on Coinbase, combined with a 7-day gain of 696 bps, causes sustained buying interest and upward price continuation. - Past price gains do not reliably cause future upward continuation without supporting order flow catalysts.</li><li><b>BEAR</b>: Large exchange deposits by distressed entities increase sell-side liquidity, creating downward pressure on SOL price. - A transfer to an intermediary like Wintermute does not definitively equal immediate market dumping or selling pressure.</li></ul>
+      </div>
+  <details><summary>Rules (5/6 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>evidence.pyth_fresh</code> Pyth age 13s, limit 900s</li><li class="pass"><span>PASS</span> <code>evidence.pyth_tight</code> Pyth confidence 7 bps, limit 100</li><li class="pass"><span>PASS</span> <code>evidence.sources_agree</code> CB 0 bps vs PYTH, KR 3 bps vs PYTH, CG -4 bps vs PYTH; limit 150 bps</li><li class="pass"><span>PASS</span> <code>ruling.citations_valid</code> cited [CG, KR]; unknown []; need 2+</li><li class="pass"><span>PASS</span> <code>ruling.coherent</code> winner NEITHER, verdict HOLD</li><li class="fail"><span>FAIL</span> <code>ruling.verdict</code> judge ruled HOLD</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=4850"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/52FBc7THiBvaVUcP7TbSwW87udUJ9qwN3eCmk9a87wURc5uctYX12jzyonwQgsjo9EM8k5vMt3EQMC1ujudGckTk?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="d3192c75f7f12b3f062029f04bd088f3cf8f9c3d3a9375fc8ca07ebbf569acbb">receipt d3192c75f7f1...</code>
+  </footer>
+</article>
 <article class="card" id="r4849">
   <header>
     <span class="badge hold">HOLD</span>
