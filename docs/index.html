@@ -38,12 +38,12 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>4929</b><span>receipts on chain</span></div>
+  <div class="stat"><b>4930</b><span>receipts on chain</span></div>
   <div class="stat"><b>1922</b><span>debates</span></div>
   <div class="stat"><b>252</b><span>entries</span></div>
-  <div class="stat"><b>251</b><span>rule exits</span></div>
+  <div class="stat"><b>252</b><span>rule exits</span></div>
   <div class="stat"><b>43</b><span>rulings blocked by rules</span></div>
-  <div class="stat"><b>+2829</b><span>bps on closed trades (market price)</span></div>
+  <div class="stat"><b>+2697</b><span>bps on closed trades (market price)</span></div>
 </div>
 <div class="how">
   <b>How to check every word on this page</b>
@@ -57,6 +57,28 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r4929">
+  <header>
+    <span class="badge buy">BUY</span>
+    <span class="kind">EXIT</span>
+    <span class="seq">receipt #4929</span>
+    <time>2026-12-24T08:34:26Z</time>
+    <span class="px">SOL $60.28</span>
+  </header>
+  <p class="reason">STOP_LOSS: close SHORT from #4923 at -132 bps</p>
+  <details ><summary>Evidence (11) - pack <code>7b5d78d8...</code></summary><ul class="ev"><li id="ev-PYTH-4929"><b>PYTH</b> <a>$60.2842</a> - EMA $59.7782, 84 bps from EMA, 28s old <code title="c1b6c4de1d173b00bda02c3f968f2bb0ad73f5cbe37c7fb098350f96823ac5fa">c1b6c4de...</code></li><li id="ev-CB-4929"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$60.28</a> - 24h 219 bps <code title="64ffde0b28318cf874e991de93e9b03d9d71ca17e5198605291de990e1bbe124">64ffde0b...</code></li><li id="ev-KR-4929"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$60.28</a> - 223 bps vs 24h VWAP <code title="ba49ea80c835acaf0a8d6f33d2a377155e863ca047a02b5e7dccb6387887a6d9">ba49ea80...</code></li><li id="ev-CG-4929"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$60.25</a> - 1h 35 bps, 24h 198 bps, 7d 678 bps <code title="182f88b2332185e0998dffd37970c0e859d3d50376b252310edcb1385587a49d">182f88b2...</code></li><li id="ev-NEWS-1-4929"><b>NEWS-1</b> <a href="https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid" target="_blank" rel="noopener">SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid</a> <code title="8b33608c78e7ac8ea5289e7626f4c5821788865145cb0653b8c6abe2656db854">8b33608c...</code></li><li id="ev-NEWS-2-4929"><b>NEWS-2</b> <a href="https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next" target="_blank" rel="noopener">Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next</a> <code title="9a77d76e291aa9614cbf89dcdc96c47b8310e2c1dedf258808ea7528d53ba178">9a77d76e...</code></li><li id="ev-NEWS-3-4929"><b>NEWS-3</b> <a href="https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai" target="_blank" rel="noopener">Experimental crypto projects are ditching decimals to let miners train AI</a> <code title="3c66e479f4131265c2ed543de4b21f28525bb0db5fe69a2db374d3b0a2e7e967">3c66e479...</code></li><li id="ev-NEWS-4-4929"><b>NEWS-4</b> <a href="https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Here's what happened in crypto today</a> <code title="075f0d88f62e3530c9d765822b893aeac4e5d263d90cc2ab1a976882058d3ad1">075f0d88...</code></li><li id="ev-NEWS-5-4929"><b>NEWS-5</b> <a href="https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees" target="_blank" rel="noopener">A proposed bitcoin quantum fix could take more than 1% of small balances in fees</a> <code title="3958e4c28c8a8e1de9c2392efbcf0ccdd7654e7276504a8158599cde21596636">3958e4c2...</code></li><li id="ev-NEWS-6-4929"><b>NEWS-6</b> <a href="https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Over 70% of surveyed Korean banks, brokers eye stablecoin deals</a> <code title="ff4c9a1a09e5059070f7c0b6ce1ef3ee56cf6645448cc49f5bc26652896bcdd2">ff4c9a1a...</code></li><li id="ev-KOL-4929"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">16 signals from 9 public voices; convergence: 2 voices BEAR on SOL; SOL 0 bull / 2 bear</a> <code title="20f2c252ab590d74017dc94ddb1d6e8b10999e6d262f75ef208e601732b928f8">20f2c252...</code></li></ul></details>
+  
+  <div class="judge"><h4>NO DEBATE</h4><p>A position was open, so the exit rules ran alone. No model was asked.</p></div>
+  <details><summary>Rules (3/3 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>exit.pyth_fresh</code> Pyth age 28s, limit 900s</li><li class="pass"><span>PASS</span> <code>exit.trigger</code> SHORT from #4923: market moved 132 bps (position -132 bps), stop -100, target +200, horizon not reached</li><li class="pass"><span>PASS</span> <code>exit.funded</code> exit wants 716833, available 10197802, minimum 100000</li></ul></details>
+  <footer>
+    <span>swap in 716833 -> est out 32045357 (min 31724903)</span>
+    <span>closed #4923 on STOP_LOSS at -132 bps</span>
+    
+    <a href="record.html?seq=4929"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/2k3wkD5BCJUsxHcUHZTQgTKrJ1oWqKJhj1Xu1BA3EKf1n2QKVXs6pHggRejLJLmtsJarN3Z6Fh1NDzZQwwY7oses?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="cec52a55c2cd5d54b76f75c1c279a9d62cb282580f9b582147bde29367bd43f3">receipt cec52a55c2cd...</code>
+  </footer>
+</article>
 <article class="card" id="r4928">
   <header>
     <span class="badge hold">HOLD</span>
