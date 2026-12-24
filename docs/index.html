@@ -38,8 +38,8 @@ a{color:var(--acc)}
 <h1>Debate <span>Desk</span></h1>
 <p class="lede">Two agents argue about SOL from the same evidence: on-chain prices (Pyth, and Chainlink via a CRE workflow that anchors each report on Ethereum Sepolia), exchange data, headlines, and what public market voices are saying, with convergence flagged. A third judges. Fixed rules decide whether the ruling may trade, and every decision lands on Solana devnet as a receipt in the same transaction as its trade. The reasoning trail cannot be edited after the fact.</p>
 <div class="stats">
-  <div class="stat"><b>4948</b><span>receipts on chain</span></div>
-  <div class="stat"><b>1932</b><span>debates</span></div>
+  <div class="stat"><b>4949</b><span>receipts on chain</span></div>
+  <div class="stat"><b>1933</b><span>debates</span></div>
   <div class="stat"><b>253</b><span>entries</span></div>
   <div class="stat"><b>253</b><span>rule exits</span></div>
   <div class="stat"><b>43</b><span>rulings blocked by rules</span></div>
@@ -57,6 +57,42 @@ a{color:var(--acc)}
 npx tsx src/verify.ts --tx all</pre>
   <span class="muted">Desk DEBATE_DESK <code>FHLgLhiFimjkjP34cuGHQZTfy9DvY4QphskxPMsSk14B</code>. Devnet: trades are real transactions on devnet liquidity, the signal is the real SOL/USD market. This is practice trading, not a performance claim.</span>
 </div>
+<article class="card" id="r4948">
+  <header>
+    <span class="badge hold">HOLD</span>
+    <span class="kind">HOLD</span>
+    <span class="seq">receipt #4948</span>
+    <time>2026-12-24T13:30:42Z</time>
+    <span class="px">SOL $60.56</span>
+  </header>
+  <p class="reason">judge ruled HOLD (conviction 40)</p>
+  <details ><summary>Evidence (11) - pack <code>632636b4...</code></summary><ul class="ev"><li id="ev-PYTH-4948"><b>PYTH</b> <a>$60.557</a> - EMA $60.4874, 11 bps from EMA, 19s old <code title="800a84a1e483876b2c6a4612bac1a2407fc162bb6af1694ddc80ffa03cafcc69">800a84a1...</code></li><li id="ev-CB-4948"><b>CB</b> <a href="https://api.exchange.coinbase.com/products/SOL-USD/stats" target="_blank" rel="noopener">$60.51</a> - 24h 344 bps <code title="4d7461db149f8f02c68eb57b7ec0ba9cd03069a39c035251a7f217dae72c00c6">4d7461db...</code></li><li id="ev-KR-4948"><b>KR</b> <a href="https://api.kraken.com/0/public/Ticker?pair=SOLUSD" target="_blank" rel="noopener">$60.53</a> - 214 bps vs 24h VWAP <code title="c009a649c89ba1197314f49d04a9d0eea411eb6abb74202808298579a92d0f89">c009a649...</code></li><li id="ev-CG-4948"><b>CG</b> <a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;ids=solana&amp;price_change_percentage=1h,24h,7d" target="_blank" rel="noopener">$60.52</a> - 1h 28 bps, 24h 265 bps, 7d 635 bps <code title="2f8566bd208cd6c0de3630f20e7cd82a5544581eb0bcf961033c40e2d9e26907">2f8566bd...</code></li><li id="ev-NEWS-1-4948"><b>NEWS-1</b> <a href="https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid" target="_blank" rel="noopener">SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid</a> <code title="6c10d0cb8777c6cd8f7bf756ca435f6292fa8d6cf48dc79233aaa49592b6bcc0">6c10d0cb...</code></li><li id="ev-NEWS-2-4948"><b>NEWS-2</b> <a href="https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Here's what happened in crypto today</a> <code title="99d3b1ddb20e2f0b84f364e1d9ca8dd799cef2bcfeebd9030771e75e84466824">99d3b1dd...</code></li><li id="ev-NEWS-3-4948"><b>NEWS-3</b> <a href="https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000" target="_blank" rel="noopener">Live updates: Bitcoin makes Christmas push for $50,000</a> <code title="6db78421182225656a5d4f8fec4cf55eb0fd87e0ad6e1594bf9e5941c0d61478">6db78421...</code></li><li id="ev-NEWS-4-4948"><b>NEWS-4</b> <a href="https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Russia's largest bank Sberbank rolls out crypto trading</a> <code title="05429cc7a0ac78a780f34ff7c2fc19c035b5b1b41f472fb98a51670222d64e95">05429cc7...</code></li><li id="ev-NEWS-5-4948"><b>NEWS-5</b> <a href="https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">US Treasury finalizes rules for state oversight of stablecoins</a> <code title="c8439a78c8a417ec64c2b5b3dd5549396e83c9a919be09129820f9e0dac8a88c">c8439a78...</code></li><li id="ev-NEWS-6-4948"><b>NEWS-6</b> <a href="https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener">Bitcoin, Asian stocks find Christmas cheer in US-China trade truce</a> <code title="a59970640dc631add4fdee383be92064b5b43cbb7f93a973d4f0bd2cd7fd6f05">a5997064...</code></li><li id="ev-KOL-4948"><b>KOL</b> <a href="https://t.me/s/" target="_blank" rel="noopener">16 signals from 9 public voices; no convergence; SOL 0 bull / 1 bear</a> <code title="9c1e996e84db6723648781c3ebabd64c9d9bcf20a74d8a2f64b9ced182972e73">9c1e996e...</code></li></ul></details>
+  <div class="debate"><div class="side bull">
+    <h4>BULL <span class="conf">confidence 10</span></h4>
+    <p class="thesis">The evidence for buying SOL right now is weak and counteracted by negative fundamental selling pressure and bearish voices. However, limited positive price momentum exists in technical metrics, but conviction must remain low.</p>
+    <ol><li>SOL shows short-term price gains of 232 bps on Kraken and 265 bps over 24 hours on CoinGecko [KR, CG]. <a class="cite" href="#ev-KR-4948">KR</a> <a class="cite" href="#ev-CG-4948">CG</a><div class="ce">Recent positive price changes cause a mild upward push in valuation.</div></li><li>Fundamental news reports indicate that SOL Strategies sold 35% of its Solana tokens, and whale alerts note selling 162,037 SOL to repay debt [NEWS-1, KOL]. <a class="cite" href="#ev-NEWS-1-4948">NEWS-1</a> <a class="cite" href="#ev-KOL-4948">KOL</a><div class="ce">Significant token sales by institutional holders create downward pressure on price.</div></li></ol>
+    <p class="muted">Would change my mind: Clear evidence of cessation of institutional selling, strong bullish inflows, and a lack of negative KOL consensus.</p>
+  </div><div class="side bear">
+    <h4>BEAR <span class="conf">confidence 45</span></h4>
+    <p class="thesis">SOL is experiencing severe structural sell pressure due to a major treasury liquidating significant token holdings to service debt, creating a strong downward bias despite short-term positive price momentum.</p>
+    <ol><li>SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid, and recently sold an additional 162,037 SOL to repay debt and meet obligations. <a class="cite" href="#ev-NEWS-1-4948">NEWS-1</a> <a class="cite" href="#ev-KOL-4948">KOL</a><div class="ce">Ongoing mandatory treasury liquidations by a major holder directly increase circulating supply and continuous selling pressure, which causes expected downward price movement on SOL/USD.</div></li></ol>
+    <p class="muted">Would change my mind: Evidence that the treasury has completed its debt obligations and ceased selling, combined with sustained macro inflows and a lack of further large-scale sell-offs.</p>
+  </div></div>
+  <div class="judge"><h4>JUDGE <span class="conf">NEITHER wins - HOLD at conviction 40</span></h4>
+        <p>While the bear advocate correctly identifies fundamental selling pressure from SOL Strategies liquidating tokens to pay debt [NEWS-1, KOL], the conviction level is below the required 60 threshold to take a trade. Furthermore, prices continue to show positive momentum across exchanges [CB, KR, CG], creating a conflict between fundamental selling and short-term price action. Therefore, a HOLD verdict is required.</p>
+        <p class="muted">Decisive: <a class="cite" href="#ev-NEWS-1-4948">NEWS-1</a> <a class="cite" href="#ev-KOL-4948">KOL</a> - stop 100 bps, target 100 bps, horizon 60 min, size 0% of max</p>
+        <p class="muted">Rejected:</p><ul><li><b>BULL</b>: SOL shows short-term price gains of 232 bps on Kraken and 265 bps over 24 hours on CoinGecko - This is a statement of current price state rather than a compelling trade thesis meeting the conviction threshold.</li></ul>
+      </div>
+  <details><summary>Rules (5/6 passed)</summary><ul class="rules"><li class="pass"><span>PASS</span> <code>evidence.pyth_fresh</code> Pyth age 19s, limit 900s</li><li class="pass"><span>PASS</span> <code>evidence.pyth_tight</code> Pyth confidence 3 bps, limit 100</li><li class="pass"><span>PASS</span> <code>evidence.sources_agree</code> CB -7 bps vs PYTH, KR -4 bps vs PYTH, CG -6 bps vs PYTH; limit 150 bps</li><li class="pass"><span>PASS</span> <code>ruling.citations_valid</code> cited [NEWS-1, KOL]; unknown []; need 2+</li><li class="pass"><span>PASS</span> <code>ruling.coherent</code> winner NEITHER, verdict HOLD</li><li class="fail"><span>FAIL</span> <code>ruling.verdict</code> judge ruled HOLD</li></ul></details>
+  <footer>
+    
+    
+    
+    <a href="record.html?seq=4948"><b>Decision Record</b></a>
+    <a href="https://explorer.solana.com/tx/4joMRXcVvSEMdA9VfZfy4QAbMeENZcgNB3576hQTshxD31aBjASAH4SL3Qh5iGT5mrcorxzTm8k2qWN6xBBjwgdG?cluster=devnet" target="_blank" rel="noopener">transaction</a>
+    <code title="2501a7ec5ffc1378ff7b46c454814a68098c24f271e230bc8efe9e9d8529fb60">receipt 2501a7ec5ffc...</code>
+  </footer>
+</article>
 <article class="card" id="r4947">
   <header>
     <span class="badge hold">HOLD</span>
